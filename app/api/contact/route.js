@@ -115,7 +115,7 @@ export async function POST(req) {
       from: FROM_ADDRESS,
       to: [TO_ADDRESS],
       replyTo: email,
-      subject: `HCFM enquiry [${topic.label}] ${oneLine(name)}${organisation ? ` (${oneLine(organisation)})` : ""}${
+      subject: `${locale === "fr" ? "[FR] " : ""}HCFM enquiry [${topic.label}] ${oneLine(name)}${organisation ? ` (${oneLine(organisation)})` : ""}${
         attachments.length ? ` +${attachments.length} file${attachments.length > 1 ? "s" : ""}` : ""
       }${links.length ? ` +${links.length} link${links.length > 1 ? "s" : ""}` : ""
       }`,

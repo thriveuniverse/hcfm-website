@@ -1,1 +1,1145 @@
-{}
+{
+  "about.ask.body": {
+    "source": "51f7436617ff"
+  },
+  "about.ask.title": {
+    "source": "4181a907186f"
+  },
+  "about.audiences.items.0": {
+    "source": "63d02594b809"
+  },
+  "about.audiences.items.1": {
+    "source": "7462df31e046"
+  },
+  "about.audiences.items.2": {
+    "source": "712bdd57061f"
+  },
+  "about.audiences.items.3": {
+    "source": "7dbdaa670ab7"
+  },
+  "about.audiences.items.4": {
+    "source": "f0d4a184758a"
+  },
+  "about.audiences.items.5": {
+    "source": "d36b076d52ad"
+  },
+  "about.audiences.items.6": {
+    "source": "39fc9ab40b54"
+  },
+  "about.audiences.items.7": {
+    "source": "3b950fc96f0e"
+  },
+  "about.audiences.items.8": {
+    "source": "b9cb2f5cdd92"
+  },
+  "about.audiences.items.9": {
+    "source": "4a6caa0d661d"
+  },
+  "about.audiences.title": {
+    "source": "2c36ea908cc2"
+  },
+  "about.instrument.p1": {
+    "source": "98d57b27a712"
+  },
+  "about.instrument.p2": {
+    "source": "2ed82a3e8603"
+  },
+  "about.instrument.title": {
+    "source": "ee2b47984ebd"
+  },
+  "about.intro.eyebrow": {
+    "source": "6b21fb791ac0"
+  },
+  "about.intro.lede": {
+    "source": "8a5ae2af1c01"
+  },
+  "about.intro.title": {
+    "source": "1c67aa2745af"
+  },
+  "about.meta.description": {
+    "source": "f9dd0e22fc3e"
+  },
+  "about.meta.title": {
+    "source": "6b21fb791ac0"
+  },
+  "about.principles.eyebrow": {
+    "source": "4a8cf0800796"
+  },
+  "about.principles.items.0.body": {
+    "source": "90b44a2986b7"
+  },
+  "about.principles.items.0.title": {
+    "source": "50d729ba88b4"
+  },
+  "about.principles.items.1.body": {
+    "source": "96dc1ecb4585"
+  },
+  "about.principles.items.1.title": {
+    "source": "e84578bb5636"
+  },
+  "about.principles.items.2.body": {
+    "source": "9346e295f4c9"
+  },
+  "about.principles.items.2.title": {
+    "source": "24a63dae4060"
+  },
+  "about.principles.items.3.body": {
+    "source": "7fd39a97ab86"
+  },
+  "about.principles.items.3.title": {
+    "source": "c0906424498f"
+  },
+  "about.principles.items.4.body": {
+    "source": "96304cd7329e"
+  },
+  "about.principles.items.4.title": {
+    "source": "c4c3f1bbe792"
+  },
+  "about.principles.title": {
+    "source": "aecf29644d54"
+  },
+  "about.where.p1": {
+    "source": "dc803504fc22"
+  },
+  "about.where.p2": {
+    "source": "b2f88ade52b7"
+  },
+  "about.where.title": {
+    "source": "33b00f73d077"
+  },
+  "common.askBand.body": {
+    "source": "6ee01e9c319c"
+  },
+  "common.askBand.faqLink": {
+    "source": "a1c0301cc4e5"
+  },
+  "common.askBand.primary": {
+    "source": "cf94bdf39103"
+  },
+  "common.askBand.title": {
+    "source": "05b8559cfcf9"
+  },
+  "common.assessment.body": {
+    "source": "75739856ec98"
+  },
+  "common.assessment.boundary": {
+    "source": "d2c75852e249"
+  },
+  "common.assessment.covers.0": {
+    "source": "2f21043c2168"
+  },
+  "common.assessment.covers.1": {
+    "source": "73e29583fe8d"
+  },
+  "common.assessment.covers.2": {
+    "source": "c56674959288"
+  },
+  "common.assessment.covers.3": {
+    "source": "fa8350cbdf25"
+  },
+  "common.assessment.covers.4": {
+    "source": "555f12b245a1"
+  },
+  "common.assessment.coversTitle": {
+    "source": "3c9453c78a3c"
+  },
+  "common.assessment.cta": {
+    "source": "26c9de3f0eb5"
+  },
+  "common.assessment.eyebrow": {
+    "source": "a300459d78bb"
+  },
+  "common.assessment.forLabel": {
+    "source": "f7880600348a"
+  },
+  "common.assessment.forLine": {
+    "source": "fe47e1a2a4d0"
+  },
+  "common.assessment.heading": {
+    "source": "0e2d0910fdfe"
+  },
+  "common.assessment.more": {
+    "source": "e36a59e03662"
+  },
+  "common.assessment.separate": {
+    "source": "c912fe42297a"
+  },
+  "common.blueprint.apex1": {
+    "source": "a8f4ffb1c747"
+  },
+  "common.blueprint.apex2": {
+    "source": "716a4859cb65"
+  },
+  "common.blueprint.drawing": {
+    "source": "2ca808fdba22"
+  },
+  "common.blueprint.fabric1": {
+    "source": "1271d85752ae"
+  },
+  "common.blueprint.fabric2": {
+    "source": "f5756bdf7e42"
+  },
+  "common.blueprint.legendContradiction": {
+    "source": "f1a0fe22d64c"
+  },
+  "common.blueprint.legendEstablished": {
+    "source": "3bb59d390325"
+  },
+  "common.blueprint.legendUncertain": {
+    "source": "c6a143441b52"
+  },
+  "common.blueprint.revision": {
+    "source": "ed47e7b241c2"
+  },
+  "common.blueprint.ridge1": {
+    "source": "b69dc9100190"
+  },
+  "common.blueprint.ridge2": {
+    "source": "7d1da0c5439c"
+  },
+  "common.blueprint.status": {
+    "source": "cc3a609d49f3"
+  },
+  "common.boundary.label": {
+    "source": "ef96dbc76e24"
+  },
+  "common.boundary.p1": {
+    "source": "5518797fa6a9"
+  },
+  "common.boundary.p2": {
+    "source": "ad9a91cd9e97"
+  },
+  "common.chain.caption": {
+    "source": "ad5da3414a15"
+  },
+  "common.chain.nodes.0": {
+    "source": "70c220715241"
+  },
+  "common.chain.nodes.1": {
+    "source": "cd70e9546afb"
+  },
+  "common.chain.nodes.2": {
+    "source": "1acf2cb93649"
+  },
+  "common.chain.nodes.3": {
+    "source": "72d38c4468d7"
+  },
+  "common.chain.nodes.4": {
+    "source": "38c365c2b1ac"
+  },
+  "common.commissionSteps.0.body": {
+    "source": "ab24937ba50d"
+  },
+  "common.commissionSteps.0.title": {
+    "source": "e37cecf6c590"
+  },
+  "common.commissionSteps.1.body": {
+    "source": "d5e59595cc80"
+  },
+  "common.commissionSteps.1.title": {
+    "source": "30799924ce1f"
+  },
+  "common.commissionSteps.2.body": {
+    "source": "41d6ba7a64a2"
+  },
+  "common.commissionSteps.2.title": {
+    "source": "feddea6b80fb"
+  },
+  "common.commissionSteps.3.body": {
+    "source": "6c292bf0a59a"
+  },
+  "common.commissionSteps.3.title": {
+    "source": "d5529ceef594"
+  },
+  "common.commissionSteps.4.body": {
+    "source": "2d44afa5e924"
+  },
+  "common.commissionSteps.4.title": {
+    "source": "a7f32e538c22"
+  },
+  "common.commissionSteps.5.body": {
+    "source": "738069805938"
+  },
+  "common.commissionSteps.5.title": {
+    "source": "4b8c24b682a2"
+  },
+  "common.evidence.assumption.detail": {
+    "source": "f7c956e23185"
+  },
+  "common.evidence.assumption.label": {
+    "source": "d2199361bcc9"
+  },
+  "common.evidence.assumption.plain": {
+    "source": "effe6ebf5a09"
+  },
+  "common.evidence.calculated.detail": {
+    "source": "a6fcb54439bd"
+  },
+  "common.evidence.calculated.label": {
+    "source": "927036303087"
+  },
+  "common.evidence.calculated.plain": {
+    "source": "5c65d6458077"
+  },
+  "common.evidence.documented.detail": {
+    "source": "83935660e4f0"
+  },
+  "common.evidence.documented.label": {
+    "source": "9681edd3b541"
+  },
+  "common.evidence.documented.plain": {
+    "source": "281227135f29"
+  },
+  "common.evidence.measured.detail": {
+    "source": "681e65701f16"
+  },
+  "common.evidence.measured.label": {
+    "source": "9550373e8b9b"
+  },
+  "common.evidence.measured.plain": {
+    "source": "95cbc991219f"
+  },
+  "common.evidence.unresolved.detail": {
+    "source": "47d76e5141ce"
+  },
+  "common.evidence.unresolved.label": {
+    "source": "928d8d552f13"
+  },
+  "common.evidence.unresolved.plain": {
+    "source": "0137117dd564"
+  },
+  "common.footer.boundary": {
+    "source": "1d843079ae9d"
+  },
+  "common.footer.copyright": {
+    "source": "b1e4300e599c"
+  },
+  "common.footer.groups.research.about": {
+    "source": "d60adc020c8f"
+  },
+  "common.footer.groups.research.collaboration": {
+    "source": "021f2ebd286c"
+  },
+  "common.footer.groups.research.research": {
+    "source": "2deec2ba6ffd"
+  },
+  "common.footer.groups.research.title": {
+    "source": "be601df25eea"
+  },
+  "common.footer.groups.services.claimCheck": {
+    "source": "c1d1fe58105d"
+  },
+  "common.footer.groups.services.dueDiligence": {
+    "source": "4a7d545db228"
+  },
+  "common.footer.groups.services.evidenceAssessment": {
+    "source": "e8db47e44b61"
+  },
+  "common.footer.groups.services.overview": {
+    "source": "3911e3769c31"
+  },
+  "common.footer.groups.services.title": {
+    "source": "5cbd58404686"
+  },
+  "common.footer.groups.talk.ask": {
+    "source": "cf94bdf39103"
+  },
+  "common.footer.groups.talk.assessment": {
+    "source": "26c9de3f0eb5"
+  },
+  "common.footer.groups.talk.caseStudy": {
+    "source": "6d42e11d09b4"
+  },
+  "common.footer.groups.talk.contact": {
+    "source": "b37456c4530b"
+  },
+  "common.footer.groups.talk.title": {
+    "source": "90214883b63b"
+  },
+  "common.footer.groups.talk.walkthrough": {
+    "source": "25f5fcc6d38f"
+  },
+  "common.footer.groups.understand.caseStudies": {
+    "source": "2bdc7788ce05"
+  },
+  "common.footer.groups.understand.faq": {
+    "source": "f236c690ac94"
+  },
+  "common.footer.groups.understand.howItWorks": {
+    "source": "1dd6a17cb403"
+  },
+  "common.footer.groups.understand.palmHouse": {
+    "source": "e638ec3a417e"
+  },
+  "common.footer.groups.understand.title": {
+    "source": "32ac61c6227e"
+  },
+  "common.footer.languages": {
+    "source": "3942d2b3a13d"
+  },
+  "common.footer.privacy": {
+    "source": "9db108ba6b7f"
+  },
+  "common.footer.tagline": {
+    "source": "34258b9c7cf0"
+  },
+  "common.footer.terms": {
+    "source": "f7eb5be78ca0"
+  },
+  "common.footer.writeDirect": {
+    "source": "7f50526d2254"
+  },
+  "common.header.ask": {
+    "source": "cf94bdf39103"
+  },
+  "common.header.askShort": {
+    "source": "3562777bc6a3"
+  },
+  "common.header.contact": {
+    "source": "67e272704d76"
+  },
+  "common.header.home": {
+    "source": "70f8bb9a8a53"
+  },
+  "common.header.languageLabel": {
+    "source": "89b86ab0e66f"
+  },
+  "common.header.mainNav": {
+    "source": "62bce9422ff2"
+  },
+  "common.header.mobileNav": {
+    "source": "b1d702459399"
+  },
+  "common.header.openMenu": {
+    "source": "c9f01105cc75"
+  },
+  "common.header.skip": {
+    "source": "0a4470d64e9d"
+  },
+  "common.header.switchTo": {
+    "source": "2ca514ebd7c3"
+  },
+  "common.header.switchToShort": {
+    "source": "6d2830b1e76d"
+  },
+  "common.nav.about": {
+    "source": "6b21fb791ac0"
+  },
+  "common.nav.case-studies": {
+    "source": "2bdc7788ce05"
+  },
+  "common.nav.demonstrations": {
+    "source": "be601df25eea"
+  },
+  "common.nav.evidence-assessment": {
+    "source": "e8db47e44b61"
+  },
+  "common.nav.how-it-works": {
+    "source": "1dd6a17cb403"
+  },
+  "common.nav.services": {
+    "source": "5cbd58404686"
+  },
+  "common.notFound.ask": {
+    "source": "cf94bdf39103"
+  },
+  "common.notFound.body": {
+    "source": "ae5b4a11b3da"
+  },
+  "common.notFound.eyebrow": {
+    "source": "157fc042e91a"
+  },
+  "common.notFound.home": {
+    "source": "67e117b2b20b"
+  },
+  "common.notFound.title": {
+    "source": "9ff7cffe96fc"
+  },
+  "common.palmFindings.0": {
+    "source": "29451737fd21"
+  },
+  "common.palmFindings.1": {
+    "source": "40b940773e81"
+  },
+  "common.palmFindings.2": {
+    "source": "1b7133a150c9"
+  },
+  "common.palmFindings.3": {
+    "source": "0f05294662b3"
+  },
+  "common.services.claimCheck.ask": {
+    "source": "7d75fc1feafb"
+  },
+  "common.services.claimCheck.name": {
+    "source": "c1d1fe58105d"
+  },
+  "common.services.claimCheck.short": {
+    "source": "3acf0564d33f"
+  },
+  "common.services.claimCheck.tagline": {
+    "source": "87d3b8e6671f"
+  },
+  "common.services.dueDiligence.ask": {
+    "source": "e0403393d3da"
+  },
+  "common.services.dueDiligence.name": {
+    "source": "4a7d545db228"
+  },
+  "common.services.dueDiligence.short": {
+    "source": "30677257d6c7"
+  },
+  "common.services.dueDiligence.tagline": {
+    "source": "d39dcaf5634c"
+  },
+  "common.site.brandName": {
+    "source": "04698d3d8229"
+  },
+  "common.site.brandTop": {
+    "source": "fe6ae5516f05"
+  },
+  "common.site.defaultTitle": {
+    "source": "ce558d929df8"
+  },
+  "common.site.description": {
+    "source": "cefaa33fd090"
+  },
+  "common.site.homeAria": {
+    "source": "60a213a8193b"
+  },
+  "common.site.titleTemplate": {
+    "source": "bb46ec747a6e"
+  },
+  "heritage-collaboration.ask.body": {
+    "source": "346445c7c658"
+  },
+  "heritage-collaboration.ask.primary": {
+    "source": "77a4976d40bc"
+  },
+  "heritage-collaboration.ask.title": {
+    "source": "8d45f5d4f6aa"
+  },
+  "heritage-collaboration.intro.eyebrow": {
+    "source": "021f2ebd286c"
+  },
+  "heritage-collaboration.intro.lede": {
+    "source": "79c4fbaa5fd9"
+  },
+  "heritage-collaboration.intro.title": {
+    "source": "9578ee3302bb"
+  },
+  "heritage-collaboration.meta.description": {
+    "source": "a99481c81a9c"
+  },
+  "heritage-collaboration.meta.title": {
+    "source": "ae519a17beed"
+  },
+  "heritage-collaboration.narbonne.eyebrow": {
+    "source": "e93141d83b80"
+  },
+  "heritage-collaboration.narbonne.p1": {
+    "source": "0434d3d161eb"
+  },
+  "heritage-collaboration.narbonne.p2": {
+    "source": "53232e4ad5f3"
+  },
+  "heritage-collaboration.narbonne.status": {
+    "source": "88e566383608"
+  },
+  "heritage-collaboration.narbonne.title": {
+    "source": "e6ca3a6e9d41"
+  },
+  "heritage-collaboration.outputs.items.0": {
+    "source": "9102f39abb6b"
+  },
+  "heritage-collaboration.outputs.items.1": {
+    "source": "a172645b2f8e"
+  },
+  "heritage-collaboration.outputs.items.2": {
+    "source": "faa277087514"
+  },
+  "heritage-collaboration.outputs.items.3": {
+    "source": "a4cde326fafa"
+  },
+  "heritage-collaboration.outputs.title": {
+    "source": "a34ffbd82de6"
+  },
+  "heritage-collaboration.pilot.eyebrow": {
+    "source": "246a5901a51e"
+  },
+  "heritage-collaboration.pilot.items.0.body": {
+    "source": "02858ae62d7f"
+  },
+  "heritage-collaboration.pilot.items.0.label": {
+    "source": "e27ca101645e"
+  },
+  "heritage-collaboration.pilot.items.1.body": {
+    "source": "fde3dcb00550"
+  },
+  "heritage-collaboration.pilot.items.1.label": {
+    "source": "cdff9c6510de"
+  },
+  "heritage-collaboration.pilot.items.2.body": {
+    "source": "4814313e2602"
+  },
+  "heritage-collaboration.pilot.items.2.label": {
+    "source": "e7cc21be0a8c"
+  },
+  "heritage-collaboration.pilot.title": {
+    "source": "9f68c6e7bd23"
+  },
+  "heritage-collaboration.principles.items.0": {
+    "source": "c90ec51212c2"
+  },
+  "heritage-collaboration.principles.items.1": {
+    "source": "eb1f2742ad02"
+  },
+  "heritage-collaboration.principles.items.2": {
+    "source": "906df093eba4"
+  },
+  "heritage-collaboration.principles.items.3": {
+    "source": "db73ffc96031"
+  },
+  "heritage-collaboration.principles.items.4": {
+    "source": "0c1c594fa7de"
+  },
+  "heritage-collaboration.principles.title": {
+    "source": "fc03ef8194a3"
+  },
+  "home.ask.body": {
+    "source": "beaeed051d06"
+  },
+  "home.ask.primary": {
+    "source": "cf94bdf39103"
+  },
+  "home.ask.secondary": {
+    "source": "26c9de3f0eb5"
+  },
+  "home.ask.title": {
+    "source": "377567b30579"
+  },
+  "home.collab.body": {
+    "source": "5c877fdc8eb7"
+  },
+  "home.collab.eyebrow": {
+    "source": "0a4d7a1ab702"
+  },
+  "home.collab.link": {
+    "source": "bf75107e630a"
+  },
+  "home.collab.title": {
+    "source": "7efcfbf95572"
+  },
+  "home.example.claim": {
+    "source": "d7bfa8374da2"
+  },
+  "home.example.claimLabel": {
+    "source": "7b80163afb2c"
+  },
+  "home.example.colLabel": {
+    "source": "6ab964cfc114"
+  },
+  "home.example.colSays": {
+    "source": "d5b1ad8e9378"
+  },
+  "home.example.colSource": {
+    "source": "6da13addb000"
+  },
+  "home.example.decision": {
+    "source": "afb1e0500ed6"
+  },
+  "home.example.decisionLabel": {
+    "source": "bbd92dfff80a"
+  },
+  "home.example.finding": {
+    "source": "8c0e07111a6c"
+  },
+  "home.example.findingLabel": {
+    "source": "57e8becd7a43"
+  },
+  "home.example.illustrative": {
+    "source": "d8496d079847"
+  },
+  "home.example.rows.0.says": {
+    "source": "f319f7a6ccb1"
+  },
+  "home.example.rows.0.source": {
+    "source": "f287d5bab0ea"
+  },
+  "home.example.rows.1.says": {
+    "source": "aed87f42cb04"
+  },
+  "home.example.rows.1.source": {
+    "source": "be72e981732a"
+  },
+  "home.example.rows.2.says": {
+    "source": "b1927f1d41ad"
+  },
+  "home.example.rows.2.source": {
+    "source": "d7b14ad528f7"
+  },
+  "home.example.rows.3.says": {
+    "source": "757917ce1bc2"
+  },
+  "home.example.rows.3.source": {
+    "source": "fa52fcdda4b7"
+  },
+  "home.example.rows.4.says": {
+    "source": "54cbb37d5521"
+  },
+  "home.example.rows.4.source": {
+    "source": "0bd59648e9e6"
+  },
+  "home.example.rows.5.says": {
+    "source": "269bc9ba0f01"
+  },
+  "home.example.rows.5.source": {
+    "source": "925e95caa143"
+  },
+  "home.example.rows.6.says": {
+    "source": "cb73f7589f49"
+  },
+  "home.example.rows.6.source": {
+    "source": "b968c06c3ce7"
+  },
+  "home.exampleIntro.eyebrow": {
+    "source": "f7bd04bc23d0"
+  },
+  "home.exampleIntro.labelsLink": {
+    "source": "a8601dc24e02"
+  },
+  "home.exampleIntro.lede": {
+    "source": "1e7a3dae435c"
+  },
+  "home.exampleIntro.palmLink": {
+    "source": "e6443b56357e"
+  },
+  "home.exampleIntro.title": {
+    "source": "47ca3433f099"
+  },
+  "home.faq.eyebrow": {
+    "source": "9a1fc1731f62"
+  },
+  "home.faq.lede": {
+    "source": "da1e3c0703f1"
+  },
+  "home.faq.link": {
+    "source": "61a755b6824a"
+  },
+  "home.faq.title": {
+    "source": "f07ac22a9e93"
+  },
+  "home.hero.eyebrow": {
+    "source": "c812aba3be0b"
+  },
+  "home.hero.figCaption": {
+    "source": "d754ad0251c4"
+  },
+  "home.hero.lede": {
+    "source": "ebd484920f08"
+  },
+  "home.hero.primary": {
+    "source": "844361f6db2c"
+  },
+  "home.hero.secondary": {
+    "source": "f7b38f0719cc"
+  },
+  "home.hero.sub": {
+    "source": "bec4f51c0e1a"
+  },
+  "home.hero.tagline": {
+    "source": "2e4b24f89609"
+  },
+  "home.hero.taglineStrong": {
+    "source": "9c710cd41b8e"
+  },
+  "home.hero.title": {
+    "source": "34258b9c7cf0"
+  },
+  "home.meta.description": {
+    "source": "cefaa33fd090"
+  },
+  "home.meta.title": {
+    "source": "ce558d929df8"
+  },
+  "home.oneMinute.eyebrow": {
+    "source": "aeb46ada6f4e"
+  },
+  "home.oneMinute.items.0.body": {
+    "source": "121ce1435c1f"
+  },
+  "home.oneMinute.items.0.title": {
+    "source": "8a9400005c3b"
+  },
+  "home.oneMinute.items.1.body": {
+    "source": "645a75919a32"
+  },
+  "home.oneMinute.items.1.title": {
+    "source": "668355947f57"
+  },
+  "home.oneMinute.items.2.body": {
+    "source": "1fc8f9543dc0"
+  },
+  "home.oneMinute.items.2.title": {
+    "source": "8ac7aa173f26"
+  },
+  "home.oneMinute.title": {
+    "source": "945b34513411"
+  },
+  "home.palm.body": {
+    "source": "8315a19962dd"
+  },
+  "home.palm.eyebrow": {
+    "source": "424fc2c72277"
+  },
+  "home.palm.read": {
+    "source": "56286f8d9366"
+  },
+  "home.palm.request": {
+    "source": "6a9339daac84"
+  },
+  "home.palm.status": {
+    "source": "5fcb30917c0f"
+  },
+  "home.palm.title": {
+    "source": "5c6942f88d07"
+  },
+  "home.problem.body": {
+    "source": "1392f67909b2"
+  },
+  "home.problem.title": {
+    "source": "8591c884f412"
+  },
+  "home.research.body": {
+    "source": "724385af63f7"
+  },
+  "home.research.eyebrow": {
+    "source": "be601df25eea"
+  },
+  "home.research.link": {
+    "source": "adb61b507887"
+  },
+  "home.research.status": {
+    "source": "f6146d719b7b"
+  },
+  "home.research.title": {
+    "source": "10bd3e010eae"
+  },
+  "home.research.walkthrough": {
+    "source": "666fb595ba5c"
+  },
+  "home.start.leadsTo": {
+    "source": "ece0e1ca37e4"
+  },
+  "home.triggers.cta": {
+    "source": "9ca10b1ead71"
+  },
+  "home.triggers.eyebrow": {
+    "source": "3c63b6912378"
+  },
+  "home.triggers.items.0": {
+    "source": "cd7e6d9f5b03"
+  },
+  "home.triggers.items.1": {
+    "source": "2cce2337914f"
+  },
+  "home.triggers.items.2": {
+    "source": "45bc3ac48481"
+  },
+  "home.triggers.items.3": {
+    "source": "ff64efada6ef"
+  },
+  "home.triggers.items.4": {
+    "source": "b6a341ef698f"
+  },
+  "home.triggers.items.5": {
+    "source": "bd616dd483e4"
+  },
+  "home.triggers.lede": {
+    "source": "6a25ccebbaa2"
+  },
+  "home.triggers.title": {
+    "source": "8b8410c434e3"
+  },
+  "home.value.eyebrow": {
+    "source": "11e773d5e3d7"
+  },
+  "home.value.items.0.body": {
+    "source": "63c53db4a391"
+  },
+  "home.value.items.0.title": {
+    "source": "69093b384ef6"
+  },
+  "home.value.items.1.body": {
+    "source": "9abe6c81e4ce"
+  },
+  "home.value.items.1.title": {
+    "source": "91064b3a8ef9"
+  },
+  "home.value.items.2.body": {
+    "source": "26343076e7c5"
+  },
+  "home.value.items.2.title": {
+    "source": "f67837b5abb4"
+  },
+  "home.value.items.3.body": {
+    "source": "cf821d87cf7b"
+  },
+  "home.value.items.3.title": {
+    "source": "1c1b67443ad0"
+  },
+  "home.value.title": {
+    "source": "4bb184c8bf59"
+  },
+  "how-it-works.adds.eyebrow": {
+    "source": "65c78fec981e"
+  },
+  "how-it-works.adds.items.0.body": {
+    "source": "fb6daa8bec00"
+  },
+  "how-it-works.adds.items.0.title": {
+    "source": "0d01f9bdcd8d"
+  },
+  "how-it-works.adds.items.1.body": {
+    "source": "099fd1f51fd1"
+  },
+  "how-it-works.adds.items.1.title": {
+    "source": "e433637bdf46"
+  },
+  "how-it-works.adds.items.2.body": {
+    "source": "9fa818960428"
+  },
+  "how-it-works.adds.items.2.title": {
+    "source": "37e84c3b24ce"
+  },
+  "how-it-works.adds.items.3.body": {
+    "source": "03d48075631a"
+  },
+  "how-it-works.adds.items.3.title": {
+    "source": "be39db641a7a"
+  },
+  "how-it-works.adds.items.4.body": {
+    "source": "b98800a78003"
+  },
+  "how-it-works.adds.items.4.title": {
+    "source": "b9fc8741c12b"
+  },
+  "how-it-works.adds.items.5.body": {
+    "source": "675c45ee9fc2"
+  },
+  "how-it-works.adds.items.5.title": {
+    "source": "f360a6e2b36d"
+  },
+  "how-it-works.adds.items.6.body": {
+    "source": "a613f1480ee2"
+  },
+  "how-it-works.adds.items.6.title": {
+    "source": "9e504d2d2b13"
+  },
+  "how-it-works.adds.title": {
+    "source": "713acd53def0"
+  },
+  "how-it-works.ask.body": {
+    "source": "a6befbccdae7"
+  },
+  "how-it-works.ask.title": {
+    "source": "aad424454ae7"
+  },
+  "how-it-works.commission.eyebrow": {
+    "source": "6be70896a750"
+  },
+  "how-it-works.commission.status": {
+    "source": "bb374ac52a46"
+  },
+  "how-it-works.commission.title": {
+    "source": "6627ff8f92b7"
+  },
+  "how-it-works.core.body": {
+    "source": "85c6a500c6a3"
+  },
+  "how-it-works.core.eyebrow": {
+    "source": "71d5ece4e264"
+  },
+  "how-it-works.core.title": {
+    "source": "5198a566e522"
+  },
+  "how-it-works.intro.eyebrow": {
+    "source": "1dd6a17cb403"
+  },
+  "how-it-works.intro.lede": {
+    "source": "9c7a3e44bb89"
+  },
+  "how-it-works.intro.title": {
+    "source": "a9826e658673"
+  },
+  "how-it-works.labels.body": {
+    "source": "25efc186fbdc"
+  },
+  "how-it-works.labels.eyebrow": {
+    "source": "4151f412eb4d"
+  },
+  "how-it-works.labels.note": {
+    "source": "d518fa54077a"
+  },
+  "how-it-works.labels.title": {
+    "source": "81b1bd74c061"
+  },
+  "how-it-works.meta.description": {
+    "source": "110f56af33f3"
+  },
+  "how-it-works.meta.title": {
+    "source": "9d02912daf49"
+  },
+  "how-it-works.pipeline.eyebrow": {
+    "source": "04770da973e6"
+  },
+  "how-it-works.pipeline.items.0.body": {
+    "source": "3fdc554a0782"
+  },
+  "how-it-works.pipeline.items.0.title": {
+    "source": "d4fd0a232ee5"
+  },
+  "how-it-works.pipeline.items.1.body": {
+    "source": "eed8a474a9b8"
+  },
+  "how-it-works.pipeline.items.1.title": {
+    "source": "9b0a363a7d24"
+  },
+  "how-it-works.pipeline.items.2.body": {
+    "source": "a45e0b181b66"
+  },
+  "how-it-works.pipeline.items.2.title": {
+    "source": "256d98a5cbdb"
+  },
+  "how-it-works.pipeline.items.3.body": {
+    "source": "83f459c32ee5"
+  },
+  "how-it-works.pipeline.items.3.title": {
+    "source": "d7132581b3dc"
+  },
+  "how-it-works.pipeline.lede": {
+    "source": "4fd73c4a4976"
+  },
+  "how-it-works.pipeline.researchLink": {
+    "source": "e43f6c1c0aae"
+  },
+  "how-it-works.pipeline.stage": {
+    "source": "c8d14d921aaa"
+  },
+  "how-it-works.pipeline.status": {
+    "source": "2deec2ba6ffd"
+  },
+  "how-it-works.pipeline.title": {
+    "source": "3c4db70c32c2"
+  },
+  "how-it-works.pipeline.walkthrough": {
+    "source": "666fb595ba5c"
+  },
+  "how-it-works.short.eyebrow": {
+    "source": "f7dd5c66e939"
+  },
+  "how-it-works.short.items.0.body": {
+    "source": "b935fb83696c"
+  },
+  "how-it-works.short.items.0.title": {
+    "source": "d85fb4eb9b52"
+  },
+  "how-it-works.short.items.1.body": {
+    "source": "5bf98171726e"
+  },
+  "how-it-works.short.items.1.title": {
+    "source": "8ccaae80219a"
+  },
+  "how-it-works.short.items.2.body": {
+    "source": "d9cba38e8009"
+  },
+  "how-it-works.short.items.2.title": {
+    "source": "74341e3c271d"
+  },
+  "how-it-works.short.items.3.body": {
+    "source": "907f075a72af"
+  },
+  "how-it-works.short.items.3.title": {
+    "source": "a26b9b74779f"
+  },
+  "how-it-works.short.title": {
+    "source": "ade5253f7de9"
+  },
+  "palm-house.ask.body": {
+    "source": "cc95807076a5"
+  },
+  "palm-house.ask.primary": {
+    "source": "390c2196197e"
+  },
+  "palm-house.ask.secondary": {
+    "source": "7d75fc1feafb"
+  },
+  "palm-house.ask.title": {
+    "source": "eafd12152201"
+  },
+  "palm-house.body": {
+    "source": "2ee74c07a516"
+  },
+  "palm-house.documents.body": {
+    "source": "3543c67059de"
+  },
+  "palm-house.documents.dueDiligence": {
+    "source": "6558d4877480"
+  },
+  "palm-house.documents.label": {
+    "source": "28b8f6e1f41e"
+  },
+  "palm-house.documents.request": {
+    "source": "6d42e11d09b4"
+  },
+  "palm-house.figCaption": {
+    "source": "11278305b2a9"
+  },
+  "palm-house.findingsTitle": {
+    "source": "7b066720a4fd"
+  },
+  "palm-house.intro.eyebrow": {
+    "source": "59732769ea3f"
+  },
+  "palm-house.intro.lede": {
+    "source": "6fa5a3abec77"
+  },
+  "palm-house.intro.title": {
+    "source": "c9a3b538c622"
+  },
+  "palm-house.lessons.eyebrow": {
+    "source": "da53d2d2deb3"
+  },
+  "palm-house.lessons.items.0.body": {
+    "source": "aba5eb89d740"
+  },
+  "palm-house.lessons.items.0.title": {
+    "source": "7d1eb77b3792"
+  },
+  "palm-house.lessons.items.1.body": {
+    "source": "6bea2e7b9a53"
+  },
+  "palm-house.lessons.items.1.title": {
+    "source": "7e7bfaa973ac"
+  },
+  "palm-house.lessons.items.2.body": {
+    "source": "b07238146cfe"
+  },
+  "palm-house.lessons.items.2.title": {
+    "source": "1236ec665cf6"
+  },
+  "palm-house.lessons.title": {
+    "source": "294877751421"
+  },
+  "palm-house.meta.description": {
+    "source": "6f032194acff"
+  },
+  "palm-house.meta.title": {
+    "source": "374878a15845"
+  },
+  "palm-house.status.kind": {
+    "source": "fff0062fcd7d"
+  },
+  "palm-house.status.published": {
+    "source": "5fcb30917c0f"
+  }
+}

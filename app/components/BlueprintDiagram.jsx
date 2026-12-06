@@ -48,16 +48,16 @@ export default function BlueprintDiagram({ dwgNo = "HCFM-001", locale = "en" }) 
 
         <line x1="173" y1="194" x2="120" y2="194" stroke="#c9a15a" strokeWidth=".75" />
         <line x1="120" y1="194" x2="120" y2="210" stroke="#c9a15a" strokeWidth=".75" />
-        <text x="20" y="222" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em">{t.fabric1}</text>
-        <text x="20" y="232" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em">{t.fabric2}</text>
+        <text x="20" y="222" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em" stroke="#0f1c30" strokeWidth="3" strokeLinejoin="round" paintOrder="stroke">{t.fabric1}</text>
+        <text x="20" y="232" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em" stroke="#0f1c30" strokeWidth="3" strokeLinejoin="round" paintOrder="stroke">{t.fabric2}</text>
 
         <line x1="306" y1="105" x2="360" y2="185" stroke="#cbb98f" strokeWidth=".75" />
-        <text x="335" y="200" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em">{t.ridge1}</text>
-        <text x="335" y="210" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em">{t.ridge2}</text>
+        <text x="335" y="200" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em" stroke="#0f1c30" strokeWidth="3" strokeLinejoin="round" paintOrder="stroke">{t.ridge1}</text>
+        <text x="335" y="210" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em" stroke="#0f1c30" strokeWidth="3" strokeLinejoin="round" paintOrder="stroke">{t.ridge2}</text>
 
         <line x1="234" y1="65" x2="270" y2="30" stroke="#b06a48" strokeWidth=".75" />
-        <text x="266" y="24" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em">{t.apex1}</text>
-        <text x="266" y="34" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em">{t.apex2}</text>
+        <text x="266" y="24" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em" stroke="#0f1c30" strokeWidth="3" strokeLinejoin="round" paintOrder="stroke">{t.apex1}</text>
+        <text x="266" y="34" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em" stroke="#0f1c30" strokeWidth="3" strokeLinejoin="round" paintOrder="stroke">{t.apex2}</text>
       </svg>
 
       <div className="flex flex-wrap gap-4 pt-2 font-mono text-[0.62rem] uppercase tracking-[0.04em] text-bplineDim">

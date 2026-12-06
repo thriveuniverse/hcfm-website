@@ -30,19 +30,33 @@ export default function Header({ locale = "en", t, otherVisible = {} }) {
   if (current && otherVisible[current.key]) switchHref = current[other];
   else if (otherVisible.home) switchHref = localizePath("/", other);
 
+  // EN / FR toggle: the current language is highlighted, the other one is the link.
   const LangSwitch = ({ className = "" }) =>
     switchHref ? (
-      <Link
-        href={switchHref}
-        locale={other}
-        lang={other}
-        hrefLang={other}
-        className={`font-mono text-xs uppercase tracking-[0.08em] text-paperdim hover:text-bronze transition-colors ${className}`}
-        title={t.header.switchTo}
-      >
+      <span className={`items-center gap-1.5 font-mono text-xs uppercase tracking-[0.08em] ${className}`}>
         <span className="sr-only">{t.header.languageLabel}: </span>
-        {t.header.switchToShort}
-      </Link>
+        {["en", "fr"].map((code, i) => (
+          <span key={code} className="flex items-center gap-1.5">
+            {i > 0 && <span aria-hidden="true" className="text-hline">/</span>}
+            {code === locale ? (
+              <span aria-current="true" className="text-paper border-b border-bronze pb-0.5">
+                {code}
+              </span>
+            ) : (
+              <Link
+                href={switchHref}
+                locale={other}
+                lang={other}
+                hrefLang={other}
+                title={t.header.switchTo}
+                className="text-paperdim hover:text-bronze transition-colors pb-0.5 border-b border-transparent"
+              >
+                {code}
+              </Link>
+            )}
+          </span>
+        ))}
+      </span>
     ) : null;
 
   return (
@@ -53,11 +67,11 @@ export default function Header({ locale = "en", t, otherVisible = {} }) {
       >
         {t.header.skip}
       </a>
-      <div className="mx-auto max-w-6xl px-5 sm:px-6 flex items-center justify-between h-20 gap-6">
-        <Link href="/" className="flex items-center gap-3 flex-none" aria-label={t.site.homeAria}>
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 flex items-center justify-between h-20 gap-3 sm:gap-6">
+        <Link href="/" className="flex items-center gap-2.5 sm:gap-3 flex-none" aria-label={t.site.homeAria}>
           <BenchmarkMark />
           <span className="leading-tight">
-            <span className="block font-mono text-[0.65rem] tracking-[0.16em] uppercase text-bronze">{t.site.brandTop}</span>
+            <span className="block font-mono text-[0.58rem] tracking-[0.1em] sm:text-[0.65rem] sm:tracking-[0.16em] uppercase text-bronze">{t.site.brandTop}</span>
             <span className="block font-serif font-semibold text-xl text-paper">{t.site.brandName}</span>
           </span>
         </Link>
@@ -78,17 +92,18 @@ export default function Header({ locale = "en", t, otherVisible = {} }) {
               {t.nav[item.key]}
             </Link>
           ))}
-          <LangSwitch className="border-l border-hline pl-5" />
+          <LangSwitch className="flex border-l border-hline pl-5" />
           <Link href="/contact?topic=question" className="ml-1 px-4 py-2.5 bg-bronze text-ink font-medium hover:bg-bronzelight transition-colors">
             {t.header.ask}
           </Link>
         </nav>
 
-        <div className="flex items-center gap-3 xl:hidden">
-          <LangSwitch className="px-1" />
+        <div className="flex items-center gap-2 sm:gap-3 xl:hidden">
+          {/* On phones the toggle moves into the menu, so the top bar fits. */}
+          <LangSwitch className="hidden sm:flex px-1" />
           <Link
             href="/contact?topic=question"
-            className="font-mono text-[0.68rem] uppercase tracking-[0.06em] px-3 py-2 bg-bronze text-ink font-medium"
+            className="hidden min-[375px]:block font-mono text-[0.68rem] uppercase tracking-[0.06em] px-3 py-2 bg-bronze text-ink font-medium"
           >
             {t.header.askShort}
           </Link>
@@ -120,6 +135,11 @@ export default function Header({ locale = "en", t, otherVisible = {} }) {
                   {t.nav[item.key]}
                 </Link>
               ))}
+              {switchHref && (
+                <div className="border-t border-hline mt-2 px-4 py-3 sm:hidden">
+                  <LangSwitch className="flex" />
+                </div>
+              )}
               <div className="border-t border-hline mt-2 pt-2">
                 <Link
                   href="/contact"

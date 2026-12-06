@@ -1,6 +1,7 @@
 import "../globals.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { LocaleVisibilityProvider } from "../components/LocaleVisibility";
 import { fontClasses } from "./fonts";
 import { getContent, visibilityMap } from "../lib/i18n/content";
 import { SITE_URL } from "../lib/i18n/metadata";
@@ -22,11 +23,13 @@ export default function SiteShell({ locale, children }) {
   return (
     <html lang={locale} className={fontClasses}>
       <body className="min-h-screen flex flex-col font-sans">
-        <Header locale={locale} t={{ header: c.header, nav: c.nav, site: c.site }} otherVisible={visibilityMap(other)} />
-        <main id="main" className="flex-1">
-          {children}
-        </main>
-        <Footer locale={locale} />
+        <LocaleVisibilityProvider visible={locale === "en" ? null : visibilityMap(locale)}>
+          <Header locale={locale} t={{ header: c.header, nav: c.nav, site: c.site }} otherVisible={visibilityMap(other)} />
+          <main id="main" className="flex-1">
+            {children}
+          </main>
+          <Footer locale={locale} />
+        </LocaleVisibilityProvider>
       </body>
     </html>
   );
