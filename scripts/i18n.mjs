@@ -114,7 +114,7 @@ async function check() {
     console.log(`${pad(ns, 26)}${pad(total, 8)}${STATUSES.map((s) => pad(c[s], 10)).join("")}`);
   }
 
-  console.log(`\nPages (${LOCALE}): a page goes live only when every block it uses is reviewed`);
+  console.log(`\nPages (${LOCALE}): a page goes live once every block it uses has been signed off`);
   for (const r of routes) {
     const c = count(r.ns.flatMap(blocks));
     const total = Object.values(c).reduce((a, b) => a + b, 0);
@@ -127,7 +127,35 @@ async function check() {
   const unknownReviews = Object.keys(review).filter((k) => !namespaces.some((ns) => k in flatten(en[ns], ns)));
   if (lost.length) console.log(`\nFrench text with no English counterpart (safe to delete):\n  ${lost.join("\n  ")}`);
   if (unknownReviews.length) console.log(`\nSign-offs for keys that no longer exist:\n  ${unknownReviews.join("\n  ")}`);
+
+  const broken = namespaces.flatMap((ns) =>
+    blocks(ns)
+      .filter((b) => b.french.trim())
+      .map((b) => [b.key, markupProblem(b.english, b.french)])
+      .filter(([, problem]) => problem)
+  );
+  if (broken.length) {
+    console.log(`\nFrench text whose links, {placeholders} or **bold**/*italic* markers differ from the English:`);
+    broken.forEach(([k, problem]) => console.log(`  ${k}: ${problem}`));
+    process.exitCode = 1;
+  }
   console.log("");
+}
+
+// The French must keep the same link targets, {placeholders} and emphasis markers as the
+// English, or links break and placeholders show up as raw text on the page.
+function markupProblem(english, french) {
+  const sig = (t) => ({
+    links: (t.match(/\]\(([^)]+)\)/g) || []).sort().join(" "),
+    placeholders: (t.match(/\{\w+\}/g) || []).sort().join(" "),
+    bold: (t.match(/\*\*/g) || []).length,
+    italic: (t.replace(/\*\*/g, "").match(/\*/g) || []).length,
+  });
+  const a = sig(english), b = sig(french);
+  return Object.keys(a)
+    .filter((k) => a[k] !== b[k])
+    .map((k) => `${k} (en: ${a[k] || "none"} / fr: ${b[k] || "none"})`)
+    .join("; ");
 }
 
 // ---- CSV --------------------------------------------------------------------

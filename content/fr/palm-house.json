@@ -1,1 +1,48 @@
-{}
+{
+  "meta": {
+    "title": "Étude de cas : la Palm House",
+    "description": "Comment HCFM a reconstitué ce que les sources historiques pouvaient établir au sujet de la Palm House de Kew, et ce qu'elles ne pouvaient pas établir."
+  },
+  "intro": {
+    "eyebrow": "Étude de cas · Palm House de Kew",
+    "title": "Quand les plans n'étaient pas le bâtiment",
+    "lede": "À la Palm House de Kew, les plans du marché d'origine décrivaient une construction qui n'a finalement pas été exécutée."
+  },
+  "status": {
+    "published": "Exemple publié",
+    "kind": "Audit préalable de la construction"
+  },
+  "body": "Selon les ingénieurs chargés de la restauration, des plans ultérieurs dits « de récolement » contenaient de sérieuses inexactitudes. HCFM a reconstitué ce que les sources historiques pouvaient établir, identifié ce qu'elles ne pouvaient pas établir, et distingué les sources nécessaires au diagnostic de celles requises plus tard pour le chiffrage et l'appel d'offres.",
+  "findingsTitle": "Principales conclusions",
+  "figCaption": "Schéma illustratif montrant comment HCFM distingue les éléments documentés, les hypothèses et les contradictions entre sources. Il ne s'agit pas d'un relevé de la Palm House.",
+  "lessons": {
+    "eyebrow": "Ce que cela change pour votre projet",
+    "title": "Trois enseignements qui valent bien au-delà de Kew",
+    "items": [
+      {
+        "title": "De bonnes archives ne sont pas forcément les bonnes archives",
+        "body": "Un bâtiment bien documenté peut tout de même induire en erreur si ses plans consignent l'intention plutôt que l'exécution."
+      },
+      {
+        "title": "« De récolement » est une affirmation, pas une garantie",
+        "body": "Le titre d'un plan indique ce que son auteur voulait qu'il soit, pas s'il est exact."
+      },
+      {
+        "title": "Le diagnostic et l'appel d'offres n'appellent pas les mêmes sources",
+        "body": "Savoir distinguer les deux évite de payer un relevé systématique avant qu'il ne soit nécessaire."
+      }
+    ]
+  },
+  "documents": {
+    "label": "Documents complets disponibles sur demande",
+    "body": "L'étude de cas complète de 8 pages et l'exemple d'audit préalable de 35 pages sont en cours de finalisation. Demandez-en un exemplaire et nous vous l'enverrons dès qu'il sera disponible. Ou contactez-nous pour voir comment cette approche s'appliquerait à votre propre bâtiment.",
+    "request": "Demander l'étude de cas",
+    "dueDiligence": "À propos de la Construction Due Diligence →"
+  },
+  "ask": {
+    "title": "Votre bâtiment a-t-il des plans dont vous doutez ?",
+    "body": "C'est souvent le cas. Dites-nous ce dont vous disposez et quelle décision en dépend, et nous vous dirons comment HCFM pourrait le vérifier.",
+    "primary": "Parler de votre bâtiment",
+    "secondary": "Se renseigner sur le Claim Check"
+  }
+}

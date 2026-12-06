@@ -1,1 +1,66 @@
-{}
+{
+  "meta": {
+    "title": "À propos",
+    "description": "À propos de HCFM (Historical Construction Feasibility Model) : pourquoi il existe, les principes qui le guident et à qui il s'adresse."
+  },
+  "intro": {
+    "eyebrow": "À propos",
+    "title": "Pourquoi HCFM existe",
+    "lede": "Les décisions sur les bâtiments anciens sont souvent prises à partir de documents qui décrivent un autre bâtiment : celui qui a été conçu, et non celui qui a été construit, réparé et modifié. HCFM a été créé pour combler cet écart."
+  },
+  "instrument": {
+    "title": "Un instrument, et une discipline",
+    "p1": "HCFM (Historical Construction Feasibility Model), méthode d'analyse des sources de la construction ancienne, est un instrument de recherche et d'audit préalable de la construction fondé sur les sources. Il distingue l'intention de conception, l'exécution réelle, les interventions ultérieures et le bâti subsistant. Il étudie comment les bâtiments ont été physiquement construits sans prétendre connaître les informations historiques manquantes.",
+    "p2": "Il est aujourd'hui proposé au travers d'une évaluation documentaire, qui peut déboucher sur un Construction Claim Check — vérification d'une affirmation sur la construction — ou une Construction Due Diligence — audit préalable de la construction. Sa modélisation constructive par le calcul fait l'objet de recherches actives, présentées ouvertement comme telles."
+  },
+  "where": {
+    "title": "Où nous sommes",
+    "p1": "HCFM est développé à Narbonne, en France. Notre exemple publié est la Palm House de Kew, et nos recherches actuelles portent notamment sur des bâtiments en France.",
+    "p2": "Nous accueillons volontiers les demandes en français et en anglais."
+  },
+  "principles": {
+    "eyebrow": "Principes",
+    "title": "Ce à quoi nous nous tenons",
+    "items": [
+      {
+        "title": "Les sources avant le récit",
+        "body": "Chaque affirmation est rattachée à sa source et étiquetée selon la solidité de cet appui."
+      },
+      {
+        "title": "L'incertitude est un résultat",
+        "body": "Lorsque les sources ne justifient pas de réponse, HCFM le dit, et indique ce qui permettrait de trancher."
+      },
+      {
+        "title": "Des décisions, pas seulement de l'histoire",
+        "body": "Le travail vise ce que vous devez décider ensuite, et non à produire davantage de recherche pour elle-même."
+      },
+      {
+        "title": "Transparents sur notre propre statut",
+        "body": "Les services disponibles sont tenus séparés des recherches encore en cours."
+      },
+      {
+        "title": "Dans les limites professionnelles",
+        "body": "HCFM vient en appui des ingénieurs et des professionnels du patrimoine ; il ne s'y substitue pas."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "À qui cela s'adresse",
+    "items": [
+      "Architectes du patrimoine",
+      "Consultants en patrimoine",
+      "Ingénieurs structure intervenant sur le bâti ancien",
+      "Chefs de projet",
+      "Conseils techniques en bâtiment",
+      "Équipes de conception pluridisciplinaires",
+      "Propriétaires de domaines patrimoniaux",
+      "Propriétaires et maîtres d'ouvrage institutionnels",
+      "Financeurs et conseils menant un audit préalable à une acquisition ou à un projet",
+      "Musées, services d'archives et chercheurs en patrimoine"
+    ]
+  },
+  "ask": {
+    "title": "Vous souhaitez en savoir plus sur HCFM ?",
+    "body": "Que vous ayez un projet en tête ou que l'approche vous intrigue simplement, nous serons heureux d'en parler."
+  }
+}

@@ -1,1 +1,204 @@
-{}
+{
+  "site": {
+    "defaultTitle": "HCFM | Analyse constructive historique",
+    "titleTemplate": "%s | HCFM",
+    "description": "HCFM, méthode d'analyse des sources de la construction ancienne, pour les bâtiments anciens et fortement transformés. Sachez ce que les sources établissent, ce qui reste incertain et ce qu'il faut vérifier avant la prochaine décision de projet.",
+    "brandTop": "Historical Feasibility",
+    "brandName": "HCFM",
+    "homeAria": "Accueil HCFM"
+  },
+  "header": {
+    "skip": "Aller au contenu",
+    "ask": "Poser une question",
+    "askShort": "Question",
+    "openMenu": "Ouvrir le menu principal",
+    "mainNav": "Principal",
+    "mobileNav": "Mobile",
+    "home": "Accueil",
+    "contact": "Contact →",
+    "languageLabel": "Langue",
+    "switchTo": "English",
+    "switchToShort": "EN"
+  },
+  "nav": {
+    "how-it-works": "Méthode",
+    "evidence-assessment": "Évaluation documentaire",
+    "services": "Services",
+    "case-studies": "Études de cas",
+    "demonstrations": "Recherche",
+    "about": "À propos"
+  },
+  "footer": {
+    "tagline": "Sachez ce que les sources historiques établissent réellement avant d'engager votre projet.",
+    "writeDirect": "Écrivez-nous directement",
+    "languages": "Nous répondons en français ou en anglais.",
+    "boundary": "HCFM vient en appui des ingénieurs et des professionnels du patrimoine ; il ne s'y substitue pas. Lorsque la sécurité, la conception ou la conformité réglementaire sont en jeu, le professionnel dûment qualifié conserve seul la décision.",
+    "copyright": "HCFM · Historical Feasibility — analyse constructive historique",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions",
+    "groups": {
+      "services": {
+        "title": "Services",
+        "evidenceAssessment": "Évaluation documentaire",
+        "overview": "Vue d'ensemble et choix du service",
+        "claimCheck": "Construction Claim Check",
+        "dueDiligence": "Construction Due Diligence"
+      },
+      "understand": {
+        "title": "Comprendre HCFM",
+        "howItWorks": "Méthode",
+        "caseStudies": "Études de cas",
+        "palmHouse": "Palm House de Kew",
+        "faq": "Questions et réponses"
+      },
+      "research": {
+        "title": "Recherche",
+        "research": "Recherche en cours",
+        "collaboration": "Collaboration patrimoniale",
+        "about": "À propos de HCFM"
+      },
+      "talk": {
+        "title": "Nous écrire",
+        "ask": "Poser une question",
+        "assessment": "Demander une évaluation documentaire",
+        "caseStudy": "Demander l'étude de cas",
+        "walkthrough": "Demander une présentation commentée",
+        "contact": "Contact"
+      }
+    }
+  },
+  "askBand": {
+    "title": "Une question sur votre bâtiment ?",
+    "body": "Pas besoin d'un cahier des charges abouti. Dites-nous quelle décision vous devez prendre et nous vous dirons franchement si HCFM peut vous aider — sans engagement, et rien à acheter en ligne.",
+    "primary": "Poser une question",
+    "faqLink": "Ou consultez les questions fréquentes →"
+  },
+  "boundary": {
+    "label": "Périmètre d'intervention",
+    "p1": "HCFM vient en appui des ingénieurs et des professionnels du patrimoine ; il ne s'y substitue pas. HCFM analyse les sources historiques de la construction, les incertitudes et leur incidence sur la décision.",
+    "p2": "HCFM ne fournit ni conception structurelle, ni attestation de la sécurité structurelle, ni autorisation administrative, ni détermination du nombre de sondages ou de prélèvements, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Lorsque la sécurité, la conception ou la conformité réglementaire sont en jeu, le professionnel dûment qualifié conserve seul la décision."
+  },
+  "evidence": {
+    "documented": {
+      "label": "Documenté",
+      "plain": "Une source identifiable l'indique.",
+      "detail": "Indiqué dans une source identifiable. Cela ne signifie pas automatiquement que l'ouvrage a été exécuté ainsi."
+    },
+    "measured": {
+      "label": "Mesuré",
+      "plain": "Quelqu'un l'a observé ou relevé.",
+      "detail": "Issu d'une observation ou d'un relevé identifié, dont la méthode et l'incertitude sont consignées."
+    },
+    "calculated": {
+      "label": "Calculé / déduit",
+      "plain": "Obtenu à partir de données nommées.",
+      "detail": "Obtenu par une méthode explicite à partir de données nommées : chacun peut suivre et vérifier le raisonnement."
+    },
+    "assumption": {
+      "label": "Sous hypothèse",
+      "plain": "Vrai seulement si une hypothèse énoncée se vérifie.",
+      "detail": "Repose sur une donnée de scénario ou une hypothèse nommée, et non sur une observation historique."
+    },
+    "unresolved": {
+      "label": "Non résolu / contradiction",
+      "plain": "Les sources manquent ou se contredisent.",
+      "detail": "Les sources sont insuffisantes ou contradictoires. C'est consigné comme inconnu, jamais comblé en silence."
+    }
+  },
+  "chain": {
+    "nodes": [
+      "Intention de conception",
+      "Exécution d'origine",
+      "Interventions ultérieures",
+      "Bâti subsistant",
+      "État actuel"
+    ],
+    "caption": "HCFM maintient ces strates documentaires séparées."
+  },
+  "blueprint": {
+    "fabric1": "BÂTI DU MUR SUD",
+    "fabric2": "— DOCUMENTÉ",
+    "ridge1": "PROFIL DU FAÎTAGE",
+    "ridge2": "— SOUS HYPOTHÈSE",
+    "apex1": "HAUTEUR AU FAÎTE — SOURCES",
+    "apex2": "CONTRADICTOIRES",
+    "legendEstablished": "Établi",
+    "legendUncertain": "Incertain",
+    "legendContradiction": "Contradiction",
+    "drawing": "PLAN",
+    "revision": "IND. C",
+    "status": "ÉTAT : ANALYSE DES SOURCES"
+  },
+  "assessment": {
+    "eyebrow": "Pour commencer",
+    "heading": "Commencez par une évaluation documentaire",
+    "body": "Nous examinons les documents dont vous disposez, identifions ce qu'ils permettent d'établir et recommandons la prochaine investigation. Vous recevez une évaluation écrite et une proposition de mission clairement cadrée avant de vous engager plus avant.",
+    "forLabel": "Pour",
+    "forLine": "Collectivités, architectes, ingénieurs et entreprises du bâtiment, des édifices patrimoniaux emblématiques aux bâtiments sinistrés par un incendie.",
+    "coversTitle": "Ce que couvre l'évaluation",
+    "covers": [
+      "Documents examinés et lacunes significatives",
+      "Phases de construction identifiables à partir des sources",
+      "Ce qui peut être établi, et avec quel niveau de confiance",
+      "Sources complémentaires ou avis de spécialistes nécessaires",
+      "Une proposition pour l'étape suivante avec devis forfaitaire, ou une recommandation d'arrêter"
+    ],
+    "boundary": "Chaque évaluation porte sur un bâtiment ou un élément défini, dans un périmètre documentaire et de recherche convenu.",
+    "separate": "Les missions d'assurance, juridiques ou d'expertise judiciaire font l'objet d'un cadrage distinct.",
+    "cta": "Demander une évaluation documentaire",
+    "more": "En savoir plus sur l'évaluation →"
+  },
+  "palmFindings": [
+    "Module de 29 travées reconstitué à partir de sources d'époque.",
+    "Disposition structurelle à deux niveaux retrouvée dans la source principale.",
+    "Une contradiction interne à la principale source de 1848, mise en évidence puis résolue grâce à des sources ultérieures du projet.",
+    "Investigations ciblées de diagnostic distinguées du relevé systématique exigé ensuite pour l'appel d'offres."
+  ],
+  "commissionSteps": [
+    {
+      "title": "Définir la décision",
+      "body": "Pas « étudier le bâtiment ». Quelle décision concrète faut-il prendre ?"
+    },
+    {
+      "title": "Figer les hypothèses",
+      "body": "Que suppose actuellement le projet au sujet du bâtiment ?"
+    },
+    {
+      "title": "Reconstituer les sources",
+      "body": "Plans, devis descriptifs, archives, littérature technique, travaux ultérieurs et relevés sont chacun rangés dans la bonne strate documentaire."
+    },
+    {
+      "title": "Identifier les incertitudes actives",
+      "body": "HCFM distingue les faits établis, les calculs, les hypothèses, les contradictions et les inconnues."
+    },
+    {
+      "title": "Tester l'incidence sur la décision",
+      "body": "Lever l'incertitude changerait-il réellement la prochaine action ?"
+    },
+    {
+      "title": "Remettre le rapport",
+      "body": "Recommandation claire, traçabilité des sources, registre des inconnues et limites professionnelles."
+    }
+  ],
+  "services": {
+    "claimCheck": {
+      "name": "Construction Claim Check",
+      "short": "Claim Check",
+      "tagline": "Une affirmation. Une réponse circonscrite.",
+      "ask": "Se renseigner sur le Claim Check"
+    },
+    "dueDiligence": {
+      "name": "Construction Due Diligence",
+      "short": "Due Diligence",
+      "tagline": "Quand la décision dépasse une seule affirmation.",
+      "ask": "Parler d'une Due Diligence"
+    }
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Cette page est introuvable.",
+    "body": "L'adresse a peut-être changé, ou la page n'est pas encore publiée. Repartez de la page d'accueil, ou écrivez-nous et nous vous orienterons.",
+    "home": "Aller à la page d'accueil",
+    "ask": "Poser une question"
+  }
+}

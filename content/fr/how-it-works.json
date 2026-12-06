@@ -1,1 +1,114 @@
-{}
+{
+  "meta": {
+    "title": "La méthode HCFM",
+    "description": "Comment HCFM analyse les sources de la construction historique : distinguer la conception de l'exécution et des changements ultérieurs, étiqueter chaque affirmation selon ses sources et vérifier quelles incertitudes comptent pour votre décision."
+  },
+  "intro": {
+    "eyebrow": "Méthode",
+    "title": "Une analyse des sources, pas un récit historique",
+    "lede": "HCFM s'appuie sur des états documentaires structurés, des calculs déterministes et une relecture humaine pour montrer ce que les sources historiques étayent réellement, et ce qu'elles n'étayent pas."
+  },
+  "short": {
+    "eyebrow": "En bref",
+    "title": "Quatre étapes, en termes simples",
+    "items": [
+      {
+        "title": "Rassembler",
+        "body": "Plans, devis descriptifs, archives, mémoires, travaux ultérieurs et relevés : tout ce qui touche à la question."
+      },
+      {
+        "title": "Séparer",
+        "body": "Garder distincts l'intention de conception, l'exécution d'origine, les changements ultérieurs et le bâti actuel au lieu de les confondre."
+      },
+      {
+        "title": "Étiqueter",
+        "body": "Donner une étiquette à chaque affirmation, pour voir d'un coup d'œil jusqu'où l'on peut s'y fier."
+      },
+      {
+        "title": "Décider",
+        "body": "Vérifier quelles incertitudes changeraient réellement votre prochaine action, et dire ce qui permettrait de les lever."
+      }
+    ]
+  },
+  "core": {
+    "eyebrow": "L'idée centrale",
+    "title": "Un bâtiment, plusieurs versions de lui-même",
+    "body": "Un plan de conception établit une proposition. Il n'établit pas à lui seul ce qui a été construit. HCFM traite chaque étape de la vie d'un bâtiment comme une strate documentaire distincte, afin que les informations sur l'une ne soient jamais appliquées en silence à une autre."
+  },
+  "labels": {
+    "eyebrow": "Étiquettes",
+    "title": "Chaque affirmation porte une étiquette",
+    "body": "Ces cinq étiquettes structurent chaque conclusion HCFM. Chacune a sa couleur et sa forme, pour rester lisible à l'impression, à l'écran et pour les personnes daltoniennes. « Non résolu » est un résultat légitime, pas un vide à combler discrètement.",
+    "note": "Les étiquettes indiquent dans quelle mesure une *affirmation historique* est étayée. Elles sont distinctes des indications d'état d'avancement comme « prototype de recherche », qui décrivent la maturité d'une partie du *logiciel* HCFM. L'une n'implique jamais l'autre."
+  },
+  "adds": {
+    "eyebrow": "Pourquoi ne pas simplement faire appel à un historien ?",
+    "title": "Ce qu'apporte HCFM",
+    "items": [
+      {
+        "title": "Provenance des sources",
+        "body": "D'où vient réellement une affirmation ?"
+      },
+      {
+        "title": "Indépendance des sources",
+        "body": "Cinq références sont-elles vraiment cinq sources, ou cinq descendantes du même plan ?"
+      },
+      {
+        "title": "Rigueur entre projet et exécution",
+        "body": "Un élément a-t-il été projeté, prescrit, exécuté, réparé, ou simplement repris par des auteurs ultérieurs ?"
+      },
+      {
+        "title": "Histoires constructives possibles",
+        "body": "Lorsque plusieurs histoires physiques restent compatibles avec les sources, HCFM garde ces possibilités ouvertes au lieu d'inventer une certitude."
+      },
+      {
+        "title": "Inconnues encadrées",
+        "body": "« Inconnu » est un résultat d'analyse lorsque les sources ne justifient pas de réponse."
+      },
+      {
+        "title": "Caractère déterminant pour la décision",
+        "body": "Une incertitude ne compte que si la lever pourrait changer ce que vous faites."
+      },
+      {
+        "title": "Vérifiabilité",
+        "body": "Calculs, hypothèses, contradictions et dépendances entre sources restent visibles au lieu de disparaître dans un récit."
+      }
+    ]
+  },
+  "commission": {
+    "eyebrow": "Travailler avec nous",
+    "status": "Disponible",
+    "title": "Déroulement d'une mission"
+  },
+  "pipeline": {
+    "eyebrow": "L'instrument",
+    "status": "Recherche en cours",
+    "title": "Des sources aux scénarios constructifs",
+    "lede": "À plus long terme, HCFM vise à montrer non seulement ce que disent les documents, mais aussi comment un bâtiment a pu être physiquement assemblé. Les étapes de calcul ci-dessous sont des prototypes de recherche, présentés ouvertement avec leurs limites. Elles ne font pas encore partie des services proposés.",
+    "stage": "Étape {n}",
+    "items": [
+      {
+        "title": "Mesurer",
+        "body": "Réunir les dimensions issues des relevés, des numérisations et des documents, chacune consignée avec sa méthode et son incertitude."
+      },
+      {
+        "title": "Décomposer",
+        "body": "Découper la structure en éléments identifiables : murs, baies, arcs, appuis et leurs matériaux."
+      },
+      {
+        "title": "Reconstituer",
+        "body": "Élaborer des scénarios constructifs vérifiables, chaque hypothèse étant énoncée, plutôt qu'un seul récit assuré."
+      },
+      {
+        "title": "Évaluer",
+        "body": "Confronter les scénarios aux sources et consigner ce qui est étayé, ce qui ne l'est pas et ce qui reste ouvert."
+      }
+    ],
+    "researchLink": "Voir la recherche en cours →",
+    "walkthrough": "Demander une présentation commentée →"
+  },
+  "ask": {
+    "title": "Comment cela s'appliquerait-il à votre bâtiment ?",
+    "body": "Décrivez le bâtiment et la question qui se pose. Nous vous expliquerons comment HCFM l'aborderait, et s'il s'agit du bon outil."
+  }
+}

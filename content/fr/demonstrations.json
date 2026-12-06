@@ -1,1 +1,82 @@
-{}
+{
+  "meta": {
+    "title": "Recherche en cours",
+    "description": "Les travaux de recherche de HCFM sur la manière dont les bâtiments anciens ont pu être construits : géométrie des relevés, maçonnerie, baies, arcs et séquences de construction, chacun présenté avec son état d'avancement et ses limites."
+  },
+  "intro": {
+    "eyebrow": "Recherche en cours",
+    "title": "Comment a-t-il été physiquement construit ?",
+    "lede": "Parallèlement à ses services, HCFM développe des outils pour étudier comment les bâtiments anciens ont pu être construits : de la géométrie mesurée aux éléments pris un à un, jusqu'à l'ordre dans lequel les travaux devaient s'enchaîner. Nous montrons ce travail ouvertement, avec son état d'avancement et ses limites."
+  },
+  "why": {
+    "eyebrow": "Pourquoi montrer un travail inachevé ?",
+    "title": "Parce que la transparence sur l'état d'avancement est l'essentiel",
+    "p1": "HCFM existe pour distinguer ce qui est établi de ce qui est supposé. Son propre logiciel est soumis à la même exigence. Chaque travail de recherche ci-dessous indique son état d'avancement, et ses limites sont écrites juste à côté, pas cachées en petits caractères.",
+    "p2": "Un résultat « bloqué » ou « inconnu » est un résultat valable, pas une erreur. Aucune de ces recherches n'est encore proposée comme service. Les services actuels reposent sur la méthode d'analyse des sources de HCFM, décrite dans la page [Méthode](/how-it-works)."
+  },
+  "schematic": {
+    "aria": "Schéma d'un arc de neuf voussoirs sur cintre en bois",
+    "keystone": "CLÉ",
+    "centering": "CINTRE (PROVISOIRE)",
+    "caption": "Illustration schématique · pas un résultat du logiciel"
+  },
+  "status": {
+    "preparation": "En préparation",
+    "prototype": "Prototype de recherche",
+    "synthetic": "Exemple synthétique",
+    "early": "Recherche exploratoire"
+  },
+  "current": {
+    "title": "Recherches en cours",
+    "limitsLabel": "Limites",
+    "items": {
+      "survey": {
+        "title": "Géométrie des relevés",
+        "question": "Que mesure le bâtiment, aujourd'hui ?",
+        "body": "Visualiser la géométrie numérisée d'un bâtiment réel, avec les informations sur sa source et les zones mesurées.",
+        "limit": "Ne montre que la géométrie observée. La construction cachée n'est jamais présentée comme un fait."
+      },
+      "masonry": {
+        "title": "Assises de maçonnerie",
+        "question": "Comment un mur est-il constitué ?",
+        "body": "Les assises, les matériaux et les joints d'un mur, chaque élément pouvant être sélectionné et décrit.",
+        "limit": "Exemple synthétique, avec moellons et joints idéalisés. Ce n'est le relevé d'aucun mur historique."
+      },
+      "openings": {
+        "title": "Baies, linteaux et étaiements provisoires",
+        "question": "Qu'est-ce qui doit être en place, et avant quoi ?",
+        "body": "Les éléments permanents et provisoires autour d'une baie, et les dépendances entre eux.",
+        "limit": "Exemple synthétique. Les questions d'ingénierie restent volontairement ouvertes, sans réponse."
+      },
+      "arches": {
+        "title": "Arcs et cintres",
+        "question": "Comment un arc s'élève-t-il, pierre par pierre ?",
+        "body": "Parcourir pas à pas voussoirs, clé et cintre, et comparer des scénarios avec différents nombres de pierres.",
+        "limit": "Exemple synthétique, testé par son auteur. Ce n'est ni une évaluation structurelle ni une validation."
+      },
+      "sequence": {
+        "title": "Séquence de construction et ressources",
+        "question": "Qu'est-ce qui contraint l'ordre des travaux ?",
+        "body": "Explorer comment les opérations dépendent les unes des autres et des ressources disponibles.",
+        "limit": "Recherche exploratoire. Aucun planning historique ni aucune date d'achèvement n'est produit ou publié."
+      }
+    }
+  },
+  "walkthrough": {
+    "eyebrow": "Voyez par vous-même",
+    "title": "Demander une présentation commentée",
+    "body": "Des versions interactives seront publiées ici une fois leurs résultats vérifiés. D'ici là, nous présentons volontiers ces recherches aux professionnels, aux chercheurs et aux équipes patrimoniales lors d'un court appel.",
+    "cta": "Demander une présentation commentée"
+  },
+  "collab": {
+    "eyebrow": "Travailler avec nous",
+    "title": "Collaboration de recherche",
+    "body": "Nous recherchons, avec des organismes patrimoniaux, de petits éléments architecturaux bien documentés à étudier, afin de confronter ces recherches à des sources réelles.",
+    "link": "À propos de la collaboration patrimoniale →"
+  },
+  "ask": {
+    "title": "La recherche vous intéresse ?",
+    "body": "Que vous soyez ingénieur, chercheur, archiviste ou simplement curieux, nous répondons volontiers à vos questions sur l'orientation de ces travaux.",
+    "primary": "Poser une question sur la recherche"
+  }
+}

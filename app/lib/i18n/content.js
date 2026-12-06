@@ -51,7 +51,15 @@ export function getContent(locale, ns) {
   const en = content.en[ns];
   if (!en) throw new Error(`Unknown content namespace: ${ns}`);
   if (locale === "en") return en;
+  // Outside preview builds, unreviewed French never reaches the page: a content file is used
+  // only once all of it has been signed off. (This covers 404 pages and form errors too, not
+  // just whole pages.)
+  if (!I18N_PREVIEW && !namespaceSignedOff(ns, locale)) return en;
   return overlay(en, content[locale]?.[ns]);
+}
+
+function namespaceSignedOff(ns, locale) {
+  return blockStatuses(ns, locale).every((b) => b.status === "reviewed" || b.status === "stale");
 }
 
 export function blockStatuses(ns, locale = "fr") {

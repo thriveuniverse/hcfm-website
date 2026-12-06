@@ -1,1 +1,86 @@
-{}
+{
+  "meta": {
+    "title": "Construction Due Diligence",
+    "description": "Construction Due Diligence — audit préalable de la construction pour une décision de projet en cours impliquant plusieurs incertitudes historiques qui interagissent. Commence par une évaluation documentaire et une proposition de mission clairement cadrée."
+  },
+  "intro": {
+    "eyebrow": "Construction Due Diligence — audit préalable de la construction",
+    "title": "Quand la décision dépasse une seule affirmation.",
+    "lede": "HCFM reconstitue l'histoire constructive utile, distingue la conception de l'exécution et des interventions ultérieures, identifie les états constructifs concurrents et détermine quelles incertitudes sont déterminantes pour la décision que vous vous apprêtez à prendre."
+  },
+  "answer": {
+    "lead": "Le résultat n'est pas simplement « plus de recherche ». C'est une réponse structurée à ces questions :",
+    "questions": "Que savons-nous ? Que ne savons-nous pas ? Qu'est-ce qui permettrait de trancher ? Et trancher changerait-il l'action ?"
+  },
+  "situations": {
+    "eyebrow": "Situations types",
+    "title": "Là où la Due Diligence fait la différence",
+    "items": [
+      {
+        "title": "Stratégie d'investigation",
+        "body": "Décider où des sondages ou des investigations destructives réduiront réellement le risque."
+      },
+      {
+        "title": "Hypothèses avant conception",
+        "body": "Vérifier ce que l'équipe de conception suppose de la structure existante avant que cela ne soit intégré au projet."
+      },
+      {
+        "title": "Audit patrimonial préalable",
+        "body": "Comprendre ce qui est d'origine, modifié ou remplacé avant des travaux importants."
+      },
+      {
+        "title": "Priorisation des relevés",
+        "body": "Distinguer ce qui est nécessaire au diagnostic aujourd'hui de ce qui le sera plus tard pour le chiffrage et l'appel d'offres."
+      },
+      {
+        "title": "Acquisition et financement",
+        "body": "Donner aux propriétaires, aux financeurs et à leurs conseils un état clair des risques constructifs connus et inconnus."
+      }
+    ],
+    "otherTitle": "Autre chose ?",
+    "otherBody": "Si une décision dépend de la manière dont un bâtiment ancien a été construit, la question mérite d'être posée.",
+    "otherLink": "Décrivez-la-nous →"
+  },
+  "process": {
+    "title": "Déroulement de la mission"
+  },
+  "report": {
+    "eyebrow": "Ce que vous recevez",
+    "title": "Le rapport",
+    "items": [
+      {
+        "title": "Note de synthèse pour la décision",
+        "body": "La recommandation, formulée pour que votre équipe, votre client ou votre financeur puisse agir."
+      },
+      {
+        "title": "Annexe des sources",
+        "body": "Chaque source, sa strate documentaire, et ce qu'elle peut ou ne peut pas établir."
+      },
+      {
+        "title": "Registre des inconnues",
+        "body": "Les questions ouvertes, pourquoi elles comptent, et ce qui permettrait de résoudre chacune."
+      },
+      {
+        "title": "Limites professionnelles",
+        "body": "Un énoncé clair du point où le jugement de l'ingénieur, du concepteur ou de l'autorité compétente prend le relais."
+      }
+    ],
+    "palm": "Voir l'exemple de la Palm House",
+    "request": "Demander l'exemple de 35 pages"
+  },
+  "scope": {
+    "title": "Par la conversation, pas par un panier d'achat.",
+    "body": "La Due Diligence est cadrée au cas par cas. Elle commence par une [évaluation documentaire](/evidence-assessment) des documents dont vous disposez, et vous recevez une proposition de mission clairement cadrée et un devis forfaitaire avant de vous engager plus avant.",
+    "primary": "Demander une évaluation documentaire",
+    "secondary": "Parler d'une Due Diligence"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Bon à savoir"
+  },
+  "ask": {
+    "title": "Une décision à prendre sur un bâtiment ancien ?",
+    "body": "Une brève description du projet et de la décision suffit pour commencer. Nous reviendrons vers vous avec des questions, et un avis franc sur le caractère proportionné d'une Due Diligence.",
+    "primary": "Parler d'une Due Diligence"
+  }
+}

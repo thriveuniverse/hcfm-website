@@ -1,1 +1,60 @@
-{}
+{
+  "meta": {
+    "title": "Collaboration patrimoniale",
+    "description": "De petites études pilotes au périmètre clairement défini avec des musées, des services d'archives et des équipes patrimoniales : un élément architectural, une question de recherche et des résultats exploitables. Demandes bienvenues en français ou en anglais."
+  },
+  "intro": {
+    "eyebrow": "Collaboration patrimoniale",
+    "title": "De petites études pilotes, menées avec soin",
+    "lede": "Pour les musées, les services d'archives, les services patrimoniaux et les équipes de conservation qui s'intéressent à la manière dont un bâtiment a été construit, et souhaitent vérifier ce que les sources permettent réellement d'étayer."
+  },
+  "pilot": {
+    "eyebrow": "À quoi ressemble une étude pilote",
+    "title": "Volontairement modeste, pour être bien menée",
+    "items": [
+      {
+        "label": "Un élément",
+        "body": "Par exemple une seule travée de fenêtre ou une courte portion de mur, avec sa baie et ses appuis."
+      },
+      {
+        "label": "Une question",
+        "body": "Convenue avec vous, pour que le résultat soit utile à votre équipe, pas seulement à nous."
+      },
+      {
+        "label": "Une comparaison",
+        "body": "Au moins une vérification indépendante, comme un relevé de mesures, un mémoire, un relevé ou une dimension physique."
+      }
+    ]
+  },
+  "outputs": {
+    "title": "Ce que reçoit votre organisme",
+    "items": [
+      "Une note de recherche illustrée et concise, en français ou en anglais.",
+      "Une vue 3D de l'élément choisi, avec les sources et les hypothèses visibles.",
+      "Un tableau de quantités, uniquement si les sources le permettent.",
+      "Une courte explication visuelle pour la médiation, selon des conditions de réutilisation convenues."
+    ]
+  },
+  "principles": {
+    "title": "Notre manière de travailler",
+    "items": [
+      "Nous commençons par une évaluation documentaire. Si les sources ne permettent pas une étude utile, nous le disons et proposons un autre élément.",
+      "Les modalités d'accès, les crédits et les conditions de reproduction et de publication sont d'abord convenus par écrit.",
+      "Votre équipe peut corriger les erreurs factuelles avant toute diffusion.",
+      "Les illustrations de recherche sont clairement distinguées des résultats qui ont passé les vérifications techniques.",
+      "Un accès ou une collaboration ne vaut jamais caution institutionnelle de HCFM."
+    ]
+  },
+  "narbonne": {
+    "eyebrow": "Près de chez nous",
+    "status": "Piste de recherche",
+    "title": "Narbonne",
+    "p1": "HCFM est développé à Narbonne, et nous aimerions commencer près de chez nous. Nous souhaiterions étudier, avec des professionnels du patrimoine locaux, un petit élément bien documenté de l'architecture narbonnaise du XIXe siècle.",
+    "p2": "Il s'agit d'une piste de recherche, pas d'une collaboration convenue. Si vous travaillez avec le patrimoine, les archives ou les musées de Narbonne, nous serions heureux d'échanger avec vous."
+  },
+  "ask": {
+    "title": "Vous avez en tête un bâtiment, un élément ou une question ?",
+    "body": "Parlez-nous-en, ainsi que des documents dont vous disposez. Nous vous dirons si une petite étude pilote pourrait être utile, sans engagement de part et d'autre.",
+    "primary": "Parler d'une collaboration"
+  }
+}

@@ -1,1 +1,161 @@
-{}
+{
+  "meta": {
+    "title": "HCFM | Analyse constructive historique",
+    "description": "HCFM, méthode d'analyse des sources de la construction ancienne, pour les bâtiments anciens et fortement transformés. Sachez ce que les sources établissent, ce qui reste incertain et ce qu'il faut vérifier avant la prochaine décision de projet."
+  },
+  "hero": {
+    "eyebrow": "Analyse constructive historique",
+    "title": "Sachez ce que les sources historiques établissent réellement avant d'engager votre projet.",
+    "lede": "Les bâtiments anciens arrivent avec des plans, des archives et des récits qui se contredisent souvent. HCFM détermine sur lesquels vous pouvez vous appuyer, lesquels non, et ce qu'il faut vérifier avant d'engager des dépenses de conception, de relevé ou de travaux.",
+    "sub": "Audit préalable de la construction pour les bâtiments anciens et fortement transformés, au service des architectes du patrimoine, des ingénieurs, des propriétaires de bâtiments patrimoniaux et de ceux qui les financent.",
+    "primary": "Parlez-nous de votre bâtiment",
+    "secondary": "Découvrir la méthode",
+    "tagline": "Pas une histoire de plus du bâtiment.",
+    "taglineStrong": "Un outil d'aide à la décision.",
+    "figCaption": "Fig. 1 — Schéma illustratif de la manière dont HCFM étiquette les sources sur un ouvrage : ce qui est documenté, ce qui repose sur une hypothèse et où les sources se contredisent. Il ne s'agit pas du relevé d'un bâtiment réel."
+  },
+  "oneMinute": {
+    "eyebrow": "HCFM en une minute",
+    "title": "Ce que c'est, pourquoi c'est utile et ce que vous obtenez",
+    "items": [
+      {
+        "title": "Le problème",
+        "body": "Les bâtiments anciens accumulent des documents qui se superposent : ce qui a été conçu, ce qui a réellement été exécuté, ce qui a été réparé ensuite. Ils se contredisent souvent, et il est facile de se fier au mauvais."
+      },
+      {
+        "title": "Ce que fait HCFM",
+        "body": "Nous reconstituons les sources, gardons chaque état du bâtiment séparé et qualifions chaque affirmation selon la solidité de ses appuis, du documenté et mesuré jusqu'au non résolu."
+      },
+      {
+        "title": "Ce que vous obtenez",
+        "body": "Une réponse écrite et claire : ce sur quoi vous pouvez vous appuyer, ce sur quoi vous ne pouvez pas, et les vérifications précises qui valent la peine avant votre prochaine décision. Rien n'est noyé dans un récit."
+      }
+    ]
+  },
+  "exampleIntro": {
+    "eyebrow": "Un exemple concret",
+    "title": "À quoi ressemble une conclusion HCFM",
+    "lede": "Chaque source est lue pour ce qu'elle peut et ne peut pas dire, puis reçoit une étiquette. Le résultat est un énoncé simple de ce sur quoi s'appuyer et de ce qu'il faut faire ensuite.",
+    "labelsLink": "Ce que signifient les cinq étiquettes →",
+    "palmLink": "Voir un exemple réel : la Palm House →"
+  },
+  "example": {
+    "claimLabel": "L'affirmation à vérifier",
+    "illustrative": "Exemple illustratif · pas un bâtiment réel",
+    "claim": "« Le plan d'origine montre la toiture telle qu'elle a été construite. »",
+    "colSource": "Source",
+    "colSays": "Ce qu'elle nous apprend",
+    "colLabel": "Étiquette",
+    "rows": [
+      {
+        "source": "Plan du marché, tel que signé",
+        "says": "Montre douze fermes de toiture régulièrement espacées."
+      },
+      {
+        "source": "Mémoire de l'entrepreneur",
+        "says": "Facture dix fermes et deux « fermes renforcées »."
+      },
+      {
+        "source": "Plan ultérieur dit « de récolement »",
+        "says": "Reprend le plan du marché trait pour trait. Une copie, pas une confirmation indépendante."
+      },
+      {
+        "source": "Relevé récent des travées accessibles",
+        "says": "Espacement des fermes mesuré dans quatre travées."
+      },
+      {
+        "source": "Nombre de fermes sur toute la toiture",
+        "says": "Dix, déduit de l'espacement mesuré et de la longueur de la toiture. Concorde avec le mémoire."
+      },
+      {
+        "source": "Travées inaccessibles",
+        "says": "Supposées suivre le même espacement. Pas encore vues."
+      },
+      {
+        "source": "Nature des deux fermes renforcées",
+        "says": "Aucune description conservée. Les sources ne permettent pas de trancher."
+      }
+    ],
+    "findingLabel": "Conclusion",
+    "finding": "L'affirmation n'est **pas étayée**. Le plan consigne l'intention de conception, pas ce qui a été exécuté. Deux des fermes d'origine restent non résolues.",
+    "decisionLabel": "Ce que cela change pour la décision",
+    "decision": "Ne concevez pas la réparation de la toiture à partir du plan. Faites plutôt une seule inspection ciblée des deux fermes renforcées avant le chiffrage. Inutile de relever toute la toiture."
+  },
+  "triggers": {
+    "eyebrow": "Est-ce pour vous ?",
+    "title": "Les moments où HCFM est le plus utile",
+    "lede": "Si l'une de ces situations vous parle, cela vaut la peine d'en discuter, même si vous ne savez pas encore exactement ce qu'il vous faut.",
+    "cta": "Décrivez votre situation",
+    "items": [
+      "Vous êtes sur le point de commander des sondages destructifs et voulez bien les cibler.",
+      "La conception va s'appuyer sur des plans anciens ou des plans dits « de récolement ».",
+      "Deux sources ne s'accordent pas sur la manière dont un élément a été construit.",
+      "Une acquisition, une demande de financement ou un dossier de projet repose sur une affirmation historique.",
+      "Une entreprise ou un consultant affirme que « tout est d'origine » et vous voulez en être sûr.",
+      "Vous devez expliquer clairement à un client ou à un financeur ce qui est connu et ce qui ne l'est pas."
+    ]
+  },
+  "problem": {
+    "title": "Un bâtiment ancien a rarement une seule histoire",
+    "body": "Les plans de conception montrent ce qui était prévu. Les documents de chantier peuvent montrer ce qui a réellement été exécuté. Les réparations ultérieures introduisent de nouveaux matériaux. Dommages de guerre, reconstructions, modifications non documentées et plans de récolement inexacts peuvent créer plusieurs états constructifs différents dans ce qui ressemble à un seul bâtiment. L'erreur coûteuse consiste à traiter tous ces documents comme s'ils décrivaient le même objet physique."
+  },
+  "palm": {
+    "eyebrow": "Étude de cas",
+    "status": "Exemple publié",
+    "title": "Un bâtiment peut avoir d'excellentes archives et pourtant de mauvais plans",
+    "body": "À la Palm House de Kew, les plans du marché d'origine décrivaient une construction qui n'a finalement pas été exécutée. Selon les ingénieurs chargés de la restauration, des plans ultérieurs dits « de récolement » contenaient de sérieuses inexactitudes. HCFM a reconstitué ce que les sources historiques pouvaient établir, identifié ce qu'elles ne pouvaient pas établir, et distingué les sources nécessaires au diagnostic de celles requises plus tard pour le chiffrage et l'appel d'offres.",
+    "read": "Lire l'étude de cas",
+    "request": "Demander les rapports complets"
+  },
+  "value": {
+    "eyebrow": "Pourquoi cela en vaut la peine",
+    "title": "Y voir clair avant de s'engager",
+    "items": [
+      {
+        "title": "Dépenser le budget d'investigation là où il compte",
+        "body": "Cibler relevés et sondages sur les incertitudes qui changeraient réellement la décision."
+      },
+      {
+        "title": "Éviter de concevoir sur de mauvais plans",
+        "body": "Savoir quels plans consignent l'intention, lesquels consignent l'exécution, et lesquels sont des copies de copies."
+      },
+      {
+        "title": "Exposer la situation avec assurance",
+        "body": "Donner aux clients, aux financeurs et aux équipes un état clair de ce qui est connu, de ce qui ne l'est pas, et pourquoi."
+      },
+      {
+        "title": "Garder la traçabilité",
+        "body": "Chaque conclusion renvoie à ses sources, à ses hypothèses et à ses contradictions, pour que d'autres puissent la vérifier."
+      }
+    ]
+  },
+  "start": {
+    "leadsTo": "Une évaluation peut déboucher sur un [Construction Claim Check — vérification d'une affirmation sur la construction](/claim-check), une [Construction Due Diligence — audit préalable de la construction](/due-diligence) ou l'intervention de spécialistes. [Vous ne savez pas ce qu'il vous faut ? Répondez à une question →](/services#finder)"
+  },
+  "research": {
+    "eyebrow": "Recherche",
+    "status": "En cours",
+    "title": "Comment a-t-il été physiquement construit ?",
+    "body": "Au-delà des services, HCFM développe des outils pour étudier comment les bâtiments anciens ont pu être construits : géométrie des relevés, maçonnerie, arcs et séquences de construction. Chacun indique clairement ce qu'il montre et ce qu'il ne montre pas encore.",
+    "link": "Voir la recherche →",
+    "walkthrough": "Demander une présentation commentée →"
+  },
+  "collab": {
+    "eyebrow": "Collaboration",
+    "title": "Musées, services d'archives et équipes patrimoniales",
+    "body": "Nous souhaitons mener avec des organismes patrimoniaux de petites études pilotes au périmètre clairement défini : un élément architectural, une question de recherche et des résultats exploitables. Demandes bienvenues en français ou en anglais.",
+    "link": "En savoir plus sur la collaboration →"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Questions fréquentes",
+    "lede": "Les réponses courtes. Vous en trouverez d'autres sur la page des questions.",
+    "link": "Toutes les questions et réponses →"
+  },
+  "ask": {
+    "title": "Prêt à vérifier une affirmation, ou à parler d'une décision ?",
+    "body": "Parlez-nous du bâtiment et de la décision à prendre. Quelques lignes suffisent. Nous vous répondrons personnellement et vous dirons franchement si HCFM peut vous aider.",
+    "primary": "Poser une question",
+    "secondary": "Demander une évaluation documentaire"
+  }
+}

@@ -1,1 +1,36 @@
-{}
+{
+  "meta": {
+    "title": "Évaluation documentaire",
+    "description": "Commencez par une évaluation documentaire : nous examinons les documents dont vous disposez, identifions ce qu'ils permettent d'établir et recommandons la prochaine investigation, avec une évaluation écrite et une proposition de mission clairement cadrée avant tout engagement sur la suite."
+  },
+  "intro": {
+    "eyebrow": "Évaluation documentaire"
+  },
+  "leadsTo": {
+    "eyebrow": "Après l'évaluation",
+    "title": "Sur quoi elle peut déboucher",
+    "lede": "L'évaluation vous dit ce que les documents permettent ou non d'étayer. Elle se conclut par une proposition pour l'étape suivante, ou par une recommandation franche d'arrêter. Selon ce qu'elle révèle, l'étape suivante peut être :",
+    "items": {
+      "claimCheck": {
+        "name": "Construction Claim Check — vérification d'une affirmation sur la construction",
+        "body": "Lorsque la question se ramène à une affirmation précise sur le bâtiment."
+      },
+      "dueDiligence": {
+        "name": "Construction Due Diligence — audit préalable de la construction",
+        "body": "Lorsqu'une décision de projet dépend de plusieurs incertitudes qui interagissent."
+      },
+      "specialist": {
+        "name": "Intervention de spécialistes",
+        "body": "Lorsque les documents appellent un relevé, une ingénierie ou une compétence en conservation que HCFM ne remplace pas."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Avant de faire une demande"
+  },
+  "ask": {
+    "title": "Vous avez des documents à nous soumettre ?",
+    "body": "Joignez-les ou partagez un lien. Inutile de les résumer au préalable. Nous confirmerons le périmètre de l'évaluation avant tout démarrage."
+  }
+}

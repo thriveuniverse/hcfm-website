@@ -1,1 +1,58 @@
-{}
+{
+  "privacy": {
+    "meta": {
+      "title": "Politique de confidentialité",
+      "description": "Comment HCFM traite les informations que vous transmettez par ce site."
+    },
+    "eyebrow": "Mentions légales",
+    "title": "Politique de confidentialité",
+    "draftLabel": "Projet — en attente de relecture juridique",
+    "draftBody": "Ce texte provisoire ne sert qu'à structurer la page. Il doit être relu par un juriste avant la mise en ligne du site, en même temps que les conditions des missions payantes.",
+    "sections": [
+      {
+        "title": "Qui sommes-nous",
+        "body": "HCFM (Historical Construction Feasibility Model) [dénomination sociale et adresse du siège à compléter] fournit à des clients professionnels des analyses des sources de la construction historique."
+      },
+      {
+        "title": "Ce que nous collectons",
+        "body": "Lorsque vous utilisez le formulaire de contact, nous collectons votre nom, votre adresse électronique, votre organisme, la personne ou le service pour le compte duquel vous écrivez (le cas échéant), l'objet de votre demande, votre mode de réponse préféré, votre numéro de téléphone (uniquement si vous choisissez de le donner), votre message, les fichiers que vous choisissez de joindre et les liens vers des documents que vous partagez, afin de répondre à votre demande. Les demandes et les pièces jointes nous parviennent par courrier électronique. Ce site n'utilise ni cookies ni scripts de suivi au-delà de ce qui est strictement nécessaire à son fonctionnement."
+      },
+      {
+        "title": "Comment nous les utilisons",
+        "body": "Les informations de votre demande servent uniquement à vous répondre et, si une mission est engagée, à l'exécuter. Nous ne vendons ni ne communiquons vos données à des tiers à des fins commerciales."
+      },
+      {
+        "title": "Vos droits",
+        "body": "Vous pouvez nous demander quelles données personnelles nous détenons à votre sujet, en demander la rectification ou l'effacement, ou vous opposer à leur utilisation, en nous écrivant à [adresse de contact pour la protection des données à compléter]."
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Conditions",
+      "description": "Conditions d'utilisation du site et conditions générales de mission de HCFM."
+    },
+    "eyebrow": "Mentions légales",
+    "title": "Conditions",
+    "draftLabel": "Projet — en attente de relecture juridique",
+    "draftBody": "Cette page n'est qu'une structure provisoire. Les conditions générales complètes des missions Construction Claim Check et Construction Due Diligence — périmètre, responsabilité et assurance responsabilité civile professionnelle compris — doivent être relues par un avocat avant toute acceptation d'une mission sur cette base.",
+    "sections": [
+      {
+        "title": "Objet du service",
+        "body": "HCFM analyse les sources de la construction historique afin de déterminer ce qui est établi, ce qui reste incertain et ce qui justifie une vérification physique complémentaire. Le périmètre précis de chaque mission est confirmé par écrit avant le début des travaux."
+      },
+      {
+        "title": "Périmètre d'intervention",
+        "body": "HCFM ne fournit ni conception structurelle, ni attestation de la sécurité structurelle, ni autorisation administrative, ni détermination du nombre de sondages ou de prélèvements, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Les conclusions éclairent le jugement des professionnels dûment qualifiés, sans le remplacer."
+      },
+      {
+        "title": "Responsabilité",
+        "body": "[Clauses de responsabilité et de limitation de responsabilité à compléter après relecture juridique.]"
+      },
+      {
+        "title": "Droit applicable",
+        "body": "Les présentes conditions sont régies par le droit de l'Angleterre et du pays de Galles."
+      }
+    ]
+  }
+}

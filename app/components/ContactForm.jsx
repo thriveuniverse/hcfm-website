@@ -6,7 +6,6 @@ import { enquiryTopics, UPLOAD_LIMITS, MAX_LINKS, CONTACT_EMAIL, extractLinks, f
 
 // Fill {placeholders} in translated strings.
 const fmt = (str, vars = {}) => String(str).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
-const MAX_TOTAL = formatBytes(UPLOAD_LIMITS.maxTotalBytes);
 
 const ACCEPT = UPLOAD_LIMITS.extensions.map((e) => "." + e).join(",");
 const extOf = (name) => (name.split(".").pop() || "").toLowerCase();
@@ -26,6 +25,7 @@ export function ContactFormFromUrl(props) {
 
 // `t` = content/<locale>/contact.json → "form"; `topics` = → "topics" (labels by id).
 export default function ContactForm({ initialTopic = "question", t, topics, locale = "en" }) {
+  const MAX_TOTAL = formatBytes(UPLOAD_LIMITS.maxTotalBytes, locale);
   const [status, setStatus] = useState("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const [topic, setTopic] = useState(initialTopic);
@@ -256,7 +256,7 @@ export default function ContactForm({ initialTopic = "question", t, topics, loca
               <li key={f.name + f.size} className="flex items-center justify-between gap-4 px-4 py-2.5 text-sm">
                 <span className="truncate">{f.name}</span>
                 <span className="flex items-center gap-4 flex-none">
-                  <span className="font-mono text-xs text-paperdim">{formatBytes(f.size)}</span>
+                  <span className="font-mono text-xs text-paperdim">{formatBytes(f.size, locale)}</span>
                   <button
                     type="button"
                     onClick={() => removeFile(i)}
@@ -269,7 +269,7 @@ export default function ContactForm({ initialTopic = "question", t, topics, loca
               </li>
             ))}
             <li className="px-4 py-2 font-mono text-[0.68rem] text-paperdim">
-              {fmt(t.fileCount, { count: files.length, maxFiles: UPLOAD_LIMITS.maxFiles, size: formatBytes(totalBytes), maxTotal: MAX_TOTAL })}
+              {fmt(t.fileCount, { count: files.length, maxFiles: UPLOAD_LIMITS.maxFiles, size: formatBytes(totalBytes, locale), maxTotal: MAX_TOTAL })}
             </li>
           </ul>
         )}

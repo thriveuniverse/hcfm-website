@@ -40,10 +40,13 @@ export function extractLinks(text) {
   });
 }
 
-export function formatBytes(n) {
-  if (n < 1024) return `${n} B`;
-  if (n < 1024 * 1024) return `${Math.round(n / 1024)} KB`;
-  return `${(n / (1024 * 1024)).toFixed(1)} MB`;
+// French uses octets (o, Ko, Mo) and a decimal comma, with a non-breaking space before the unit.
+export function formatBytes(n, locale = "en") {
+  const [b, kb, mb, sp] = locale === "fr" ? ["o", "Ko", "Mo", " "] : ["B", "KB", "MB", " "];
+  if (n < 1024) return `${n}${sp}${b}`;
+  if (n < 1024 * 1024) return `${Math.round(n / 1024)}${sp}${kb}`;
+  const value = (n / (1024 * 1024)).toFixed(1);
+  return `${locale === "fr" ? value.replace(".", ",") : value}${sp}${mb}`;
 }
 
 export const services = {

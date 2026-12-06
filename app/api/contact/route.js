@@ -43,7 +43,7 @@ export async function POST(req) {
     // Error messages go back in the visitor's language; the email to us stays in English.
     const locale = form.get("locale") === "fr" ? "fr" : "en";
     const E = getContent(locale, "contact").errors;
-    const maxTotal = formatBytes(UPLOAD_LIMITS.maxTotalBytes);
+    const maxTotal = formatBytes(UPLOAD_LIMITS.maxTotalBytes, locale);
 
     // Honeypot: bots fill every field. Pretend success so they don't retry.
     if (field("website")) {

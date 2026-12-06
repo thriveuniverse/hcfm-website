@@ -1,1 +1,67 @@
-{}
+{
+  "meta": {
+    "title": "Études de cas",
+    "description": "Études de cas HCFM : la Palm House de Kew, exemple d'audit préalable fondé sur les sources, et Limoges, démonstrateur de recherche pour les bâtiments aux archives incomplètes."
+  },
+  "intro": {
+    "eyebrow": "Études de cas",
+    "title": "Des bâtiments réels, un statut affiché",
+    "lede": "Chaque étude de cas indique de quel type de travail il s'agit, sur quelles sources elle repose et ce qui reste ouvert. Un exemple professionnel publié et un démonstrateur de recherche sont présentés différemment, parce que ce sont deux choses différentes."
+  },
+  "palm": {
+    "eyebrow": "01 · Palm House de Kew",
+    "status": "Exemple publié",
+    "title": "Quand les plans n'étaient pas le bâtiment",
+    "kind": "Audit préalable de la construction fondé sur les sources",
+    "body": "Les plans du marché d'origine décrivaient une construction qui n'a finalement pas été exécutée, et des plans ultérieurs dits « de récolement » contenaient, selon les ingénieurs, de sérieuses inexactitudes. HCFM a reconstitué ce que les sources pouvaient établir, mis en évidence une contradiction dans la principale source de 1848, et distingué ce qui était nécessaire au diagnostic de ce qui l'a été plus tard pour l'appel d'offres.",
+    "read": "Lire l'étude de cas",
+    "request": "Demander les rapports complets",
+    "figCaption": "Schéma illustratif des sources. Il ne s'agit pas d'un relevé de la Palm House."
+  },
+  "limoges": {
+    "eyebrow": "02 · Limoges",
+    "statusPreparation": "En préparation",
+    "statusResearch": "Démonstrateur de recherche",
+    "title": "Que peut-on établir de façon fiable lorsque les archives de construction sont incomplètes ?",
+    "body": "De nombreux bâtiments ont perdu une partie essentielle de leurs archives de construction. L'étude de Limoges est en préparation pour montrer comment HCFM travaille dans ces conditions. Elle expose ce que le relevé et les documents conservés permettent d'établir, et tient tout élément hypothétique clairement à part. Elle sera publiée une fois ses sources, ses figures et les droits sur les images vérifiés.",
+    "viewsTitle": "Ce que l'étude doit montrer",
+    "view": "Vue {n}",
+    "views": [
+      {
+        "title": "Le bâtiment et ses sources",
+        "body": "Images de relevé et plans anciens, datés, distinguant le bâti actuel du bâtiment d'origine."
+      },
+      {
+        "title": "Géométrie mesurée",
+        "body": "Ce que le relevé permet réellement d'établir, avec ses exclusions et son incertitude affichées."
+      },
+      {
+        "title": "Explication constructive",
+        "body": "Un exemple de recherche distinct, clairement signalé, des éléments et des opérations de construction."
+      },
+      {
+        "title": "Ce que les archives pourraient résoudre",
+        "body": "Les questions ouvertes, mises en regard des références d'archives susceptibles d'y répondre."
+      }
+    ],
+    "note": "Aucune quantité historique ni aucune durée de construction ne sera publiée avant d'avoir été vérifiée au regard des sources.",
+    "ask": "Se renseigner sur le travail à Limoges →",
+    "research": "Voir la recherche en cours →"
+  },
+  "reading": {
+    "eyebrow": "Lire une étude de cas",
+    "title": "Ce que présente chaque étude de cas HCFM",
+    "items": [
+      "Le bâtiment, l'époque, le statut et le périmètre des sources utilisées.",
+      "La question posée, et pourquoi elle compte.",
+      "Les sources disponibles, celles qui manquent, et leur provenance.",
+      "La méthode et les résultats, y compris les interprétations alternatives.",
+      "Les conclusions, les incertitudes et les limites, et ce qu'elles signifient pour les décisions.",
+      "Ce qui permettrait de lever les inconnues restantes."
+    ]
+  },
+  "ask": {
+    "title": "Que montrerait une étude de votre bâtiment ?",
+    "body": "Parlez-nous du bâtiment et des archives existantes. Nous vous dirons à quel type de question HCFM pourrait réalistement répondre."
+  }
+}

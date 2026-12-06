@@ -1,1 +1,79 @@
-{}
+{
+  "meta": {
+    "title": "Construction Claim Check",
+    "description": "Construction Claim Check — vérification d'une affirmation sur la construction : une affirmation historique confrontée aux sources, avec une conclusion écrite : documentée, calculée, sous hypothèse ou non résolue."
+  },
+  "intro": {
+    "eyebrow": "Construction Claim Check — vérification d'une affirmation sur la construction",
+    "title": "Une affirmation. Une réponse circonscrite.",
+    "lede": "Un projet peut reposer sur une seule affirmation concernant la construction historique sans qu'elle ait jamais été confrontée aux sources. Le Claim Check la vérifie."
+  },
+  "claims": {
+    "title": "Un projet peut reposer sur une affirmation telle que",
+    "items": [
+      "« Ces murs sont d'origine. »",
+      "« Ce plan représente le bâtiment tel qu'il a été construit. »",
+      "« Le système constructif est homogène sur tout le bâtiment. »",
+      "« Cet élément date des années 1840. »"
+    ],
+    "body": "HCFM confronte l'affirmation aux sources disponibles, met en évidence les contradictions et les dépendances, et vous indique si elle est documentée, calculée, sous hypothèse ou non résolue.",
+    "exampleLink": "Voir à quoi ressemble une conclusion →"
+  },
+  "verdicts": {
+    "title": "La conclusion que vous recevez",
+    "items": {
+      "documented": {
+        "label": "Documenté",
+        "body": "Établi directement par des sources primaires."
+      },
+      "calculated": {
+        "label": "Calculé",
+        "body": "Obtenu à partir des sources par une méthode explicite, et non simplement affirmé."
+      },
+      "assumption": {
+        "label": "Sous hypothèse",
+        "body": "Vrai seulement si une hypothèse précise et nommée se vérifie."
+      },
+      "unresolved": {
+        "label": "Non résolu",
+        "body": "Les sources ne permettent pas, en l'état, de trancher dans un sens ou dans l'autre."
+      }
+    }
+  },
+  "send": {
+    "eyebrow": "Pour commencer",
+    "title": "Ce qu'il faut nous dire",
+    "items": [
+      "L'affirmation, en une phrase, telle que votre projet la formule aujourd'hui.",
+      "Son origine, si vous la connaissez : un rapport, un plan, un consultant, la mémoire locale.",
+      "La décision qui en dépend.",
+      "Les documents dont vous connaissez l'existence. Inutile de les envoyer tout de suite."
+    ]
+  },
+  "receive": {
+    "eyebrow": "Ce que vous recevez",
+    "title": "Votre conclusion écrite",
+    "items": [
+      "Une conclusion écrite concise : lequel des quatre résultats s'applique, et pourquoi.",
+      "La traçabilité des sources : chaque source utilisée, et ce qu'elle peut ou ne peut pas montrer.",
+      "Les contradictions et les dépendances rendues explicites.",
+      "Lorsque la réponse reste non résolue, ce qui permettrait de la résoudre."
+    ]
+  },
+  "scope": {
+    "title": "Une affirmation, un périmètre clair.",
+    "body": "Une affirmation, une traçabilité des sources, une conclusion écrite. Chaque mission commence par une [évaluation documentaire](/evidence-assessment) des documents dont vous disposez. Vous recevez une proposition de mission cadrée et un devis forfaitaire avant de vous engager plus avant. Aucun paiement en ligne.",
+    "primary": "Demander une évaluation documentaire",
+    "secondary": "Se renseigner sur le Claim Check"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Bon à savoir",
+    "lede": "Plusieurs affirmations liées, ou une décision plus large ? La [Due Diligence](/due-diligence) conviendra peut-être mieux. [Comparer les deux](/services#finder)."
+  },
+  "ask": {
+    "title": "Vous n'êtes pas sûr qu'il s'agisse d'« une seule » affirmation ?",
+    "body": "Envoyez-la quand même. Nous vous dirons si elle relève d'un Claim Check, s'il faut la scinder, ou s'il vaut mieux la traiter autrement.",
+    "primary": "Se renseigner sur le Claim Check"
+  }
+}

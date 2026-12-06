@@ -1,1 +1,147 @@
-{}
+{
+  "meta": {
+    "title": "Questions et réponses",
+    "description": "Des réponses en termes simples sur HCFM : ce que c'est, quand c'est utile, comment commence une mission, les étiquettes et la recherche."
+  },
+  "intro": {
+    "eyebrow": "Questions et réponses",
+    "title": "Les questions qu'on nous pose le plus souvent",
+    "lede": "Des réponses en termes simples sur ce qu'est HCFM, le déroulement d'une collaboration avec nous et le sens des étiquettes. Si votre question n'y figure pas, posez-la-nous. Nous préférons y répondre directement."
+  },
+  "jumpTo": "Aller à",
+  "askOwn": "Poser votre question →",
+  "ask": {
+    "title": "Vous n'avez pas trouvé votre réponse ?",
+    "body": "Écrivez-nous directement. Une vraie personne lit chaque message et répond personnellement, en français ou en anglais."
+  },
+  "groups": {
+    "basics": {
+      "title": "L'essentiel",
+      "items": {
+        "what": {
+          "q": "Qu'est-ce que HCFM, en termes simples ?",
+          "a": [
+            "HCFM (Historical Construction Feasibility Model) aide les personnes qui interviennent sur des bâtiments anciens à déterminer sur quelles parties de l'histoire documentée d'un bâtiment elles peuvent réellement s'appuyer.",
+            "Nous passons en revue les plans, les devis descriptifs, les archives, les mémoires d'entrepreneurs et les documents relatifs aux travaux ultérieurs. Chaque information reçoit une étiquette selon la solidité de ses appuis. Vous obtenez ensuite un énoncé clair de ce qui est établi, de ce qui est incertain et de ce qui mérite d'être vérifié avant votre prochaine décision."
+          ]
+        },
+        "why": {
+          "q": "Pourquoi en aurais-je besoin ?",
+          "a": [
+            "Un bâtiment ancien a rarement une seule histoire. Les plans de conception montrent ce qui était prévu, pas forcément ce qui a été construit. Réparations ultérieures, modifications et plans de récolement inexacts peuvent tous décrire des versions différentes de ce qui ressemble à un seul bâtiment.",
+            "Si un projet traite tous ces documents comme décrivant le même objet physique, il risque de concevoir, de chiffrer ou d'investiguer sur une base erronée. HCFM est là pour le repérer avant que l'argent ne soit engagé."
+          ]
+        },
+        "when": {
+          "q": "Quel est le bon moment pour nous contacter ?",
+          "a": [
+            "Idéalement avant un engagement important : avant de commander des sondages destructifs, avant que la conception ne s'appuie sur des plans anciens, avant une décision d'acquisition ou de financement, ou dès que vous constatez que deux sources se contredisent.",
+            "Si vous ne savez pas s'il est trop tôt ou trop tard, posez la question. Nous vous répondrons franchement."
+          ]
+        },
+        "historian": {
+          "q": "En quoi est-ce différent d'une étude historique du bâtiment ?",
+          "a": [
+            "Une étude historique raconte une histoire. HCFM produit un outil d'aide à la décision. Chaque affirmation est étiquetée selon la solidité de ses sources, les contradictions restent visibles, les inconnues sont consignées comme telles, et chaque incertitude est soumise à une seule question : la lever changerait-il ce que vous faites ensuite ?"
+          ]
+        },
+        "software": {
+          "q": "HCFM est-il un logiciel ou un service ?",
+          "a": [
+            "Les services disponibles aujourd'hui sont des analyses de sources remises sous forme de rapports écrits. Ils s'appuient sur la méthode structurée et les calculs déterministes de HCFM, avec une relecture humaine.",
+            "La modélisation constructive par le calcul de HCFM (géométrie, éléments et séquences de construction) fait l'objet de recherches actives. Nous montrons ce travail publiquement, clairement présenté comme de la recherche, et vous le présentons volontiers."
+          ]
+        },
+        "replace": {
+          "q": "HCFM remplace-t-il mon ingénieur ou mon architecte du patrimoine ?",
+          "a": [
+            "Non. HCFM vient en appui ; il ne s'y substitue pas. Il analyse les sources de la construction historique, les incertitudes et leur incidence sur la décision. Il ne fournit ni conception structurelle, ni attestation de sécurité, ni autorisation administrative, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Lorsque ces questions sont en jeu, le professionnel dûment qualifié conserve seul la décision."
+          ]
+        }
+      }
+    },
+    "working": {
+      "title": "Travailler avec nous",
+      "items": {
+        "prepare": {
+          "q": "Que dois-je préparer avant de vous contacter ?",
+          "a": [
+            "Rien de formel. Quelques lignes sur le bâtiment, l'affirmation ou la décision en jeu, et les documents dont vous connaissez l'existence suffisent largement. Nous vous poserons ensuite des questions.",
+            "Si vous avez sous la main des plans, des photos, des rapports ou de la correspondance, vous pouvez les joindre tels quels au formulaire de contact (jusqu'à 5 fichiers, 4 Mo au total). Pour des fichiers plus volumineux, vous pouvez coller un lien, par exemple WeTransfer, OneDrive, Google Drive ou Dropbox. Si vous envoyez des documents pour le compte de quelqu'un d'autre, inutile de les résumer : il suffit de les joindre. Pour des documents très confidentiels, signalez-le dans votre message et nous conviendrons d'un moyen adapté pour les partager."
+          ]
+        },
+        "next": {
+          "q": "Que se passe-t-il après l'envoi de ma demande ?",
+          "a": [
+            "Nous la lisons et vous répondons, généralement avec quelques questions de précision. Si HCFM peut vous aider, nous commençons par une évaluation documentaire dont nous confirmons le périmètre par écrit avant tout démarrage. Si ce n'est pas adapté, nous vous le dirons. Vous n'êtes engagé à aucun moment."
+          ]
+        },
+        "cost": {
+          "q": "Combien cela coûte-t-il ?",
+          "a": [
+            "Chaque mission commence par une évaluation documentaire. Nous examinons les documents dont vous disposez, identifions ce qu'ils permettent d'établir et recommandons la prochaine investigation.",
+            "Vous recevez une évaluation écrite et une proposition de mission clairement cadrée, avec un devis forfaitaire pour toute suite éventuelle, avant de vous engager plus avant. Rien ne s'achète en ligne ; chaque mission commence par une conversation."
+          ],
+          "link": "À propos de l'évaluation documentaire"
+        },
+        "time": {
+          "q": "Combien de temps cela prend-il ?",
+          "a": [
+            "Cela dépend du bâtiment, de la quantité de sources existantes et de leur accessibilité. Nous vous indiquons un délai estimé avec la proposition de mission, avant que vous ne vous engagiez."
+          ]
+        },
+        "guarantee": {
+          "q": "Obtiendrai-je toujours une réponse tranchée ?",
+          "a": [
+            "Pas toujours, et c'est voulu. Parfois, la conclusion honnête est « non résolu ». C'est tout de même un résultat utile : il vous dit précisément ce qui manque et ce qui permettrait de trancher, pour que vous ne conceviez, ne chiffriez ou ne décidiez pas sur une hypothèse sans le savoir."
+          ]
+        },
+        "where": {
+          "q": "Où travaillez-vous, et dans quelles langues ?",
+          "a": [
+            "Nous accueillons les demandes en français et en anglais. Nos recherches actuelles portent notamment sur des bâtiments en France, et notre exemple publié est la Palm House de Kew, au Royaume-Uni. Dites-nous où se trouve votre bâtiment et nous vous confirmerons comment nous pouvons vous aider."
+          ]
+        },
+        "confidential": {
+          "q": "Ce que je partage reste-t-il confidentiel ?",
+          "a": [
+            "Nous n'utilisons ce que vous envoyez que pour répondre à votre demande et, si une mission est engagée, pour l'exécuter. Consultez notre politique de confidentialité pour en savoir plus. Si vous avez besoin d'un accord de confidentialité avant de partager des informations sur le projet, il suffit de le demander."
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "title": "Sources, exemples et recherche",
+      "items": {
+        "labels": {
+          "q": "Que signifient « documenté », « mesuré » et les autres étiquettes ?",
+          "a": [
+            "Ce sont les cinq états documentaires de HCFM : documenté, mesuré, calculé ou déduit, sous hypothèse, et non résolu. Chacun indique jusqu'où l'on peut se fier à un énoncé sur le bâtiment. Ils sont expliqués, exemples à l'appui, dans la page Méthode."
+          ],
+          "link": "Voir les étiquettes"
+        },
+        "example": {
+          "q": "Puis-je voir un exemple de travail ?",
+          "a": [
+            "Oui. L'étude de cas de la Palm House de Kew est résumée sur ce site. Une étude de cas complète de 8 pages et un exemple d'audit préalable de 35 pages sont disponibles sur demande."
+          ],
+          "link": "Demander l'étude de cas"
+        },
+        "research": {
+          "q": "Quels sont ces travaux de recherche dont j'ai entendu parler ?",
+          "a": [
+            "Parallèlement aux services, HCFM développe des outils pour étudier comment les bâtiments anciens ont pu être physiquement construits : géométrie des relevés, éléments de maçonnerie, arcs et séquences de construction. Ce travail est présenté comme de la recherche, avec son état d'avancement indiqué, et n'est pas encore proposé comme service."
+          ],
+          "link": "Voir la recherche en cours"
+        },
+        "collab": {
+          "q": "Nous sommes un musée ou un organisme patrimonial. Pouvons-nous travailler ensemble ?",
+          "a": [
+            "Nous serions heureux d'échanger avec vous. Nous nous intéressons à de petites études pilotes au périmètre clairement défini : un élément architectural, une question de recherche et des résultats exploitables pour la recherche ou la médiation."
+          ],
+          "link": "À propos de la collaboration patrimoniale"
+        }
+      }
+    }
+  }
+}

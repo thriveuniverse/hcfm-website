@@ -1,1 +1,123 @@
-{}
+{
+  "meta": {
+    "title": "Services",
+    "description": "Chaque mission commence par une évaluation documentaire de vos archives. Elle peut déboucher sur un Construction Claim Check ou une Construction Due Diligence pour les bâtiments anciens. Trouvez la bonne formule et parlons-en."
+  },
+  "intro": {
+    "eyebrow": "Services",
+    "title": "Travailler avec HCFM",
+    "lede": "Chaque mission commence par l'examen des documents dont vous disposez. Ensuite, une question délimitée portant sur une seule affirmation n'appelle pas la même mission qu'une décision de projet en cours avec plusieurs incertitudes qui interagissent. HCFM les cadre différemment, à dessein."
+  },
+  "followOn": {
+    "eyebrow": "Sur quoi une évaluation peut déboucher",
+    "title": "Deux types de missions de suite",
+    "details": "Tous les détails"
+  },
+  "compare": {
+    "title": "Côte à côte",
+    "caption": "Comparaison entre le Construction Claim Check et la Construction Due Diligence",
+    "aspect": "Critère",
+    "rows": [
+      {
+        "label": "Idéal pour",
+        "claimCheck": "Une affirmation importante sur la construction historique",
+        "dueDiligence": "Une décision de projet en cours impliquant plusieurs incertitudes qui interagissent"
+      },
+      {
+        "label": "La question",
+        "claimCheck": "« Les sources étayent-elles vraiment cette affirmation ? »",
+        "dueDiligence": "« Sur quelles hypothèses historiques pouvons-nous nous appuyer, et lesquelles faut-il lever avant la prochaine décision ? »"
+      },
+      {
+        "label": "Périmètre",
+        "claimCheck": "Une affirmation délimitée",
+        "dueDiligence": "Reconstitution des sources + incertitudes + analyse de la décision"
+      },
+      {
+        "label": "Vous recevez",
+        "claimCheck": "Une conclusion écrite concise, avec la traçabilité des sources",
+        "dueDiligence": "Une note de synthèse pour la décision + une annexe des sources"
+      },
+      {
+        "label": "Usage type",
+        "claimCheck": "Fiabilité d'un plan, date de construction, matériau, modification, plan dit « de récolement »",
+        "dueDiligence": "Stratégie d'investigation, hypothèses avant conception, audit patrimonial préalable, priorisation des relevés"
+      }
+    ],
+    "note": "Chaque mission de suite est cadrée et chiffrée par écrit après l'évaluation documentaire. Aucun paiement en ligne. Chaque mission commence par une conversation."
+  },
+  "finderIntro": {
+    "eyebrow": "Vous hésitez ?",
+    "title": "Trouver le bon point de départ",
+    "lede": "Choisissez la description la plus proche de votre situation. Vous obtiendrez une piste suggérée et un moyen direct de nous interroger à son sujet. Si vous hésitez encore, ce n'est pas un problème : la plupart des échanges commencent ainsi."
+  },
+  "finder": {
+    "legend": "Quelle description correspond le mieux à votre situation ?",
+    "hint": "Choisissez-en une. Vous obtiendrez une suggestion et un moyen de nous écrire directement.",
+    "suggested": "Piste suggérée",
+    "readMore": "En savoir plus d'abord",
+    "readFaq": "Lire les questions fréquentes",
+    "options": {
+      "claim": {
+        "question": "Nous nous appuyons sur une affirmation précise au sujet du bâtiment et voulons savoir si elle tient.",
+        "example": "p. ex. « ces murs sont d'origine » ou « ce plan montre ce qui a été construit »",
+        "name": "Construction Claim Check — vérification d'une affirmation sur la construction",
+        "why": "Une affirmation délimitée, confrontée aux sources, avec une conclusion écrite et la traçabilité des sources.",
+        "cta": "Se renseigner sur le Claim Check"
+      },
+      "decision": {
+        "question": "Une décision de projet approche et plusieurs points concernant le bâtiment sont incertains.",
+        "example": "p. ex. préparation d'une investigation, hypothèses avant conception, audit préalable à une acquisition ou à un financement",
+        "name": "Construction Due Diligence — audit préalable de la construction",
+        "why": "Reconstitue l'histoire constructive utile et montre quelles incertitudes comptent réellement pour votre décision.",
+        "cta": "Parler d'une Due Diligence"
+      },
+      "research": {
+        "question": "Nous sommes un musée, un service d'archives ou une équipe patrimoniale et nous intéressons à la manière dont un bâtiment a été construit.",
+        "example": "p. ex. médiation, recherche ou petite étude pilote sur un élément architectural",
+        "name": "Collaboration de recherche patrimoniale",
+        "why": "Une petite étude pilote au périmètre clairement défini. Nous commençons par échanger sur les sources dont vous disposez.",
+        "cta": "Parler d'une collaboration"
+      },
+      "unsure": {
+        "question": "Je ne sais pas encore — j'ai simplement un bâtiment et quelques questions.",
+        "example": "C'est le point de départ le plus courant.",
+        "name": "Commencer par une conversation",
+        "why": "Décrivez le bâtiment et la décision à prendre. Nous vous suggérerons la bonne piste, ou vous dirons si HCFM n'est pas adapté.",
+        "cta": "Poser une question"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "La suite",
+    "title": "Du premier message au rapport final",
+    "items": [
+      {
+        "title": "Vous nous contactez",
+        "body": "Quelques lignes sur le bâtiment et la décision à prendre. Utilisez le formulaire ou écrivez-nous directement."
+      },
+      {
+        "title": "Nous en discutons",
+        "body": "Nous répondons personnellement, posons les questions utiles et, si besoin, organisons un appel."
+      },
+      {
+        "title": "Évaluation documentaire",
+        "body": "Nous examinons vos documents et vous adressons une évaluation écrite avec une proposition de mission clairement cadrée et un devis forfaitaire, ou une recommandation d'arrêter."
+      },
+      {
+        "title": "Une suite, si vous le décidez",
+        "body": "Ce n'est qu'après votre accord sur la proposition que nous menons l'analyse et remettons la conclusion ou le rapport, puis vous le présentons."
+      }
+    ],
+    "primary": "Demander une évaluation documentaire",
+    "secondary": "Ou commencez par une question"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Avant de confier une mission"
+  },
+  "ask": {
+    "title": "Parlons-en avant que vous ne décidiez",
+    "body": "Toute question n'appelle pas une mission. Dites-nous à quoi vous faites face et nous vous suggérerons l'étape suivante la plus proportionnée, même si ce n'est pas HCFM."
+  }
+}

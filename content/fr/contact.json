@@ -1,1 +1,105 @@
-{}
+{
+  "meta": {
+    "title": "Contact",
+    "description": "Posez une question, demandez une évaluation documentaire, parlez d'une Due Diligence, demandez l'étude de cas de la Palm House ou une présentation commentée de la recherche. En français ou en anglais."
+  },
+  "page": {
+    "eyebrow": "Nous écrire",
+    "title": "Posez-nous vos questions",
+    "lede": "Une question, une affirmation à vérifier, une décision à prendre, ou simplement de la curiosité pour la démarche. Quelques lignes suffisent pour commencer, sans engagement.",
+    "nextTitle": "La suite",
+    "next": [
+      "Une vraie personne lit votre message et les fichiers que vous joignez. Ce n'est pas un circuit de vente automatisé.",
+      "Nous vous répondons personnellement, généralement avec quelques questions pour comprendre le bâtiment et la décision.",
+      "Si HCFM peut vous aider, nous commençons par une évaluation documentaire, et vous recevez une proposition de mission cadrée et un devis avant de vous engager plus avant.",
+      "Sinon, nous vous le dirons et, si possible, vous orienterons vers quelqu'un de mieux placé."
+    ],
+    "emailTitle": "Vous préférez le courrier électronique ?",
+    "emailNote": "En français ou en anglais.",
+    "quickTitle": "Réponses rapides",
+    "quick": {
+      "cost": "Combien cela coûte-t-il ?",
+      "prepare": "Que dois-je préparer ?",
+      "time": "Combien de temps cela prend-il ?",
+      "finder": "Quel service correspond à ma situation ?"
+    },
+    "note": "Vous pouvez joindre des plans, des photos ou des rapports, ou partager un lien vers des fichiers plus volumineux. Pour des documents très confidentiels, signalez-le simplement et nous conviendrons d'un moyen adapté pour les partager. Voir notre [politique de confidentialité](/privacy)."
+  },
+  "topics": {
+    "question": "Une question générale / je ne sais pas encore",
+    "evidence-assessment": "Demander une évaluation documentaire",
+    "claim-check": "Construction Claim Check",
+    "due-diligence": "Construction Due Diligence",
+    "case-study": "Demander l'étude de cas de la Palm House",
+    "walkthrough": "Demander une présentation commentée de la recherche",
+    "collaboration": "Collaboration de recherche patrimoniale"
+  },
+  "form": {
+    "topic": "À quel sujet ?",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom",
+    "email": "Adresse électronique",
+    "emailPlaceholder": "vous@cabinet.fr",
+    "optional": "(facultatif)",
+    "organisation": "Organisme",
+    "organisationPlaceholder": "Agence, cabinet, entreprise, collectivité ou institution",
+    "onBehalfOf": "Vous écrivez pour le compte de quelqu'un ?",
+    "onBehalfOfPlaceholder": "Son nom, sa fonction ou son service, p. ex. « Direction du patrimoine »",
+    "reply": "Comment souhaitez-vous que nous répondions ?",
+    "replyEmail": "Par courrier électronique",
+    "replyCall": "Organiser un appel",
+    "phone": "Téléphone",
+    "phoneHint": "(facultatif, sinon nous vous écrirons pour convenir d'un horaire)",
+    "phonePlaceholder": "+33 … ou +44 …",
+    "message": "Message",
+    "prompts": {
+      "question": "De quel bâtiment s'agit-il, et que cherchez-vous à savoir ou à décider ?",
+      "evidence-assessment": "Le bâtiment ou l'élément, les documents dont vous disposez (ou joignez-les ci-dessous), et la question ou la décision à l'origine de la demande.",
+      "claim-check": "L'affirmation sur laquelle repose votre projet, son origine, et la décision qui en dépend.",
+      "due-diligence": "Le bâtiment, la décision à venir, et ce que le projet suppose actuellement.",
+      "case-study": "Tout ce que vous souhaitez nous dire, comme votre fonction ou le type de projet envisagé. Facultatif.",
+      "walkthrough": "Les aspects de la recherche qui vous intéressent, et votre parcours (professionnel, recherche, patrimoine…).",
+      "collaboration": "Votre organisme, le bâtiment ou l'élément auquel vous pensez, et les documents dont vous disposez."
+    },
+    "messageHintDocs": "Facultatif puisque vous avez joint des documents. Une ligne indiquant de quoi il s'agit ou leur provenance est utile, mais pas obligatoire.",
+    "messageHint": "Quelques lignes suffisent. Si vous envoyez des documents, il suffit de les joindre ou d'indiquer un lien ci-dessous. Aucun message n'est nécessaire.",
+    "attachments": "Pièces jointes",
+    "attachmentsHelp": "Plans, photos, rapports, courriers ou courriels transférés, envoyés tels quels. Inutile de résumer ou de ressaisir quoi que ce soit : nous lirons les documents eux-mêmes. Jusqu'à {maxFiles} fichiers, {maxTotal} au total. Formats acceptés : PDF, Word, Excel, PowerPoint, images, courriels enregistrés (.eml/.msg) et DWG/DXF. Fichiers plus volumineux ? Partagez plutôt un lien (ci-dessous).",
+    "choose": "Choisir des fichiers à joindre",
+    "addMore": "Ajouter d'autres fichiers",
+    "attachedList": "Fichiers joints",
+    "remove": "Retirer",
+    "removeAria": "Retirer {name}",
+    "fileCount": "{count} fichier(s) sur {maxFiles} · {size} sur {maxTotal}",
+    "errType": "{name} : ce type de fichier n'est pas accepté.",
+    "errCount": "{name} : vous pouvez joindre au plus {maxFiles} fichiers.",
+    "errSize": "{name} : les pièces jointes sont limitées à {maxTotal} au total.",
+    "links": "Liens vers des documents",
+    "linksHelp": "Pour les fichiers volumineux, ou les documents déjà partagés ailleurs : collez des liens WeTransfer, OneDrive, SharePoint, Google Drive, Dropbox ou du service de partage de votre organisme. Un par ligne, ou collez-les tels quels. Assurez-vous que le lien peut être ouvert par toute personne qui le possède, ou partagez-le avec {email}.",
+    "linksNone": "Aucun lien trouvé pour l'instant. Les liens commencent par https://",
+    "linksTooMany": "{count} liens trouvés. Merci de ne pas en indiquer plus de {max}.",
+    "linksOne": "1 lien trouvé.",
+    "linksMany": "{count} liens trouvés.",
+    "honeypot": "Laissez ce champ vide",
+    "send": "Envoyer le message",
+    "sending": "Envoi en cours…",
+    "uploading": "Téléversement et envoi en cours…",
+    "successTitle": "Merci, votre message est en route.",
+    "successBody": "Nous allons le lire et vous répondre personnellement. Si autre chose vous revient d'ici là, envoyez simplement un nouveau message.",
+    "errGeneric": "Une erreur s'est produite.",
+    "errNetwork": "L'envoi a échoué. Merci de réessayer, ou de nous écrire directement."
+  },
+  "errors": {
+    "invalid": "Requête non valide.",
+    "required": "Merci d'ajouter un message, de joindre un document ou de partager un lien, ainsi que votre nom et votre adresse électronique.",
+    "requiredNameEmail": "Le nom et l'adresse électronique sont obligatoires.",
+    "email": "Merci de saisir une adresse électronique valide.",
+    "tooManyLinks": "Merci de ne pas indiquer plus de {max} liens.",
+    "tooManyFiles": "Merci de ne pas joindre plus de {max} fichiers.",
+    "tooLarge": "Les pièces jointes sont limitées à {maxTotal} au total. Merci d'envoyer moins de fichiers ou des fichiers plus légers, ou de partager plutôt un lien.",
+    "fileType": "« {name} » n'est pas un type de fichier accepté.",
+    "notConfigured": "L'envoi par courrier électronique n'est pas encore configuré. Merci d'écrire à {email}.",
+    "failed": "L'envoi a échoué. Merci d'écrire à {email}.",
+    "server": "Erreur du serveur."
+  }
+}
