@@ -20,11 +20,11 @@
     "items": [
       {
         "title": "Le problème",
-        "body": "Les bâtiments anciens accumulent des documents qui se superposent : ce qui a été conçu, ce qui a réellement été exécuté, ce qui a été réparé ensuite. Ils se contredisent souvent, et il est facile de se fier au mauvais."
+        "body": "Les bâtiments anciens accumulent des documents qui se superposent : ce qui a été conçu, ce qui a réellement été exécuté, ce qui a été réparé ensuite. Ils se contredisent souvent, et il est facile de se fier au mauvais document."
       },
       {
         "title": "Ce que fait HCFM",
-        "body": "Nous reconstituons les sources, gardons chaque état du bâtiment séparé et qualifions chaque affirmation selon la solidité de ses appuis, du documenté et mesuré jusqu'au non résolu."
+        "body": "Nous reconstituons la chaîne documentaire, gardons chaque état du bâtiment séparé et qualifions chaque affirmation selon la solidité de ses appuis, du documenté et mesuré jusqu'au non résolu."
       },
       {
         "title": "Ce que vous obtenez",
@@ -53,7 +53,7 @@
       },
       {
         "source": "Mémoire de l'entrepreneur",
-        "says": "Facture dix fermes et deux « fermes renforcées »."
+        "says": "Facture dix fermes courantes et deux éléments de charpente dits « renforcés »."
       },
       {
         "source": "Plan ultérieur dit « de récolement »",
@@ -61,25 +61,25 @@
       },
       {
         "source": "Relevé récent des travées accessibles",
-        "says": "Espacement des fermes mesuré dans quatre travées."
-      },
-      {
-        "source": "Nombre de fermes sur toute la toiture",
-        "says": "Dix, déduit de l'espacement mesuré et de la longueur de la toiture. Concorde avec le mémoire."
+        "says": "Espacement des fermes mesuré dans quatre travées : plus large que sur le plan."
       },
       {
         "source": "Travées inaccessibles",
         "says": "Supposées suivre le même espacement. Pas encore vues."
       },
       {
-        "source": "Nature des deux fermes renforcées",
+        "source": "Nombre estimé de fermes courantes",
+        "says": "Dix, calculé à partir de l'espacement mesuré et de la longueur de la toiture. Valable seulement si l'hypothèse ci-dessus se vérifie. Concorde avec le mémoire."
+      },
+      {
+        "source": "Nature des deux éléments renforcés",
         "says": "Aucune description conservée. Les sources ne permettent pas de trancher."
       }
     ],
     "findingLabel": "Conclusion",
-    "finding": "L'affirmation n'est **pas étayée**. Le plan consigne l'intention de conception, pas ce qui a été exécuté. Deux des fermes d'origine restent non résolues.",
+    "finding": "L'affirmation n'est **pas étayée**. Le plan consigne l'intention de conception, pas ce qui a été exécuté. La nature des deux éléments renforcés reste non résolue.",
     "decisionLabel": "Ce que cela change pour la décision",
-    "decision": "Ne concevez pas la réparation de la toiture à partir du plan. Faites plutôt une seule inspection ciblée des deux fermes renforcées avant le chiffrage. Inutile de relever toute la toiture."
+    "decision": "Ne retenez pas ce plan comme seule base du projet. Les sources identifient les deux éléments renforcés comme un point à clarifier avant le chiffrage. Le professionnel chargé du projet définira les vérifications nécessaires et l'étendue du relevé."
   },
   "triggers": {
     "eyebrow": "Est-ce pour vous ?",
@@ -135,7 +135,7 @@
   "research": {
     "eyebrow": "Recherche",
     "status": "En cours",
-    "title": "Comment a-t-il été physiquement construit ?",
+    "title": "Comment ce bâtiment a-t-il été construit ?",
     "body": "Au-delà des services, HCFM développe des outils pour étudier comment les bâtiments anciens ont pu être construits : géométrie des relevés, maçonnerie, arcs et séquences de construction. Chacun indique clairement ce qu'il montre et ce qu'il ne montre pas encore.",
     "link": "Voir la recherche →",
     "walkthrough": "Demander une présentation commentée →"

@@ -5,7 +5,7 @@
   },
   "intro": {
     "eyebrow": "Recherche en cours",
-    "title": "Comment a-t-il été physiquement construit ?",
+    "title": "Comment ce bâtiment a-t-il été construit ?",
     "lede": "Parallèlement à ses services, HCFM développe des outils pour étudier comment les bâtiments anciens ont pu être construits : de la géométrie mesurée aux éléments pris un à un, jusqu'à l'ordre dans lequel les travaux devaient s'enchaîner. Nous montrons ce travail ouvertement, avec son état d'avancement et ses limites."
   },
   "why": {
@@ -32,7 +32,7 @@
     "items": {
       "survey": {
         "title": "Géométrie des relevés",
-        "question": "Que mesure le bâtiment, aujourd'hui ?",
+        "question": "Quelles sont les dimensions actuelles du bâtiment ?",
         "body": "Visualiser la géométrie numérisée d'un bâtiment réel, avec les informations sur sa source et les zones mesurées.",
         "limit": "Ne montre que la géométrie observée. La construction cachée n'est jamais présentée comme un fait."
       },

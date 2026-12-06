@@ -32,10 +32,10 @@
     "tagline": "Sachez ce que les sources historiques établissent réellement avant d'engager votre projet.",
     "writeDirect": "Écrivez-nous directement",
     "languages": "Nous répondons en français ou en anglais.",
-    "boundary": "HCFM vient en appui des ingénieurs et des professionnels du patrimoine ; il ne s'y substitue pas. Lorsque la sécurité, la conception ou la conformité réglementaire sont en jeu, le professionnel dûment qualifié conserve seul la décision.",
+    "boundary": "HCFM vient en appui des ingénieurs et des professionnels du patrimoine ; il ne s'y substitue pas. Lorsque la sécurité, la conception ou la conformité réglementaire sont en jeu, les décisions qui s'y rapportent relèvent des professionnels dûment qualifiés.",
     "copyright": "HCFM · Historical Feasibility — analyse constructive historique",
     "privacy": "Politique de confidentialité",
-    "terms": "Conditions",
+    "terms": "Mentions légales et conditions",
     "groups": {
       "services": {
         "title": "Services",
@@ -76,7 +76,7 @@
   "boundary": {
     "label": "Périmètre d'intervention",
     "p1": "HCFM vient en appui des ingénieurs et des professionnels du patrimoine ; il ne s'y substitue pas. HCFM analyse les sources historiques de la construction, les incertitudes et leur incidence sur la décision.",
-    "p2": "HCFM ne fournit ni conception structurelle, ni attestation de la sécurité structurelle, ni autorisation administrative, ni détermination du nombre de sondages ou de prélèvements, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Lorsque la sécurité, la conception ou la conformité réglementaire sont en jeu, le professionnel dûment qualifié conserve seul la décision."
+    "p2": "HCFM ne fournit ni conception structurelle, ni attestation de la sécurité structurelle, ni autorisation administrative, ni détermination du nombre de sondages ou de prélèvements, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Lorsque la sécurité, la conception ou la conformité réglementaire sont en jeu, les décisions qui s'y rapportent relèvent des professionnels dûment qualifiés."
   },
   "evidence": {
     "documented": {
@@ -91,13 +91,13 @@
     },
     "calculated": {
       "label": "Calculé / déduit",
-      "plain": "Obtenu à partir de données nommées.",
-      "detail": "Obtenu par une méthode explicite à partir de données nommées : chacun peut suivre et vérifier le raisonnement."
+      "plain": "Obtenu à partir de données d'entrée identifiées.",
+      "detail": "Obtenu par une méthode explicite à partir de données d'entrée identifiées : chacun peut suivre et vérifier le raisonnement."
     },
     "assumption": {
       "label": "Sous hypothèse",
       "plain": "Vrai seulement si une hypothèse énoncée se vérifie.",
-      "detail": "Repose sur une donnée de scénario ou une hypothèse nommée, et non sur une observation historique."
+      "detail": "Repose sur une donnée de scénario ou une hypothèse explicitée, et non sur une observation historique."
     },
     "unresolved": {
       "label": "Non résolu / contradiction",
@@ -132,7 +132,7 @@
   "assessment": {
     "eyebrow": "Pour commencer",
     "heading": "Commencez par une évaluation documentaire",
-    "body": "Nous examinons les documents dont vous disposez, identifions ce qu'ils permettent d'établir et recommandons la prochaine investigation. Vous recevez une évaluation écrite et une proposition de mission clairement cadrée avant de vous engager plus avant.",
+    "body": "Nous examinons les documents dont vous disposez, identifions ce qu'ils permettent d'établir et recommandons la prochaine investigation. L'évaluation documentaire est une prestation payante, dont le périmètre et le prix forfaitaire sont convenus par écrit avant tout démarrage. Vous recevez une évaluation écrite et une proposition de mission clairement cadrée, sans obligation de commander une mission complémentaire.",
     "forLabel": "Pour",
     "forLine": "Collectivités, architectes, ingénieurs et entreprises du bâtiment, des édifices patrimoniaux emblématiques aux bâtiments sinistrés par un incendie.",
     "coversTitle": "Ce que couvre l'évaluation",
@@ -164,7 +164,7 @@
       "body": "Que suppose actuellement le projet au sujet du bâtiment ?"
     },
     {
-      "title": "Reconstituer les sources",
+      "title": "Reconstituer la chaîne documentaire",
       "body": "Plans, devis descriptifs, archives, littérature technique, travaux ultérieurs et relevés sont chacun rangés dans la bonne strate documentaire."
     },
     {

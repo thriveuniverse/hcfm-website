@@ -24,7 +24,7 @@
     "items": {
       "documented": {
         "label": "Documenté",
-        "body": "Établi directement par des sources primaires."
+        "body": "L'affirmation figure dans une source identifiable. Cela ne suffit pas, à lui seul, à établir que l'ouvrage a été exécuté ainsi."
       },
       "calculated": {
         "label": "Calculé",
@@ -32,7 +32,7 @@
       },
       "assumption": {
         "label": "Sous hypothèse",
-        "body": "Vrai seulement si une hypothèse précise et nommée se vérifie."
+        "body": "Vrai seulement si une hypothèse précise et explicitée se vérifie."
       },
       "unresolved": {
         "label": "Non résolu",

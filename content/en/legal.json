@@ -2,56 +2,217 @@
   "privacy": {
     "meta": {
       "title": "Privacy Policy",
-      "description": "How HCFM handles the information you send through this website."
+      "description": "How HCFM handles personal data sent through this website, and your rights under the GDPR."
     },
     "eyebrow": "Legal",
     "title": "Privacy Policy",
     "draftLabel": "Draft — pending legal review",
-    "draftBody": "This is placeholder text to hold the page's structure. It should be reviewed by a solicitor before the site goes live, alongside the engagement terms for paid commissions.",
+    "draftBody": "A starting draft written to meet the EU General Data Protection Regulation (GDPR). Items in [square brackets] need the operator's details or a decision. Have it checked by a lawyer before relying on it.",
+    "updated": "Last updated: [date of publication]",
     "sections": [
       {
-        "title": "Who we are",
-        "body": "HCFM (Historical Construction Feasibility Model) [legal entity name and registered address to be added] provides historical construction evidence analysis for professional clients."
+        "title": "Who is responsible for your data",
+        "body": [
+          "The data controller for this website is Jonathan KELLY, 4 Rue Edmond Valentin, 11100 Narbonne, France, who runs HCFM (“HCFM”, “we”). HCFM is a project in its test phase and is not yet a registered business.",
+          "For any question about your personal data, or to exercise your rights, write to jon@thethriveclan.com."
+        ]
+      },
+      {
+        "title": "What this website does not do",
+        "body": [
+          [
+            "It has no user accounts, logins or memberships.",
+            "It sells nothing online and takes no payments.",
+            "It uses no cookies, analytics, advertising or tracking scripts.",
+            "Its fonts are served from this website, so loading a page sends nothing to font providers.",
+            "There is no newsletter or mailing list."
+          ]
+        ]
       },
       {
         "title": "What we collect",
-        "body": "When you use the contact form, we collect the name, email address, organisation, the person or department you're writing on behalf of (if given), enquiry topic, preferred way of replying, phone number (only if you choose to give one), message, any files you choose to attach and any links to documents you share, in order to respond to your enquiry. Enquiries and attachments are delivered by email. We do not use cookies or tracking scripts on this site beyond what is strictly necessary for it to function."
+        "body": [
+          "**Through the contact form**, only what you choose to send:",
+          [
+            "your name, email address and organisation;",
+            "the person or department you are writing on behalf of, if you give one;",
+            "the enquiry topic and how you would like us to reply;",
+            "your phone number, only if you choose to give it;",
+            "your message, any files you attach and any links to documents you share."
+          ],
+          "**When you visit any page**, our hosting provider automatically processes technical data needed to deliver the page and keep the site secure, such as your IP address, browser type and the pages requested."
+        ]
       },
       {
-        "title": "How we use it",
-        "body": "Enquiry details are used only to respond to you and, where a commission proceeds, to deliver that engagement. We do not sell or share your details with third parties for marketing purposes."
+        "title": "Why we use it, and on what legal basis",
+        "body": [
+          [
+            "**To answer your enquiry**, and to prepare an evidence assessment or proposal if you ask for one: steps taken at your request before a contract (GDPR article 6(1)(b)), or our legitimate interest in replying to messages sent to us (article 6(1)(f)).",
+            "**To carry out a commission** you have agreed: performance of the contract (article 6(1)(b)).",
+            "**To keep accounting and tax records** for commissions: legal obligation (article 6(1)(c)).",
+            "**To deliver the website securely**: our legitimate interest in running a working, secure site (article 6(1)(f))."
+          ],
+          "We do not use your details for marketing, and we never sell them. No decisions about you are made by automated means."
+        ]
+      },
+      {
+        "title": "Documents that mention other people",
+        "body": [
+          "Drawings, reports and correspondence often contain other people's names or contact details. We use such material only to deal with the enquiry or commission it was sent for. If you send documents on someone else's behalf, please make sure you are entitled to share them, and leave out personal details that are not needed."
+        ]
+      },
+      {
+        "title": "Who receives it",
+        "body": [
+          "We use a small number of service providers who process data on our behalf and only on our instructions:",
+          [
+            "**Netlify** (website hosting and processing of contact-form submissions);",
+            "**Resend** (delivery of contact-form messages by email);",
+            "**MXroute** (our email inbox)."
+          ],
+          "We may also share information with professional advisers bound by confidentiality, or where the law requires it. We do not share your details with anyone for their own marketing."
+        ]
+      },
+      {
+        "title": "Transfers outside Europe",
+        "body": [
+          "Netlify and Resend are based in the United States, so some data may be processed there. Netlify participates in the EU–US Data Privacy Framework. Where a transfer is not covered by it, Netlify's data processing agreement provides for the European Commission's standard contractual clauses. [Confirm the transfer mechanisms used by Resend and MXroute.] You can ask us for more information about these safeguards."
+        ]
+      },
+      {
+        "title": "How long we keep it",
+        "body": [
+          [
+            "**Enquiries that do not lead to a commission**: deleted 12 months after our last exchange.",
+            "**Commission files**: kept for the duration of the commission, then for as long as needed to deal with any claim arising from it, normally five years after it ends, the general limitation period under French law.",
+            "**Accounting records**: kept for the period required by accounting and tax law.",
+            "**Server logs**: kept by our hosting provider for a short period under its own retention policy."
+          ]
+        ]
       },
       {
         "title": "Your rights",
-        "body": "You can ask us what personal data we hold about you, ask us to correct or delete it, or object to how it is used, by contacting us at [privacy contact email to be added]."
+        "body": [
+          "Under the GDPR you can ask us to:",
+          [
+            "give you access to the personal data we hold about you;",
+            "correct it if it is inaccurate or incomplete;",
+            "delete it;",
+            "restrict how we use it;",
+            "send it to you, or to another organisation, in a portable format."
+          ],
+          "You can also object at any time to processing based on our legitimate interests. To exercise any of these rights, write to jon@thethriveclan.com. We will reply within one month. We may need to confirm your identity first.",
+          "If you are not satisfied with our answer, you can complain to a data protection authority: in France, the CNIL (cnil.fr); elsewhere in the EU, the authority in your country; in the United Kingdom, the ICO (ico.org.uk)."
+        ]
+      },
+      {
+        "title": "Do you have to give us your data?",
+        "body": [
+          "No. But we need a name, an email address and a message to reply to an enquiry, so the contact form cannot be sent without them."
+        ]
+      },
+      {
+        "title": "Security",
+        "body": [
+          "The website is served over an encrypted connection (HTTPS). The contact form accepts only common document and image formats, within set size limits. Access to enquiries is limited to the people who deal with them."
+        ]
+      },
+      {
+        "title": "Changes to this policy",
+        "body": [
+          "If we change how we handle personal data, we will update this page and the date at the top."
+        ]
       }
     ]
   },
   "terms": {
     "meta": {
-      "title": "Terms",
-      "description": "Terms of use and engagement for HCFM."
+      "title": "Terms and legal notice",
+      "description": "Legal notice, and terms of use of the HCFM website."
     },
     "eyebrow": "Legal",
-    "title": "Terms",
+    "title": "Terms and legal notice",
     "draftLabel": "Draft — pending legal review",
-    "draftBody": "This page is a structural placeholder only. Full engagement terms for Construction Claim Check and Construction Due Diligence commissions — including scope, liability and professional-indemnity cover — need lawyer review before any commission is accepted on these terms.",
+    "draftBody": "A starting draft. Items in [square brackets] need the operator's details or a legal decision. Engagement terms for commissions (scope, fees, liability, professional-indemnity cover) are a separate document, also to be reviewed by a lawyer.",
+    "updated": "Last updated: [date of publication]",
     "sections": [
       {
-        "title": "Scope of service",
-        "body": "HCFM analyses historical construction evidence to determine what is established, what remains uncertain, and what warrants further physical verification. Each commission's specific scope is confirmed in writing before work begins."
+        "title": "Legal notice",
+        "body": [
+          [
+            "**Publisher**: Jonathan KELLY, 4 Rue Edmond Valentin, 11100 Narbonne, France, +33 6 26 67 26 02. HCFM is a project in its test phase and is not yet a registered business.",
+            "**Director of publication**: Jonathan KELLY.",
+            "**Contact**: jon@thethriveclan.com.",
+            "**Hosting**: Netlify, Inc., 101 2nd Street, San Francisco, CA 94105-2239, United States. Email: support@netlify.com."
+          ]
+        ]
+      },
+      {
+        "title": "About these terms",
+        "body": [
+          "These terms apply to your use of this website. By using it, you accept them.",
+          "Commissions are governed by separate written terms, agreed before any work starts. They name the person or legal entity that carries out the work. If those terms and this page differ, the commission terms prevail."
+        ]
+      },
+      {
+        "title": "Who the services are for",
+        "body": [
+          "HCFM's services are intended for professional clients, such as public bodies, architects, engineers, builders, owners and heritage organisations. If you contact us as a private individual, nothing in these terms limits the rights you have under the consumer law of your country."
+        ]
+      },
+      {
+        "title": "No online sales",
+        "body": [
+          "Nothing is sold through this website, and nothing on it is an offer that can be accepted online. A commission begins only when its scope and price have been agreed in writing."
+        ]
+      },
+      {
+        "title": "Information on this website",
+        "body": [
+          "The content of this website is general information about HCFM and its method. It is not advice about any particular building. Illustrative examples are labelled as such, case studies describe specific past work, and research in development is labelled with its status. We take care to keep the content accurate, but we cannot guarantee that it is complete or up to date. Do not rely on it for decisions about a specific building without a commission."
+        ]
       },
       {
         "title": "Professional boundary",
-        "body": "HCFM does not provide structural design, structural safety certification, statutory approval, engineering sample-size determination, legal advice or professional engineering sign-off. Findings are intended to inform, not replace, the judgement of appropriately qualified professionals."
+        "body": [
+          "HCFM does not provide structural design, structural safety certification, statutory approval, engineering sample-size determination, legal advice or professional engineering sign-off. Its findings are intended to inform, not replace, the judgement of appropriately qualified professionals."
+        ]
+      },
+      {
+        "title": "Intellectual property",
+        "body": [
+          "The text, diagrams, illustrations and descriptions of the HCFM method on this website belong to Jonathan KELLY or to the people who have licensed them to us. You may view, print and share links to the pages for your own information or for internal use in your organisation. Any other reproduction requires our written permission. Third-party material is used with permission and credited where shown."
+        ]
+      },
+      {
+        "title": "Material you send us",
+        "body": [
+          "You keep all rights in the documents you send. You allow us to use them only to answer your enquiry and, if a commission goes ahead, to carry it out. By sending them you confirm that you are entitled to share them. Please do not send anything unlawful, or files that could harm our systems. See our [Privacy Policy](/privacy) for how personal data in that material is handled."
+        ]
+      },
+      {
+        "title": "Links to other websites",
+        "body": [
+          "Links to other websites are provided for convenience. We are not responsible for their content or their privacy practices."
+        ]
       },
       {
         "title": "Liability",
-        "body": "[Liability and limitation-of-liability terms to be added following legal review.]"
+        "body": [
+          "To the extent permitted by law, we are not liable for any loss arising from use of, or reliance on, the general information on this website. Nothing in these terms excludes or limits liability that cannot be excluded or limited by law, such as liability for fraud, wilful misconduct or gross negligence, or for death or personal injury caused by negligence. Liability for commissions is set out in the engagement terms. [Wording to be confirmed by a lawyer.]"
+        ]
       },
       {
-        "title": "Governing law",
-        "body": "These terms are governed by the law of England and Wales."
+        "title": "Availability and changes",
+        "body": [
+          "We may change, suspend or withdraw any part of this website, and update these terms, at any time. The version published here applies from the date at the top."
+        ]
+      },
+      {
+        "title": "Governing law and disputes",
+        "body": [
+          "These terms are governed by French law. Any dispute will be submitted to the competent French courts, unless mandatory rules give jurisdiction elsewhere. If you are a consumer, you also keep the protection of the mandatory laws of your country of residence."
+        ]
       }
     ]
   }

@@ -40,9 +40,9 @@
           ]
         },
         "historian": {
-          "q": "How is this different from commissioning a building history?",
+          "q": "How does this relate to a building history?",
           "a": [
-            "A building history tells a story. HCFM produces a decision tool. Every claim is labelled by the strength of its evidence, contradictions are kept visible, unknowns are recorded as unknowns, and each uncertainty is tested against one question: would resolving it change what you do next?"
+            "A building history explains how a building came to be, and HCFM draws on that kind of work. What HCFM adds is a decision tool. Every claim is labelled by the strength of its evidence, contradictions are kept visible, unknowns are recorded as unknowns, and each uncertainty is tested against one question: would resolving it change what you do next?"
           ]
         },
         "software": {
@@ -73,14 +73,14 @@
         "next": {
           "q": "What happens after I send an enquiry?",
           "a": [
-            "We read it and reply, usually with a few clarifying questions. If HCFM can help, we start with an evidence assessment and confirm its scope in writing before any work starts. If it isn't the right fit, we'll say so. There's no obligation at any point."
+            "We read it and reply, usually with a few clarifying questions. The first conversation carries no obligation. If HCFM can help, we start with an evidence assessment. It is a paid service, with its scope and fixed price agreed in writing before any work starts, and it doesn't commit you to any further work. If it isn't the right fit, we'll say so."
           ]
         },
         "cost": {
           "q": "How much does it cost?",
           "a": [
-            "Every engagement starts with an evidence assessment. We review your available records, identify what they can establish, and recommend the next investigation.",
-            "You receive a written assessment and a clearly scoped proposal, with a fixed quotation for any further work, before committing to anything more. Nothing is bought online; every engagement begins with a conversation."
+            "Every engagement starts with an evidence assessment, which is a paid service. We review your available records, identify what they can establish, and recommend the next investigation. Its scope and fixed price are agreed in writing before any work starts.",
+            "You receive a written assessment and a clearly scoped proposal, with a fixed quotation for any further work. The assessment doesn't commit you to that further work. Nothing is bought online; every engagement begins with a conversation."
           ],
           "link": "About the evidence assessment"
         },
@@ -123,7 +123,7 @@
         "example": {
           "q": "Can I see an example of the work?",
           "a": [
-            "Yes. The Palm House at Kew case study is summarised on this site. A full 8-page case study and a 35-page due-diligence example are available on request."
+            "Yes. The Palm House at Kew case study is summarised on this site. A full 8-page case study and a 35-page due-diligence example are being finalised. Ask for them and we'll send them as soon as they're available."
           ],
           "link": "Request the case study"
         },

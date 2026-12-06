@@ -42,7 +42,7 @@
     "note": "Les étiquettes indiquent dans quelle mesure une *affirmation historique* est étayée. Elles sont distinctes des indications d'état d'avancement comme « prototype de recherche », qui décrivent la maturité d'une partie du *logiciel* HCFM. L'une n'implique jamais l'autre."
   },
   "adds": {
-    "eyebrow": "Pourquoi ne pas simplement faire appel à un historien ?",
+    "eyebrow": "Comment HCFM complète une étude historique",
     "title": "Ce qu'apporte HCFM",
     "items": [
       {
@@ -59,7 +59,7 @@
       },
       {
         "title": "Histoires constructives possibles",
-        "body": "Lorsque plusieurs histoires physiques restent compatibles avec les sources, HCFM garde ces possibilités ouvertes au lieu d'inventer une certitude."
+        "body": "Lorsque plusieurs scénarios de construction restent compatibles avec les sources, HCFM garde ces possibilités ouvertes au lieu d'inventer une certitude."
       },
       {
         "title": "Inconnues encadrées",

@@ -5,7 +5,9 @@ import { getContent } from "../lib/i18n/content";
 // An illustrative (fictional) example that shows the *shape* of an HCFM finding.
 // Kept clearly labelled so it is never mistaken for a real project result.
 // Text: content/<locale>/home.json → "example". Evidence state per row is fixed here.
-const ROW_STATES = ["documented", "documented", "documented", "measured", "calculated", "assumption", "unresolved"];
+// The truss estimate rests on the spacing assumption in the row above it, so it is
+// labelled assumption-dependent rather than calculated.
+const ROW_STATES = ["documented", "documented", "documented", "measured", "assumption", "assumption", "unresolved"];
 
 export default function WorkedExample({ locale = "en" }) {
   const t = getContent(locale, "home").example;

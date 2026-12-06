@@ -40,9 +40,9 @@
           ]
         },
         "historian": {
-          "q": "En quoi est-ce différent d'une étude historique du bâtiment ?",
+          "q": "Quel rapport avec une étude historique du bâtiment ?",
           "a": [
-            "Une étude historique raconte une histoire. HCFM produit un outil d'aide à la décision. Chaque affirmation est étiquetée selon la solidité de ses sources, les contradictions restent visibles, les inconnues sont consignées comme telles, et chaque incertitude est soumise à une seule question : la lever changerait-il ce que vous faites ensuite ?"
+            "Une étude historique explique comment un bâtiment est devenu ce qu'il est, et HCFM s'appuie sur ce type de travail. Ce qu'apporte HCFM, c'est un outil d'aide à la décision. Chaque affirmation est étiquetée selon la solidité de ses sources, les contradictions restent visibles, les inconnues sont consignées comme telles, et chaque incertitude est soumise à une seule question : la lever changerait-il ce que vous faites ensuite ?"
           ]
         },
         "software": {
@@ -55,7 +55,7 @@
         "replace": {
           "q": "HCFM remplace-t-il mon ingénieur ou mon architecte du patrimoine ?",
           "a": [
-            "Non. HCFM vient en appui ; il ne s'y substitue pas. Il analyse les sources de la construction historique, les incertitudes et leur incidence sur la décision. Il ne fournit ni conception structurelle, ni attestation de sécurité, ni autorisation administrative, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Lorsque ces questions sont en jeu, le professionnel dûment qualifié conserve seul la décision."
+            "Non. HCFM vient en appui ; il ne s'y substitue pas. Il analyse les sources de la construction historique, les incertitudes et leur incidence sur la décision. Il ne fournit ni conception structurelle, ni attestation de sécurité, ni autorisation administrative, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Lorsque ces questions sont en jeu, les décisions qui s'y rapportent relèvent des professionnels dûment qualifiés."
           ]
         }
       }
@@ -73,14 +73,14 @@
         "next": {
           "q": "Que se passe-t-il après l'envoi de ma demande ?",
           "a": [
-            "Nous la lisons et vous répondons, généralement avec quelques questions de précision. Si HCFM peut vous aider, nous commençons par une évaluation documentaire dont nous confirmons le périmètre par écrit avant tout démarrage. Si ce n'est pas adapté, nous vous le dirons. Vous n'êtes engagé à aucun moment."
+            "Nous la lisons et vous répondons, généralement avec quelques questions de précision. Le premier échange est sans engagement. Si HCFM peut vous aider, nous commençons par une évaluation documentaire. C'est une prestation payante, dont le périmètre et le prix forfaitaire sont convenus par écrit avant tout démarrage. Elle ne vous oblige pas à commander une mission complémentaire. Si ce n'est pas adapté, nous vous le dirons."
           ]
         },
         "cost": {
           "q": "Combien cela coûte-t-il ?",
           "a": [
-            "Chaque mission commence par une évaluation documentaire. Nous examinons les documents dont vous disposez, identifions ce qu'ils permettent d'établir et recommandons la prochaine investigation.",
-            "Vous recevez une évaluation écrite et une proposition de mission clairement cadrée, avec un devis forfaitaire pour toute suite éventuelle, avant de vous engager plus avant. Rien ne s'achète en ligne ; chaque mission commence par une conversation."
+            "Chaque mission commence par une évaluation documentaire, qui est une prestation payante. Nous examinons les documents dont vous disposez, identifions ce qu'ils permettent d'établir et recommandons la prochaine investigation. Son périmètre et son prix forfaitaire sont convenus par écrit avant tout démarrage.",
+            "Vous recevez une évaluation écrite et une proposition de mission clairement cadrée, avec un devis forfaitaire pour toute suite éventuelle. L'évaluation ne vous oblige pas à commander cette mission complémentaire. Rien ne s'achète en ligne ; chaque mission commence par une conversation."
           ],
           "link": "À propos de l'évaluation documentaire"
         },
@@ -123,7 +123,7 @@
         "example": {
           "q": "Puis-je voir un exemple de travail ?",
           "a": [
-            "Oui. L'étude de cas de la Palm House de Kew est résumée sur ce site. Une étude de cas complète de 8 pages et un exemple d'audit préalable de 35 pages sont disponibles sur demande."
+            "Oui. L'étude de cas de la Palm House de Kew est résumée sur ce site. Une étude de cas complète de 8 pages et un exemple d'audit préalable de 35 pages sont en cours de finalisation. Demandez-les et nous vous les enverrons dès qu'ils seront disponibles."
           ],
           "link": "Demander l'étude de cas"
         },

@@ -2,56 +2,217 @@
   "privacy": {
     "meta": {
       "title": "Politique de confidentialité",
-      "description": "Comment HCFM traite les informations que vous transmettez par ce site."
+      "description": "Comment HCFM traite les données personnelles transmises par ce site, et vos droits au titre du RGPD."
     },
-    "eyebrow": "Mentions légales",
+    "eyebrow": "Mentions juridiques",
     "title": "Politique de confidentialité",
     "draftLabel": "Projet — en attente de relecture juridique",
-    "draftBody": "Ce texte provisoire ne sert qu'à structurer la page. Il doit être relu par un juriste avant la mise en ligne du site, en même temps que les conditions des missions payantes.",
+    "draftBody": "Premier projet rédigé pour répondre au Règlement général sur la protection des données (RGPD). Les éléments entre [crochets] attendent les informations de l'exploitant ou une décision. À faire vérifier par un juriste avant toute utilisation.",
+    "updated": "Dernière mise à jour : [date de publication]",
     "sections": [
       {
-        "title": "Qui sommes-nous",
-        "body": "HCFM (Historical Construction Feasibility Model) [dénomination sociale et adresse du siège à compléter] fournit à des clients professionnels des analyses des sources de la construction historique."
+        "title": "Responsable du traitement",
+        "body": [
+          "Le responsable du traitement des données de ce site est Jonathan KELLY, 4 Rue Edmond Valentin, 11100 Narbonne, France, qui porte le projet HCFM (« HCFM », « nous »). HCFM est un projet en phase de test, qui n'est pas encore immatriculé.",
+          "Pour toute question sur vos données personnelles, ou pour exercer vos droits, écrivez à jon@thethriveclan.com."
+        ]
       },
       {
-        "title": "Ce que nous collectons",
-        "body": "Lorsque vous utilisez le formulaire de contact, nous collectons votre nom, votre adresse électronique, votre organisme, la personne ou le service pour le compte duquel vous écrivez (le cas échéant), l'objet de votre demande, votre mode de réponse préféré, votre numéro de téléphone (uniquement si vous choisissez de le donner), votre message, les fichiers que vous choisissez de joindre et les liens vers des documents que vous partagez, afin de répondre à votre demande. Les demandes et les pièces jointes nous parviennent par courrier électronique. Ce site n'utilise ni cookies ni scripts de suivi au-delà de ce qui est strictement nécessaire à son fonctionnement."
+        "title": "Ce que ce site ne fait pas",
+        "body": [
+          [
+            "Il n'a ni comptes utilisateurs, ni identifiants, ni abonnements.",
+            "Il ne vend rien en ligne et n'encaisse aucun paiement.",
+            "Il n'utilise ni cookies, ni outils de mesure d'audience, ni publicité, ni traceurs.",
+            "Ses polices de caractères sont servies par ce site : l'affichage d'une page ne transmet rien aux fournisseurs de polices.",
+            "Il n'y a ni lettre d'information ni liste de diffusion."
+          ]
+        ]
       },
       {
-        "title": "Comment nous les utilisons",
-        "body": "Les informations de votre demande servent uniquement à vous répondre et, si une mission est engagée, à l'exécuter. Nous ne vendons ni ne communiquons vos données à des tiers à des fins commerciales."
+        "title": "Les données collectées",
+        "body": [
+          "**Par le formulaire de contact**, uniquement ce que vous choisissez d'envoyer :",
+          [
+            "vos nom, adresse électronique et organisme ;",
+            "la personne ou le service pour le compte duquel vous écrivez, le cas échéant ;",
+            "l'objet de la demande et la manière dont vous souhaitez que nous vous répondions ;",
+            "votre numéro de téléphone, seulement si vous choisissez de l'indiquer ;",
+            "votre message, les fichiers que vous joignez et les liens vers des documents que vous partagez."
+          ],
+          "**Lors de la consultation de toute page**, notre hébergeur traite automatiquement les données techniques nécessaires pour afficher la page et sécuriser le site, comme votre adresse IP, le type de navigateur et les pages demandées."
+        ]
+      },
+      {
+        "title": "Finalités et bases légales",
+        "body": [
+          [
+            "**Répondre à votre demande**, et préparer une évaluation documentaire ou une proposition si vous en demandez une : mesures précontractuelles prises à votre demande (article 6.1.b du RGPD), ou notre intérêt légitime à répondre aux messages qui nous sont adressés (article 6.1.f).",
+            "**Exécuter une mission** que vous avez acceptée : exécution du contrat (article 6.1.b).",
+            "**Tenir les documents comptables et fiscaux** des missions : obligation légale (article 6.1.c).",
+            "**Assurer la sécurité du site** : notre intérêt légitime à exploiter un site fonctionnel et sûr (article 6.1.f)."
+          ],
+          "Nous n'utilisons pas vos coordonnées à des fins de prospection et ne les vendons jamais. Aucune décision vous concernant n'est prise de manière automatisée."
+        ]
+      },
+      {
+        "title": "Documents mentionnant d'autres personnes",
+        "body": [
+          "Les plans, rapports et correspondances contiennent souvent les noms ou coordonnées d'autres personnes. Nous n'utilisons ces documents que pour traiter la demande ou la mission pour laquelle ils ont été envoyés. Si vous envoyez des documents pour le compte de quelqu'un d'autre, assurez-vous d'être autorisé à les transmettre, et omettez les données personnelles qui ne sont pas nécessaires."
+        ]
+      },
+      {
+        "title": "Destinataires",
+        "body": [
+          "Nous faisons appel à un petit nombre de prestataires, qui traitent les données pour notre compte et uniquement sur nos instructions :",
+          [
+            "**Netlify** (hébergement du site et traitement des envois du formulaire de contact) ;",
+            "**Resend** (acheminement par courriel des messages du formulaire) ;",
+            "**MXroute** (notre boîte de réception)."
+          ],
+          "Nous pouvons également partager des informations avec des conseils professionnels tenus à la confidentialité, ou lorsque la loi l'exige. Nous ne transmettons vos coordonnées à personne à des fins de prospection."
+        ]
+      },
+      {
+        "title": "Transferts hors d'Europe",
+        "body": [
+          "Netlify et Resend sont établis aux États-Unis : certaines données peuvent donc y être traitées. Netlify adhère au cadre de protection des données UE–États-Unis (Data Privacy Framework). Lorsqu'un transfert n'est pas couvert par ce cadre, l'accord de traitement des données de Netlify prévoit les clauses contractuelles types de la Commission européenne. [Vérifier les mécanismes de transfert utilisés par Resend et MXroute.] Vous pouvez nous demander des précisions sur ces garanties."
+        ]
+      },
+      {
+        "title": "Durées de conservation",
+        "body": [
+          [
+            "**Demandes sans suite** : supprimées 12 mois après notre dernier échange.",
+            "**Dossiers de mission** : conservés pendant la mission, puis le temps nécessaire au traitement de toute réclamation qui en découlerait, en principe cinq ans après sa fin, soit le délai de prescription de droit commun en droit français.",
+            "**Documents comptables** : conservés pendant la durée imposée par le droit comptable et fiscal.",
+            "**Journaux du serveur** : conservés par notre hébergeur pendant une courte durée, selon sa propre politique."
+          ]
+        ]
       },
       {
         "title": "Vos droits",
-        "body": "Vous pouvez nous demander quelles données personnelles nous détenons à votre sujet, en demander la rectification ou l'effacement, ou vous opposer à leur utilisation, en nous écrivant à [adresse de contact pour la protection des données à compléter]."
+        "body": [
+          "Le RGPD vous permet de nous demander :",
+          [
+            "l'accès aux données personnelles que nous détenons sur vous ;",
+            "leur rectification si elles sont inexactes ou incomplètes ;",
+            "leur effacement ;",
+            "la limitation de leur utilisation ;",
+            "leur transmission, à vous ou à un autre organisme, dans un format portable."
+          ],
+          "Vous pouvez également vous opposer à tout moment aux traitements fondés sur notre intérêt légitime. Pour exercer ces droits, écrivez à jon@thethriveclan.com. Nous vous répondrons dans un délai d'un mois. Nous pourrons d'abord avoir besoin de vérifier votre identité.",
+          "Si notre réponse ne vous satisfait pas, vous pouvez introduire une réclamation auprès d'une autorité de protection des données : en France, la CNIL (cnil.fr) ; ailleurs dans l'Union européenne, l'autorité de votre pays ; au Royaume-Uni, l'ICO (ico.org.uk)."
+        ]
+      },
+      {
+        "title": "Êtes-vous obligé de nous transmettre vos données ?",
+        "body": [
+          "Non. Mais il nous faut un nom, une adresse électronique et un message pour répondre à une demande : le formulaire de contact ne peut donc pas être envoyé sans eux."
+        ]
+      },
+      {
+        "title": "Sécurité",
+        "body": [
+          "Le site est servi par une connexion chiffrée (HTTPS). Le formulaire de contact n'accepte que les formats courants de documents et d'images, dans des limites de taille définies. L'accès aux demandes est réservé aux personnes qui les traitent."
+        ]
+      },
+      {
+        "title": "Modifications de cette politique",
+        "body": [
+          "Si nous modifions la manière dont nous traitons les données personnelles, nous mettrons à jour cette page et la date indiquée en haut."
+        ]
       }
     ]
   },
   "terms": {
     "meta": {
-      "title": "Conditions",
-      "description": "Conditions d'utilisation du site et conditions générales de mission de HCFM."
+      "title": "Conditions et mentions légales",
+      "description": "Mentions légales et conditions d'utilisation du site HCFM."
     },
-    "eyebrow": "Mentions légales",
-    "title": "Conditions",
+    "eyebrow": "Mentions juridiques",
+    "title": "Conditions et mentions légales",
     "draftLabel": "Projet — en attente de relecture juridique",
-    "draftBody": "Cette page n'est qu'une structure provisoire. Les conditions générales complètes des missions Construction Claim Check et Construction Due Diligence — périmètre, responsabilité et assurance responsabilité civile professionnelle compris — doivent être relues par un avocat avant toute acceptation d'une mission sur cette base.",
+    "draftBody": "Premier projet. Les éléments entre [crochets] attendent les informations de l'exploitant ou une décision juridique. Les conditions de mission (périmètre, honoraires, responsabilité, assurance responsabilité civile professionnelle) font l'objet d'un document distinct, lui aussi à faire relire par un juriste.",
+    "updated": "Dernière mise à jour : [date de publication]",
     "sections": [
       {
-        "title": "Objet du service",
-        "body": "HCFM analyse les sources de la construction historique afin de déterminer ce qui est établi, ce qui reste incertain et ce qui justifie une vérification physique complémentaire. Le périmètre précis de chaque mission est confirmé par écrit avant le début des travaux."
+        "title": "Mentions légales",
+        "body": [
+          [
+            "**Éditeur** : Jonathan KELLY, 4 Rue Edmond Valentin, 11100 Narbonne, France, 06 26 67 26 02. HCFM est un projet en phase de test, qui n'est pas encore immatriculé.",
+            "**Directeur de la publication** : Jonathan KELLY.",
+            "**Contact** : jon@thethriveclan.com.",
+            "**Hébergeur** : Netlify, Inc., 101 2nd Street, San Francisco, CA 94105-2239, États-Unis. Courriel : support@netlify.com."
+          ]
+        ]
+      },
+      {
+        "title": "Objet des présentes conditions",
+        "body": [
+          "Les présentes conditions s'appliquent à l'utilisation de ce site. En l'utilisant, vous les acceptez.",
+          "Les missions sont régies par des conditions distinctes, convenues par écrit avant tout démarrage. Elles désignent la personne ou la structure juridique qui exécute la mission. En cas de divergence entre ces conditions et la présente page, les conditions de mission prévalent."
+        ]
+      },
+      {
+        "title": "À qui s'adressent les services",
+        "body": [
+          "Les services de HCFM s'adressent à une clientèle professionnelle : collectivités et organismes publics, architectes, ingénieurs, entreprises du bâtiment, propriétaires et organismes patrimoniaux. Si vous nous contactez en tant que particulier, rien dans les présentes conditions ne limite les droits que vous tenez du droit de la consommation de votre pays."
+        ]
+      },
+      {
+        "title": "Aucune vente en ligne",
+        "body": [
+          "Rien n'est vendu par ce site, et aucun de ses contenus ne constitue une offre pouvant être acceptée en ligne. Une mission ne commence qu'une fois son périmètre et son prix convenus par écrit."
+        ]
+      },
+      {
+        "title": "Informations publiées sur ce site",
+        "body": [
+          "Le contenu de ce site est une information générale sur HCFM et sa méthode. Il ne constitue pas un conseil portant sur un bâtiment particulier. Les exemples illustratifs sont signalés comme tels, les études de cas décrivent des travaux passés précis, et les recherches en cours sont présentées avec leur état d'avancement. Nous veillons à l'exactitude du contenu, sans pouvoir garantir qu'il soit complet ou à jour. Ne vous fondez pas sur lui pour une décision concernant un bâtiment précis sans mission."
+        ]
       },
       {
         "title": "Périmètre d'intervention",
-        "body": "HCFM ne fournit ni conception structurelle, ni attestation de la sécurité structurelle, ni autorisation administrative, ni détermination du nombre de sondages ou de prélèvements, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Les conclusions éclairent le jugement des professionnels dûment qualifiés, sans le remplacer."
+        "body": [
+          "HCFM ne fournit ni conception structurelle, ni attestation de la sécurité structurelle, ni autorisation administrative, ni détermination du nombre de sondages ou de prélèvements, ni conseil juridique, ni validation d'ingénierie engageant la responsabilité professionnelle. Ses conclusions éclairent le jugement des professionnels dûment qualifiés ; elles ne s'y substituent pas."
+        ]
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "body": [
+          "Les textes, schémas, illustrations et descriptions de la méthode HCFM publiés sur ce site appartiennent à Jonathan KELLY ou aux personnes qui nous en ont concédé l'usage. Vous pouvez consulter et imprimer les pages, et en partager les liens, pour votre information ou pour un usage interne à votre organisme. Toute autre reproduction nécessite notre autorisation écrite. Les contenus de tiers sont utilisés avec autorisation et crédités lorsqu'ils sont reproduits."
+        ]
+      },
+      {
+        "title": "Documents que vous nous transmettez",
+        "body": [
+          "Vous conservez tous vos droits sur les documents que vous envoyez. Vous nous autorisez à les utiliser uniquement pour répondre à votre demande et, si une mission est engagée, pour l'exécuter. En les envoyant, vous confirmez être autorisé à les transmettre. N'envoyez aucun contenu illicite ni aucun fichier susceptible de nuire à nos systèmes. Consultez notre [politique de confidentialité](/privacy) pour savoir comment sont traitées les données personnelles qu'ils contiennent."
+        ]
+      },
+      {
+        "title": "Liens vers d'autres sites",
+        "body": [
+          "Les liens vers d'autres sites sont fournis à titre pratique. Nous ne sommes responsables ni de leur contenu ni de leurs pratiques en matière de confidentialité."
+        ]
       },
       {
         "title": "Responsabilité",
-        "body": "[Clauses de responsabilité et de limitation de responsabilité à compléter après relecture juridique.]"
+        "body": [
+          "Dans les limites permises par la loi, nous ne sommes pas responsables des pertes résultant de l'utilisation des informations générales publiées sur ce site, ou de la confiance qui leur est accordée. Rien dans les présentes conditions n'exclut ni ne limite une responsabilité qui ne peut l'être en vertu de la loi, notamment en cas de fraude, de faute intentionnelle ou de faute lourde, ou de décès ou dommage corporel causé par une négligence. La responsabilité au titre des missions est définie dans les conditions de mission. [Rédaction à confirmer par un juriste.]"
+        ]
       },
       {
-        "title": "Droit applicable",
-        "body": "Les présentes conditions sont régies par le droit de l'Angleterre et du pays de Galles."
+        "title": "Disponibilité et modifications",
+        "body": [
+          "Nous pouvons à tout moment modifier, suspendre ou retirer tout ou partie de ce site, et mettre à jour les présentes conditions. La version publiée ici s'applique à compter de la date indiquée en haut."
+        ]
+      },
+      {
+        "title": "Droit applicable et litiges",
+        "body": [
+          "Les présentes conditions sont régies par le droit français. Tout litige sera soumis aux juridictions françaises compétentes, sauf règle impérative attribuant compétence à une autre juridiction. Si vous êtes un consommateur, vous conservez également la protection des dispositions impératives de la loi de votre pays de résidence."
+        ]
       }
     ]
   }

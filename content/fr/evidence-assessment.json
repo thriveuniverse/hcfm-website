@@ -21,7 +21,7 @@
       },
       "specialist": {
         "name": "Intervention de spécialistes",
-        "body": "Lorsque les documents appellent un relevé, une ingénierie ou une compétence en conservation que HCFM ne remplace pas."
+        "body": "Lorsque les documents appellent le besoin d'un relevé, de l'intervention d'un ingénieur ou d'un spécialiste de la conservation que HCFM ne remplace pas."
       }
     }
   },
@@ -31,6 +31,6 @@
   },
   "ask": {
     "title": "Vous avez des documents à nous soumettre ?",
-    "body": "Joignez-les ou partagez un lien. Inutile de les résumer au préalable. Nous confirmerons le périmètre de l'évaluation avant tout démarrage."
+    "body": "Joignez-les ou partagez un lien. Inutile de les résumer au préalable. Nous conviendrons par écrit du périmètre et du prix de l'évaluation avant tout démarrage."
   }
 }

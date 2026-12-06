@@ -10,7 +10,7 @@
   },
   "followOn": {
     "eyebrow": "Sur quoi une évaluation peut déboucher",
-    "title": "Deux types de missions de suite",
+    "title": "Deux types de missions complémentaires",
     "details": "Tous les détails"
   },
   "compare": {
@@ -26,12 +26,12 @@
       {
         "label": "La question",
         "claimCheck": "« Les sources étayent-elles vraiment cette affirmation ? »",
-        "dueDiligence": "« Sur quelles hypothèses historiques pouvons-nous nous appuyer, et lesquelles faut-il lever avant la prochaine décision ? »"
+        "dueDiligence": "« Sur quelles hypothèses historiques pouvons-nous nous appuyer, et quels points faut-il clarifier avant la prochaine décision ? »"
       },
       {
         "label": "Périmètre",
         "claimCheck": "Une affirmation délimitée",
-        "dueDiligence": "Reconstitution des sources + incertitudes + analyse de la décision"
+        "dueDiligence": "Reconstitution de la chaîne documentaire + incertitudes + analyse de la décision"
       },
       {
         "label": "Vous recevez",

@@ -47,18 +47,39 @@
     "colSays": "What it tells us",
     "colLabel": "Evidence label",
     "rows": [
-      { "source": "Contract drawing, as signed", "says": "Shows twelve roof trusses at equal spacing." },
-      { "source": "Builder's final account", "says": "Charges for ten trusses and two “strengthened frames”." },
-      { "source": "Later “as-built” drawing", "says": "Repeats the contract drawing line for line. A copy, not independent confirmation." },
-      { "source": "Recent survey of accessible bays", "says": "Truss spacing measured in four bays." },
-      { "source": "Truss count over the full roof", "says": "Ten, worked out from the measured spacing and the roof length. Matches the account." },
-      { "source": "Inaccessible bays", "says": "Taken to follow the same spacing. Not yet seen." },
-      { "source": "What the two strengthened frames are", "says": "No surviving description. The sources do not settle it." }
+      {
+        "source": "Contract drawing, as signed",
+        "says": "Shows twelve roof trusses at equal spacing."
+      },
+      {
+        "source": "Builder's final account",
+        "says": "Charges for ten ordinary trusses and two “strengthened frames”."
+      },
+      {
+        "source": "Later “as-built” drawing",
+        "says": "Repeats the contract drawing line for line. A copy, not independent confirmation."
+      },
+      {
+        "source": "Recent survey of accessible bays",
+        "says": "Truss spacing measured in four bays. Wider than on the drawing."
+      },
+      {
+        "source": "Inaccessible bays",
+        "says": "Assumed to follow the same spacing. Not yet seen."
+      },
+      {
+        "source": "Estimated number of ordinary trusses",
+        "says": "Ten, calculated from the measured spacing and the roof length. Holds only if the assumption above is right. Matches the account."
+      },
+      {
+        "source": "What the two strengthened frames are",
+        "says": "No surviving description. The sources do not settle it."
+      }
     ],
     "findingLabel": "Finding",
-    "finding": "The claim is **not supported**. The drawing records the design intention, not what was built. Two of the original frames remain unresolved.",
+    "finding": "The claim is **not supported**. The drawing records the design intention, not what was built. What the two strengthened frames are remains unresolved.",
     "decisionLabel": "What it means for the decision",
-    "decision": "Don't design the roof repair from the drawing. Instead, run one targeted inspection of the two strengthened frames before pricing. You don't need to survey the whole roof."
+    "decision": "Don't treat the drawing as the only basis for the project. The sources flag the two strengthened frames as a point to clarify before pricing. The professional responsible for the project will decide which checks are needed and how much of the roof to survey."
   },
   "triggers": {
     "eyebrow": "Is this for you?",
@@ -90,10 +111,22 @@
     "eyebrow": "Why it's worth it",
     "title": "Clarity before commitment",
     "items": [
-      { "title": "Spend investigation budget where it counts", "body": "Target survey and opening-up at the uncertainties that would actually change the decision." },
-      { "title": "Avoid designing on the wrong drawings", "body": "Know which drawings record intent, which record construction, and which are copies of copies." },
-      { "title": "Explain the position with confidence", "body": "Give clients, funders and teams a clear account of what is known, what isn't and why." },
-      { "title": "Keep an audit trail", "body": "Every finding links back to its sources, assumptions and contradictions, so others can check it." }
+      {
+        "title": "Spend investigation budget where it counts",
+        "body": "Target survey and opening-up at the uncertainties that would actually change the decision."
+      },
+      {
+        "title": "Avoid designing on the wrong drawings",
+        "body": "Know which drawings record intent, which record construction, and which are copies of copies."
+      },
+      {
+        "title": "Explain the position with confidence",
+        "body": "Give clients, funders and teams a clear account of what is known, what isn't and why."
+      },
+      {
+        "title": "Keep an audit trail",
+        "body": "Every finding links back to its sources, assumptions and contradictions, so others can check it."
+      }
     ]
   },
   "start": {
