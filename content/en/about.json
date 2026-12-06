@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "About",
+    "description": "About HCFM, the Historical Construction Feasibility Model: why it exists, the principles behind it, and who it's for."
+  },
+  "intro": {
+    "eyebrow": "About",
+    "title": "Why HCFM exists",
+    "lede": "Decisions about historic buildings are often made on records that describe a different building: the one that was designed, not the one that was built, repaired and altered. HCFM was created to close that gap."
+  },
+  "instrument": {
+    "title": "An instrument, and a discipline",
+    "p1": "HCFM, the Historical Construction Feasibility Model, is an evidence-led research and construction due-diligence instrument. It separates design intent, actual construction, later intervention and surviving fabric. It investigates how buildings were physically constructed without pretending that missing historical information is known.",
+    "p2": "Today it is offered through an evidence assessment, which can lead to a Construction Claim Check or Construction Due Diligence. Its computational construction modelling is in active research and shown openly as such."
+  },
+  "where": {
+    "title": "Where we are",
+    "p1": "HCFM is developed in Narbonne, France. Our published example is the Palm House at Kew, and our current research includes buildings in France.",
+    "p2": "We welcome enquiries in English and French."
+  },
+  "principles": {
+    "eyebrow": "Principles",
+    "title": "What we hold ourselves to",
+    "items": [
+      {
+        "title": "Evidence before narrative",
+        "body": "Every claim is traced to its source and labelled by how well that source supports it."
+      },
+      {
+        "title": "Uncertainty is a result",
+        "body": "When the evidence doesn't justify an answer, HCFM says so, and says what would resolve it."
+      },
+      {
+        "title": "Decisions, not just history",
+        "body": "The work is aimed at what you need to decide next, not at producing more research for its own sake."
+      },
+      {
+        "title": "Clear about our own status",
+        "body": "Services that are available are kept separate from research that is still in development."
+      },
+      {
+        "title": "Within professional limits",
+        "body": "HCFM supports engineers and conservation professionals. It doesn't take their place."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "Who this is for",
+    "items": [
+      "Conservation architects",
+      "Heritage consultants",
+      "Structural engineers working with historic fabric",
+      "Project managers",
+      "Building surveyors",
+      "Multidisciplinary design teams",
+      "Heritage estates",
+      "Institutional asset owners",
+      "Funders and advisers undertaking pre-acquisition or project due diligence",
+      "Museums, archives and heritage researchers"
+    ]
+  },
+  "ask": {
+    "title": "Want to know more about HCFM?",
+    "body": "Whether you have a project in mind or are simply curious about the approach, we're happy to talk."
+  }
+}

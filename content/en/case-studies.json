@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Case Studies",
+    "description": "HCFM case studies: the Palm House at Kew, an evidence-led due-diligence example, and Limoges, a research demonstrator for buildings with incomplete records."
+  },
+  "intro": {
+    "eyebrow": "Case studies",
+    "title": "Real buildings, honest status",
+    "lede": "Each case study states what kind of work it is, what evidence it rests on, and what remains open. A published professional example and a research demonstrator are labelled differently, because they are different things."
+  },
+  "palm": {
+    "eyebrow": "01 · Palm House, Kew",
+    "status": "Published example",
+    "title": "When the drawings were not the building",
+    "kind": "Evidence-led construction due diligence",
+    "body": "Original contract drawings described construction that was not ultimately built, and later “as-built” drawings were reported to contain serious inaccuracies. HCFM reconstructed what the evidence could establish, exposed a contradiction in the principal 1848 source, and separated what was needed for diagnosis from what was later needed for tender.",
+    "read": "Read the case study",
+    "request": "Request the full reports",
+    "figCaption": "Illustrative evidence diagram. Not a measured drawing of the Palm House."
+  },
+  "limoges": {
+    "eyebrow": "02 · Limoges",
+    "statusPreparation": "In preparation",
+    "statusResearch": "Research demonstrator",
+    "title": "What can we reliably establish when the construction records are incomplete?",
+    "body": "Many buildings have lost key parts of their construction archive. The Limoges study is being prepared as a demonstration of how HCFM works under those conditions. It sets out what survey and surviving documents can establish, and keeps anything hypothetical clearly separate. It will be published once its sources, figures and image rights have been reviewed.",
+    "viewsTitle": "What the study is designed to show",
+    "view": "View {n}",
+    "views": [
+      {
+        "title": "The building and its sources",
+        "body": "Survey imagery and historical drawings, with dates, distinguishing today's fabric from the original building."
+      },
+      {
+        "title": "Measured geometry",
+        "body": "What the survey can actually establish, with its exclusions and uncertainty shown."
+      },
+      {
+        "title": "Construction explanation",
+        "body": "A separate, clearly labelled research example of components and operations."
+      },
+      {
+        "title": "What the records could resolve",
+        "body": "The open questions, set beside the archive references that might answer them."
+      }
+    ],
+    "note": "No historical quantities or construction durations will be published until they have been reviewed against the evidence.",
+    "ask": "Ask about the Limoges work →",
+    "research": "See the research in development →"
+  },
+  "reading": {
+    "eyebrow": "Reading a case study",
+    "title": "What every HCFM case study sets out",
+    "items": [
+      "The building, period, status and the scope of sources used.",
+      "The question, and why it matters.",
+      "Which evidence is available, which isn't, and where it came from.",
+      "The method and outputs, including alternative interpretations.",
+      "Findings, uncertainties and limits, and what they mean for decisions.",
+      "What would resolve the remaining unknowns."
+    ]
+  },
+  "ask": {
+    "title": "Wondering what a study of your building would show?",
+    "body": "Tell us about the building and what records exist. We'll tell you what kind of question HCFM could realistically answer."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Palm House Case Study",
+    "description": "How HCFM reconstructed what the historical evidence could establish about the Palm House at Kew, and what it could not."
+  },
+  "intro": {
+    "eyebrow": "Case study · Palm House, Kew",
+    "title": "When the drawings were not the building",
+    "lede": "At the Palm House at Kew, original contract drawings described construction that was not ultimately built."
+  },
+  "status": {
+    "published": "Published example",
+    "kind": "Construction due diligence"
+  },
+  "body": "Later drawings labelled “as-built” were reported by restoration engineers to contain serious inaccuracies. HCFM reconstructed what the historical evidence could establish, identified what it could not, and separated the evidence needed for diagnosis from the evidence later required for pricing and tender.",
+  "findingsTitle": "Key findings",
+  "figCaption": "Illustrative evidence diagram showing how HCFM distinguishes documented elements, assumptions and source conflicts. Not a measured drawing of the Palm House.",
+  "lessons": {
+    "eyebrow": "Why it matters for your project",
+    "title": "Three lessons that apply well beyond Kew",
+    "items": [
+      {
+        "title": "Good records are not the same as the right records",
+        "body": "A well-documented building can still mislead if its drawings record intent rather than construction."
+      },
+      {
+        "title": "“As-built” is a claim, not a guarantee",
+        "body": "A drawing's label tells you what its author meant it to be, not whether it is accurate."
+      },
+      {
+        "title": "Diagnosis and tender need different evidence",
+        "body": "Knowing which is which avoids paying for systematic documentation before it's needed."
+      }
+    ]
+  },
+  "documents": {
+    "label": "Full documents available on request",
+    "body": "The complete 8-page case study and the 35-page due-diligence example are being finalised for release. Request a copy and we'll send it to you as soon as it's available. Or get in touch to discuss how this approach would apply to your own building.",
+    "request": "Request the case study",
+    "dueDiligence": "About Construction Due Diligence →"
+  },
+  "ask": {
+    "title": "Does your building have drawings you're not sure about?",
+    "body": "Many do. Tell us what you have and what decision rests on it, and we'll tell you how HCFM could test it.",
+    "primary": "Discuss your building",
+    "secondary": "Ask about a Claim Check"
+  }
+}

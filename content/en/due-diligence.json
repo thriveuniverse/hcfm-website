@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Construction Due Diligence",
+    "description": "Construction due diligence for a live project decision involving several interacting historical uncertainties. Starts with an evidence assessment and a clearly scoped proposal."
+  },
+  "intro": {
+    "eyebrow": "Construction Due Diligence",
+    "title": "When the decision is bigger than one claim.",
+    "lede": "HCFM reconstructs the relevant construction history, separates design from execution and later intervention, identifies competing construction states, and determines which uncertainties are material to the decision you are about to make."
+  },
+  "answer": {
+    "lead": "The result is not simply “more research.” It is a structured answer to:",
+    "questions": "What do we know? What do we not know? What could resolve it? And would resolving it change the action?"
+  },
+  "situations": {
+    "eyebrow": "Typical situations",
+    "title": "Where Due Diligence earns its keep",
+    "items": [
+      {
+        "title": "Investigation strategy",
+        "body": "Deciding where intrusive survey or opening-up will actually reduce risk."
+      },
+      {
+        "title": "Pre-design assumptions",
+        "body": "Checking what the design team is assuming about the existing structure before it's built into the scheme."
+      },
+      {
+        "title": "Heritage due diligence",
+        "body": "Understanding what is original, altered or replaced before significant works."
+      },
+      {
+        "title": "Survey prioritisation",
+        "body": "Separating what's needed for diagnosis now from what's needed later for pricing and tender."
+      },
+      {
+        "title": "Acquisition and funding",
+        "body": "Giving owners, funders and advisers a clear account of known and unknown construction risk."
+      }
+    ],
+    "otherTitle": "Something else?",
+    "otherBody": "If a decision depends on how a historic building was built, it's worth asking.",
+    "otherLink": "Describe it to us →"
+  },
+  "process": {
+    "title": "How the commission runs"
+  },
+  "report": {
+    "eyebrow": "What you receive",
+    "title": "The report",
+    "items": [
+      {
+        "title": "Executive decision report",
+        "body": "The recommendation, in terms your team, client or funder can act on."
+      },
+      {
+        "title": "Evidence appendix",
+        "body": "Every source, its evidence layer, and what it can and cannot establish."
+      },
+      {
+        "title": "Unknown register",
+        "body": "The open questions, why they matter, and what would resolve each one."
+      },
+      {
+        "title": "Professional boundaries",
+        "body": "Clear statement of where engineering, design or statutory judgement takes over."
+      }
+    ],
+    "palm": "See the Palm House example",
+    "request": "Request the 35-page example"
+  },
+  "scope": {
+    "title": "By conversation, not checkout.",
+    "body": "Due Diligence is scoped individually. It starts with an [evidence assessment](/evidence-assessment) of the records you have, and you receive a clearly scoped proposal and fixed quotation before committing to further work.",
+    "primary": "Request an evidence assessment",
+    "secondary": "Discuss Due Diligence"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Good to know"
+  },
+  "ask": {
+    "title": "Facing a decision on a historic building?",
+    "body": "A short description of the project and the decision is enough to start. We'll come back with questions, and an honest view of whether Due Diligence is proportionate.",
+    "primary": "Discuss Due Diligence"
+  }
+}

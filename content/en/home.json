@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "HCFM | Historical Feasibility",
+    "description": "Historical Construction Feasibility Model — construction due diligence for historic and heavily altered buildings. Know what the evidence establishes, what remains uncertain, and what to verify before the next project decision."
+  },
+  "hero": {
+    "eyebrow": "Historical Construction Feasibility Model",
+    "title": "Know what the historical evidence really establishes before you build on it.",
+    "lede": "Old buildings come with drawings, records and stories that often disagree. HCFM works out which of them you can rely on, which you can't, and what to check before you commit money to design, survey or works.",
+    "sub": "Construction due diligence for historic and heavily altered buildings, for conservation architects, engineers, heritage owners and the people who fund them.",
+    "primary": "Ask about your building",
+    "secondary": "See how it works",
+    "tagline": "Not another building history.",
+    "taglineStrong": "A decision tool.",
+    "figCaption": "Fig. 1 — Illustrative diagram of how HCFM labels evidence on a structure: what is documented, what rests on an assumption, and where sources conflict. Not a survey of a specific building."
+  },
+  "oneMinute": {
+    "eyebrow": "HCFM in one minute",
+    "title": "What it is, why it matters, and what you get",
+    "items": [
+      {
+        "title": "The problem",
+        "body": "Historic buildings have many overlapping records: what was designed, what was actually built, what was repaired later. They often disagree, and it's easy to rely on the wrong one."
+      },
+      {
+        "title": "What HCFM does",
+        "body": "We reconstruct the evidence, keep each version of the building separate, and label every claim by how well it's supported, from documented and measured through to unresolved."
+      },
+      {
+        "title": "What you get",
+        "body": "A clear, written answer: what you can rely on, what you can't, and the specific checks worth doing before your next decision. Nothing hidden inside a narrative."
+      }
+    ]
+  },
+  "exampleIntro": {
+    "eyebrow": "See it in action",
+    "title": "What an HCFM finding looks like",
+    "lede": "Every source is read for what it can and can't tell you, and given an evidence label. The result is a plain statement of what to rely on and what to do next.",
+    "labelsLink": "What the five labels mean →",
+    "palmLink": "See a real example: the Palm House →"
+  },
+  "example": {
+    "claimLabel": "The claim being tested",
+    "illustrative": "Illustrative example · not a real building",
+    "claim": "“The original drawing shows the roof as it was built.”",
+    "colSource": "Source",
+    "colSays": "What it tells us",
+    "colLabel": "Evidence label",
+    "rows": [
+      { "source": "Contract drawing, as signed", "says": "Shows twelve roof trusses at equal spacing." },
+      { "source": "Builder's final account", "says": "Charges for ten trusses and two “strengthened frames”." },
+      { "source": "Later “as-built” drawing", "says": "Repeats the contract drawing line for line. A copy, not independent confirmation." },
+      { "source": "Recent survey of accessible bays", "says": "Truss spacing measured in four bays." },
+      { "source": "Truss count over the full roof", "says": "Ten, worked out from the measured spacing and the roof length. Matches the account." },
+      { "source": "Inaccessible bays", "says": "Taken to follow the same spacing. Not yet seen." },
+      { "source": "What the two strengthened frames are", "says": "No surviving description. The sources do not settle it." }
+    ],
+    "findingLabel": "Finding",
+    "finding": "The claim is **not supported**. The drawing records the design intention, not what was built. Two of the original frames remain unresolved.",
+    "decisionLabel": "What it means for the decision",
+    "decision": "Don't design the roof repair from the drawing. Instead, run one targeted inspection of the two strengthened frames before pricing. You don't need to survey the whole roof."
+  },
+  "triggers": {
+    "eyebrow": "Is this for you?",
+    "title": "The moments when HCFM is most useful",
+    "lede": "If any of these sound familiar, it's worth a conversation, even if you're not sure yet what you need.",
+    "cta": "Describe your situation",
+    "items": [
+      "You're about to commission intrusive investigation and want to target it well.",
+      "Design work is about to rely on historic or “as-built” drawings.",
+      "Two sources disagree about how something was built.",
+      "An acquisition, funding bid or business case depends on a historical claim.",
+      "A contractor or consultant has said “it's all original” and you want to be sure.",
+      "You need to explain clearly to a client or funder what is known and what isn't."
+    ]
+  },
+  "problem": {
+    "title": "Historic buildings rarely have one history",
+    "body": "Design drawings show what was intended. Construction records may show what was actually built. Later repairs introduce new fabric. Wartime damage, rebuilding, undocumented alterations and inaccurate “as-built” drawings can create several different construction states inside what looks like one building. The expensive mistake is treating all of those records as if they describe the same physical object."
+  },
+  "palm": {
+    "eyebrow": "Case study",
+    "status": "Published example",
+    "title": "A building can have excellent records and still have the wrong drawings",
+    "body": "At the Palm House at Kew, original contract drawings described construction that was not ultimately built. Later drawings labelled “as-built” were reported by restoration engineers to contain serious inaccuracies. HCFM reconstructed what the historical evidence could establish, identified what it could not, and separated the evidence needed for diagnosis from the evidence later required for pricing and tender.",
+    "read": "Read the case study",
+    "request": "Request the full reports"
+  },
+  "value": {
+    "eyebrow": "Why it's worth it",
+    "title": "Clarity before commitment",
+    "items": [
+      { "title": "Spend investigation budget where it counts", "body": "Target survey and opening-up at the uncertainties that would actually change the decision." },
+      { "title": "Avoid designing on the wrong drawings", "body": "Know which drawings record intent, which record construction, and which are copies of copies." },
+      { "title": "Explain the position with confidence", "body": "Give clients, funders and teams a clear account of what is known, what isn't and why." },
+      { "title": "Keep an audit trail", "body": "Every finding links back to its sources, assumptions and contradictions, so others can check it." }
+    ]
+  },
+  "start": {
+    "leadsTo": "An assessment can lead to a [Construction Claim Check](/claim-check), [Construction Due Diligence](/due-diligence) or specialist input. [Not sure what you need? Answer one question →](/services#finder)"
+  },
+  "research": {
+    "eyebrow": "Research",
+    "status": "In development",
+    "title": "How was it physically built?",
+    "body": "Beyond the services, HCFM is developing tools to investigate how historical buildings could have been constructed: survey geometry, masonry, arches and construction sequences. Each one is clearly labelled with what it does and doesn't yet show.",
+    "link": "See the research →",
+    "walkthrough": "Request a walkthrough →"
+  },
+  "collab": {
+    "eyebrow": "Collaboration",
+    "title": "Museums, archives and heritage teams",
+    "body": "We're interested in small, clearly scoped research pilots with heritage organisations: one architectural element, one research question, and outputs you can use. Enquiries welcome in English or French.",
+    "link": "About collaboration →"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Common questions",
+    "lede": "The short answers. There are more on the FAQ page.",
+    "link": "All questions & answers →"
+  },
+  "ask": {
+    "title": "Ready to test a claim, or talk through a decision?",
+    "body": "Tell us about the building and what you're trying to decide. A few lines is enough. We'll reply personally and tell you honestly whether HCFM can help.",
+    "primary": "Ask a question",
+    "secondary": "Request an evidence assessment"
+  }
+}

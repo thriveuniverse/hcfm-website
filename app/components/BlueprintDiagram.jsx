@@ -1,4 +1,7 @@
-export default function BlueprintDiagram({ dwgNo = "HCFM-001" }) {
+import { getContent } from "../lib/i18n/content";
+
+export default function BlueprintDiagram({ dwgNo = "HCFM-001", locale = "en" }) {
+  const t = getContent(locale, "common").blueprint;
   return (
     <div className="relative bg-blueprint border border-[#1c2c44] p-4 pb-3">
       <span className="absolute -top-px -left-px w-3.5 h-3.5 border-t border-l border-bplineDim opacity-60" />
@@ -45,32 +48,32 @@ export default function BlueprintDiagram({ dwgNo = "HCFM-001" }) {
 
         <line x1="173" y1="194" x2="120" y2="194" stroke="#c9a15a" strokeWidth=".75" />
         <line x1="120" y1="194" x2="120" y2="210" stroke="#c9a15a" strokeWidth=".75" />
-        <text x="20" y="222" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em">SOUTH WALL FABRIC</text>
-        <text x="20" y="232" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em">— DOCUMENTED</text>
+        <text x="20" y="222" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em">{t.fabric1}</text>
+        <text x="20" y="232" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#c9a15a" letterSpacing=".02em">{t.fabric2}</text>
 
         <line x1="306" y1="105" x2="360" y2="185" stroke="#cbb98f" strokeWidth=".75" />
-        <text x="335" y="200" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em">RIDGE PROFILE</text>
-        <text x="335" y="210" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em">— ASSUMPTION</text>
+        <text x="335" y="200" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em">{t.ridge1}</text>
+        <text x="335" y="210" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#cbb98f" letterSpacing=".02em">{t.ridge2}</text>
 
         <line x1="234" y1="65" x2="270" y2="30" stroke="#b06a48" strokeWidth=".75" />
-        <text x="266" y="24" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em">APEX HEIGHT — SOURCES</text>
-        <text x="266" y="34" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em">CONFLICT</text>
+        <text x="266" y="24" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em">{t.apex1}</text>
+        <text x="266" y="34" fontFamily="var(--font-plex-mono), monospace" fontSize="8.5" fill="#b06a48" letterSpacing=".02em">{t.apex2}</text>
       </svg>
 
       <div className="flex flex-wrap gap-4 pt-2 font-mono text-[0.62rem] uppercase tracking-[0.04em] text-bplineDim">
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-bronze inline-block" /> Established
+          <span className="w-2 h-2 rounded-full bg-bronze inline-block" /> {t.legendEstablished}
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-sand inline-block" /> Uncertain
+          <span className="w-2 h-2 rounded-full bg-sand inline-block" /> {t.legendUncertain}
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-rust inline-block" /> Contradiction
+          <span className="w-2 h-2 rounded-full bg-rust inline-block" /> {t.legendContradiction}
         </span>
       </div>
 
       <div className="absolute right-3.5 bottom-3.5 font-mono text-[0.58rem] leading-relaxed text-bplineDim text-right border-t border-[#253854] pt-1">
-        DWG {dwgNo} · REV C<br />STATUS: EVIDENCE REVIEW
+        {t.drawing} {dwgNo} · {t.revision}<br />{t.status}
       </div>
     </div>
   );

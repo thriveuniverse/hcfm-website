@@ -1,0 +1,26 @@
+import PageIntro from "../components/PageIntro";
+import { getContent } from "../lib/i18n/content";
+
+// Privacy and Terms share one layout; `doc` is "privacy" or "terms".
+export default function LegalView({ locale = "en", doc }) {
+  const t = getContent(locale, "legal")[doc];
+  return (
+    <>
+      <PageIntro eyebrow={t.eyebrow} title={t.title} />
+      <div className="mx-auto max-w-3xl px-5 sm:px-6 py-16">
+        <div className="border border-dashed border-rust/60 p-6 mb-12">
+          <p className="font-mono text-[0.68rem] uppercase tracking-[0.1em] text-rust mb-2">{t.draftLabel}</p>
+          <p className="text-paperdim text-sm leading-relaxed">{t.draftBody}</p>
+        </div>
+        <div className="flex flex-col gap-10 text-paperdim leading-relaxed">
+          {t.sections.map((s, i) => (
+            <section key={i}>
+              <h2 className="font-serif text-xl text-paper mb-3">{s.title}</h2>
+              <p>{s.body}</p>
+            </section>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+}

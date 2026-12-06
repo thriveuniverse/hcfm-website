@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "Research in Development",
+    "description": "HCFM's research into how historical buildings could have been constructed: survey geometry, masonry, openings, arches and construction sequences, each shown with its status and limits."
+  },
+  "intro": {
+    "eyebrow": "Research in development",
+    "title": "How was it physically built?",
+    "lede": "Alongside its services, HCFM is developing tools to investigate how historical buildings could have been constructed: from measured geometry, to individual components, to the order in which work had to happen. We show this work openly, with its status and limits stated."
+  },
+  "why": {
+    "eyebrow": "Why show unfinished work?",
+    "title": "Because honesty about status is the point",
+    "p1": "HCFM exists to separate what is established from what is assumed. Its own software is held to the same standard. Each piece of research below carries a status label, and its limits are written beside it, not hidden in small print.",
+    "p2": "A result of “blocked” or “unknown” is a valid result, not an error. None of this research is sold as a service yet. The current services use HCFM's evidence method, described on [How it works](/how-it-works)."
+  },
+  "schematic": {
+    "aria": "Schematic of a nine-stone arch on timber centering",
+    "keystone": "KEYSTONE",
+    "centering": "CENTERING (TEMPORARY)",
+    "caption": "Schematic illustration · not software output"
+  },
+  "status": {
+    "preparation": "In preparation",
+    "prototype": "Research prototype",
+    "synthetic": "Synthetic",
+    "early": "Early research"
+  },
+  "current": {
+    "title": "Current research",
+    "limitsLabel": "Limits",
+    "items": {
+      "survey": {
+        "title": "Survey geometry",
+        "question": "What does the building measure, today?",
+        "body": "Viewing measured scan geometry of a real building, with its source information and measured zones.",
+        "limit": "Shows observed geometry only. Hidden construction is never inferred as fact."
+      },
+      "masonry": {
+        "title": "Masonry coursing",
+        "question": "How is a wall made up?",
+        "body": "Courses, materials and joints of a wall, with each component selectable and described.",
+        "limit": "Synthetic example with idealised rubble and joints. Not a record of any historical wall."
+      },
+      "openings": {
+        "title": "Openings, lintels and temporary supports",
+        "question": "What has to be in place before what?",
+        "body": "Permanent and temporary elements around an opening, and the dependencies between them.",
+        "limit": "Synthetic example. Engineering questions are deliberately held open, not answered."
+      },
+      "arches": {
+        "title": "Arches and centering",
+        "question": "How does an arch go up, stone by stone?",
+        "body": "Stepping through voussoirs, keystone and centering, and comparing scenarios with different numbers of stones.",
+        "limit": "Synthetic, author-tested example. It is not a structural assessment or approval."
+      },
+      "sequence": {
+        "title": "Construction sequence and resources",
+        "question": "What constrains the order of work?",
+        "body": "Exploring how operations depend on each other and on the resources available.",
+        "limit": "Early research. No historical schedules or completion dates are produced or published."
+      }
+    }
+  },
+  "walkthrough": {
+    "eyebrow": "See it for yourself",
+    "title": "Request a walkthrough",
+    "body": "Interactive versions will be published here once their outputs have been reviewed. Until then, we're happy to show the research to professionals, researchers and heritage teams in a short call.",
+    "cta": "Request a walkthrough"
+  },
+  "collab": {
+    "eyebrow": "Work with us",
+    "title": "Research collaboration",
+    "body": "We're looking for small, well-documented architectural elements to study with heritage organisations, to test this research against real evidence.",
+    "link": "About heritage collaboration →"
+  },
+  "ask": {
+    "title": "Curious about the research?",
+    "body": "Whether you're an engineer, researcher, archivist or simply interested, we're glad to answer questions about where this work is heading.",
+    "primary": "Ask about the research"
+  }
+}

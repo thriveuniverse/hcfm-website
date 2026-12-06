@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Heritage Collaboration",
+    "description": "Small, clearly scoped research pilots with museums, archives and heritage teams: one architectural element, one research question, and outputs you can use. Enquiries welcome in English or French."
+  },
+  "intro": {
+    "eyebrow": "Heritage collaboration",
+    "title": "Small, careful research pilots",
+    "lede": "For museums, archives, heritage services and conservation teams interested in how a particular building was constructed, and in testing what the evidence can really support."
+  },
+  "pilot": {
+    "eyebrow": "What a pilot looks like",
+    "title": "Deliberately small, so it can be done properly",
+    "items": [
+      {
+        "label": "One element",
+        "body": "For example a single window bay or short section of wall, with its opening and supports."
+      },
+      {
+        "label": "One question",
+        "body": "Agreed with you, so the result is useful to your team, not just to us."
+      },
+      {
+        "label": "One comparison",
+        "body": "At least one independent check, such as a measurement record, account, survey or physical dimension."
+      }
+    ]
+  },
+  "outputs": {
+    "title": "What your organisation receives",
+    "items": [
+      "A concise illustrated research note, in French or English.",
+      "A 3D view of the selected element, with sources and assumptions visible.",
+      "A quantity table, only where the evidence supports one.",
+      "A short visual explanation for interpretation, subject to agreed reuse terms."
+    ]
+  },
+  "principles": {
+    "title": "How we work",
+    "items": [
+      "We start with an evidence assessment. If the evidence can't support a meaningful study, we say so and suggest another element.",
+      "Access arrangements, credits, reproduction and publication conditions are agreed in writing first.",
+      "Your team has the opportunity to correct factual errors before anything is shared.",
+      "Research illustrations are clearly distinguished from results that have passed technical checks.",
+      "Access or collaboration never implies institutional endorsement of HCFM."
+    ]
+  },
+  "narbonne": {
+    "eyebrow": "Locally",
+    "status": "Research interest",
+    "title": "Narbonne",
+    "p1": "HCFM is developed in Narbonne, and we'd like to begin close to home. We're interested in studying one small, well-documented element of the city's nineteenth-century architecture with local heritage professionals.",
+    "p2": "This is a research interest, not an agreed collaboration. If you work with Narbonne's heritage, archives or museums, we'd be glad to hear from you."
+  },
+  "ask": {
+    "title": "Have a building, an element or a question in mind?",
+    "body": "Tell us about it, and about the records you hold. We'll suggest whether a small pilot could be useful, with no commitment on either side.",
+    "primary": "Talk about a collaboration"
+  },
+  "_frenchSummary": {
+    "eyebrow": "En français",
+    "title": "Collaborations patrimoniales",
+    "p1": "HCFM est un outil de recherche en cours de développement pour étudier comment les bâtiments historiques ont pu être construits. Il croise les mesures architecturales et les sources historiques afin d'élaborer des scénarios de construction vérifiables, en explicitant les hypothèses et les incertitudes.",
+    "p2": "Nous proposons de petites études pilotes : un élément architectural, une question de recherche, une comparaison indépendante. Nous répondons volontiers aux demandes en français.",
+    "cta": "Nous contacter"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "Services",
+    "description": "Every engagement starts with an evidence assessment of your records. It can lead to a Construction Claim Check or Construction Due Diligence for historic buildings. Find the right fit and talk to us."
+  },
+  "intro": {
+    "eyebrow": "Services",
+    "title": "How to work with HCFM",
+    "lede": "Every engagement starts by looking at the records you have. From there, a bounded question about one claim needs a different engagement from a live project decision with several interacting uncertainties. HCFM scopes them differently on purpose."
+  },
+  "followOn": {
+    "eyebrow": "Where an assessment can lead",
+    "title": "Two kinds of follow-on work",
+    "details": "Full details"
+  },
+  "compare": {
+    "title": "Side by side",
+    "caption": "Comparison of Construction Claim Check and Construction Due Diligence",
+    "aspect": "Aspect",
+    "rows": [
+      {
+        "label": "Best for",
+        "claimCheck": "One important historical-construction claim",
+        "dueDiligence": "A live project decision involving several interacting uncertainties"
+      },
+      {
+        "label": "The question",
+        "claimCheck": "“Does the evidence actually support this?”",
+        "dueDiligence": "“Which historical assumptions can we rely on, and which need resolving before the next decision?”"
+      },
+      {
+        "label": "Scope",
+        "claimCheck": "One bounded claim",
+        "dueDiligence": "Evidence reconstruction + uncertainty + decision analysis"
+      },
+      {
+        "label": "You receive",
+        "claimCheck": "Concise written finding with evidence trail",
+        "dueDiligence": "Executive decision report + evidence appendix"
+      },
+      {
+        "label": "Typical use",
+        "claimCheck": "Drawing reliability, construction date, material, alteration, as-built claim",
+        "dueDiligence": "Investigation strategy, pre-design assumptions, heritage due diligence, survey prioritisation"
+      }
+    ],
+    "note": "Each piece of further work is scoped and quoted in writing after the evidence assessment. There is no online checkout. Every engagement begins with a conversation."
+  },
+  "finderIntro": {
+    "eyebrow": "Not sure which fits?",
+    "title": "Find the right starting point",
+    "lede": "Pick the description closest to your situation. You'll get a suggested route and a direct way to ask us about it. If you're still unsure, that's fine: most conversations start that way."
+  },
+  "finder": {
+    "legend": "Which describes your situation best?",
+    "hint": "Pick one. You'll get a suggestion and a way to ask us directly.",
+    "suggested": "Suggested route",
+    "readMore": "Read more first",
+    "readFaq": "Read common questions",
+    "options": {
+      "claim": {
+        "question": "We rely on one specific statement about the building and want to know if it stands up.",
+        "example": "e.g. “these walls are original” or “this drawing shows what was built”",
+        "name": "Construction Claim Check",
+        "why": "One bounded claim, tested against the evidence, with a written finding and evidence trail.",
+        "cta": "Ask about a Claim Check"
+      },
+      "decision": {
+        "question": "We have a project decision coming up and several things about the building are uncertain.",
+        "example": "e.g. planning an investigation, pre-design assumptions, acquisition or funding due diligence",
+        "name": "Construction Due Diligence",
+        "why": "Reconstructs the relevant construction history and shows which uncertainties actually matter to your decision.",
+        "cta": "Discuss Due Diligence"
+      },
+      "research": {
+        "question": "We're a museum, archive or heritage team interested in how a building was constructed.",
+        "example": "e.g. interpretation, research, or a small pilot on one architectural element",
+        "name": "Heritage research collaboration",
+        "why": "A small, clearly scoped research pilot. We start with a conversation about the evidence you hold.",
+        "cta": "Talk about a collaboration"
+      },
+      "unsure": {
+        "question": "I'm not sure yet — I just have a building and some questions.",
+        "example": "That's the most common starting point.",
+        "name": "Start with a conversation",
+        "why": "Describe the building and what you're trying to decide. We'll suggest the right route, or tell you if HCFM isn't the right fit.",
+        "cta": "Ask a question"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "What happens next",
+    "title": "From first message to finished report",
+    "items": [
+      {
+        "title": "You get in touch",
+        "body": "A few lines about the building and what you're trying to decide. Use the form, or email us directly."
+      },
+      {
+        "title": "We talk it through",
+        "body": "We reply personally, ask any clarifying questions and, if useful, arrange a call."
+      },
+      {
+        "title": "Evidence assessment",
+        "body": "We review your records and send a written assessment with a clearly scoped proposal and fixed quotation, or a recommendation to stop."
+      },
+      {
+        "title": "Further work, if you choose",
+        "body": "Only once you've agreed the proposal do we carry out the analysis and deliver the finding or report, then walk you through it."
+      }
+    ],
+    "primary": "Request an evidence assessment",
+    "secondary": "Or start with a question"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Before you commission"
+  },
+  "ask": {
+    "title": "Talk it through before you decide",
+    "body": "Not every question needs a commission. Tell us what you're facing and we'll suggest the most proportionate next step, even if that isn't HCFM."
+  }
+}

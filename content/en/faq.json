@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "title": "Questions & Answers",
+    "description": "Plain-English answers about HCFM: what it is, when it's useful, how engagements start, evidence labels and the research."
+  },
+  "intro": {
+    "eyebrow": "Questions & answers",
+    "title": "Everything people usually ask",
+    "lede": "Plain-English answers about what HCFM is, how working with us goes, and what the evidence labels mean. If your question isn't here, ask us. We'd rather answer it directly."
+  },
+  "jumpTo": "Jump to",
+  "askOwn": "Ask your own →",
+  "ask": {
+    "title": "Didn't find your answer?",
+    "body": "Ask us directly. A real person reads every message and replies personally, in English or French."
+  },
+  "groups": {
+    "basics": {
+      "title": "The basics",
+      "items": {
+        "what": {
+          "q": "What is HCFM, in plain English?",
+          "a": [
+            "HCFM (Historical Construction Feasibility Model) helps people working on old buildings work out which parts of a building's recorded history they can actually rely on.",
+            "We go through the drawings, specifications, archive records, construction accounts and records of later works. Each piece of information is labelled by how well supported it is. You then get a clear statement of what is established, what is uncertain, and what is worth checking before your next decision."
+          ]
+        },
+        "why": {
+          "q": "Why would I need this?",
+          "a": [
+            "Old buildings rarely have one history. Design drawings show what was intended, not necessarily what was built. Later repairs, alterations and inaccurate “as-built” drawings can all describe different versions of what looks like one building.",
+            "If a project treats all of those records as describing the same physical object, it can end up designing, pricing or investigating on the wrong basis. HCFM is there to catch that before money is committed."
+          ]
+        },
+        "when": {
+          "q": "When is the right moment to get in touch?",
+          "a": [
+            "Ideally before a significant commitment. Good moments are before you commission intrusive investigation, before design work relies on historic drawings, before an acquisition or funding decision, or as soon as you notice that two sources disagree.",
+            "If you're unsure whether it's too early or too late, ask. We'll tell you honestly."
+          ]
+        },
+        "historian": {
+          "q": "How is this different from commissioning a building history?",
+          "a": [
+            "A building history tells a story. HCFM produces a decision tool. Every claim is labelled by the strength of its evidence, contradictions are kept visible, unknowns are recorded as unknowns, and each uncertainty is tested against one question: would resolving it change what you do next?"
+          ]
+        },
+        "software": {
+          "q": "Is HCFM software or a service?",
+          "a": [
+            "The services available today are evidence analysis delivered as written reports. They use HCFM's structured method and deterministic calculations, with human review.",
+            "HCFM's computational construction modelling (geometry, components and construction sequences) is in active research. We show that work publicly, clearly labelled as research, and are happy to walk you through it."
+          ]
+        },
+        "replace": {
+          "q": "Does HCFM replace my engineer or conservation architect?",
+          "a": [
+            "No. HCFM complements them. It analyses historical construction evidence, uncertainty and decision relevance. It does not provide structural design, safety certification, statutory approval, legal advice or professional engineering sign-off. Where those are involved, the appropriately qualified professional retains authority."
+          ]
+        }
+      }
+    },
+    "working": {
+      "title": "Working with us",
+      "items": {
+        "prepare": {
+          "q": "What do I need to have ready before I get in touch?",
+          "a": [
+            "Nothing formal. A few lines about the building, the claim or decision you're facing, and any records you know exist is plenty. We'll ask follow-up questions.",
+            "If you have drawings, photos, reports or correspondence to hand, you can attach them to the contact form exactly as they are (up to 5 files, 4 MB in total). For larger files you can paste a link instead, for example from WeTransfer, OneDrive, Google Drive or Dropbox. If you're sending documents on someone else's behalf, there's no need to summarise them: attaching them is enough. For highly confidential material, mention it in your message and we'll agree a suitable way to share it."
+          ]
+        },
+        "next": {
+          "q": "What happens after I send an enquiry?",
+          "a": [
+            "We read it and reply, usually with a few clarifying questions. If HCFM can help, we start with an evidence assessment and confirm its scope in writing before any work starts. If it isn't the right fit, we'll say so. There's no obligation at any point."
+          ]
+        },
+        "cost": {
+          "q": "How much does it cost?",
+          "a": [
+            "Every engagement starts with an evidence assessment. We review your available records, identify what they can establish, and recommend the next investigation.",
+            "You receive a written assessment and a clearly scoped proposal, with a fixed quotation for any further work, before committing to anything more. Nothing is bought online; every engagement begins with a conversation."
+          ],
+          "link": "About the evidence assessment"
+        },
+        "time": {
+          "q": "How long does it take?",
+          "a": [
+            "It depends on the building, how much evidence exists and how accessible the records are. We give you an estimated timescale with the scoped proposal, before you commit."
+          ]
+        },
+        "guarantee": {
+          "q": "Will I always get a definite answer?",
+          "a": [
+            "Not always, and that's deliberate. Sometimes the honest finding is “unresolved”. That is still a useful result: it tells you exactly what is missing and what would resolve it, so you don't design, price or decide on an assumption without knowing it."
+          ]
+        },
+        "where": {
+          "q": "Where do you work, and in which languages?",
+          "a": [
+            "Enquiries are welcome in English or French. Our current research includes buildings in France, and our published example is the Palm House at Kew in the UK. Tell us where your building is and we'll confirm how we can help."
+          ]
+        },
+        "confidential": {
+          "q": "Is what I share kept confidential?",
+          "a": [
+            "We use what you send only to respond to your enquiry and, if a commission goes ahead, to deliver it. See our Privacy Policy for details. If you need a confidentiality agreement before sharing project information, just ask."
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "title": "Evidence, examples and research",
+      "items": {
+        "labels": {
+          "q": "What do “documented”, “measured” and the other labels mean?",
+          "a": [
+            "They are HCFM's five evidence states: documented, measured, calculated or inferred, assumption-dependent, and unresolved. Each one tells you how far a statement about the building can be trusted. They are explained with examples on the How it works page."
+          ],
+          "link": "See the evidence labels"
+        },
+        "example": {
+          "q": "Can I see an example of the work?",
+          "a": [
+            "Yes. The Palm House at Kew case study is summarised on this site. A full 8-page case study and a 35-page due-diligence example are available on request."
+          ],
+          "link": "Request the case study"
+        },
+        "research": {
+          "q": "What is the research work I've heard about?",
+          "a": [
+            "Alongside the services, HCFM is developing tools for investigating how historical buildings could physically have been constructed: survey geometry, masonry components, arches and construction sequences. This work is shown as research, with its status labelled, and is not yet sold as a service."
+          ],
+          "link": "See the research in development"
+        },
+        "collab": {
+          "q": "We're a museum or heritage organisation. Can we work together?",
+          "a": [
+            "We'd like to hear from you. We're interested in small, clearly scoped research pilots: one architectural element, one research question, and outputs you can use for research or interpretation."
+          ],
+          "link": "About heritage collaboration"
+        }
+      }
+    }
+  }
+}

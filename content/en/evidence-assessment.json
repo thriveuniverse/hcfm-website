@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Evidence Assessment",
+    "description": "Start with an evidence assessment: we review your available records, identify what they can establish, and recommend the next investigation, with a written assessment and a clearly scoped proposal before you commit to further work."
+  },
+  "intro": {
+    "eyebrow": "Evidence assessment"
+  },
+  "leadsTo": {
+    "eyebrow": "After the assessment",
+    "title": "Where it can lead",
+    "lede": "The assessment tells you what the records can and can't support. It ends with a proposed next scope, or an honest recommendation to stop. Depending on what it finds, the next step might be:",
+    "items": {
+      "claimCheck": {
+        "name": "Construction Claim Check",
+        "body": "When the question comes down to one specific statement about the building."
+      },
+      "dueDiligence": {
+        "name": "Construction Due Diligence",
+        "body": "When a project decision depends on several interacting uncertainties."
+      },
+      "specialist": {
+        "name": "Specialist input",
+        "body": "When the records point to survey, engineering or conservation expertise that HCFM doesn't replace."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Before you request one"
+  },
+  "ask": {
+    "title": "Have records you'd like us to look at?",
+    "body": "Attach them or share a link. There's no need to summarise them first. We'll confirm the scope of the assessment before anything starts."
+  }
+}

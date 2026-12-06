@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "How HCFM Works",
+    "description": "How HCFM analyses historical construction evidence: separating design from construction and later change, labelling every claim by its evidence, and testing which uncertainties matter to your decision."
+  },
+  "intro": {
+    "eyebrow": "How it works",
+    "title": "Evidence analysis, not a narrative history",
+    "lede": "HCFM uses structured evidence states, deterministic calculations and human review to show what the historical record really supports, and what it doesn't."
+  },
+  "short": {
+    "eyebrow": "The short version",
+    "title": "Four steps, in plain English",
+    "items": [
+      {
+        "title": "Gather",
+        "body": "Drawings, specifications, archives, accounts, later works and surveys: everything relevant to the question."
+      },
+      {
+        "title": "Separate",
+        "body": "Keep design intent, original construction, later changes and today's fabric apart instead of blending them."
+      },
+      {
+        "title": "Label",
+        "body": "Give every claim an evidence label, so you can see at a glance how far it can be trusted."
+      },
+      {
+        "title": "Decide",
+        "body": "Test which uncertainties would actually change your next action, and say what would resolve them."
+      }
+    ]
+  },
+  "core": {
+    "eyebrow": "The core idea",
+    "title": "One building, several versions of it",
+    "body": "A design drawing establishes a proposal. It does not by itself establish what was built. HCFM treats each stage of a building's life as a separate evidence object, so information about one is never silently applied to another."
+  },
+  "labels": {
+    "eyebrow": "Evidence labels",
+    "title": "Every claim carries a label",
+    "body": "These five labels are the backbone of every HCFM finding. Each one has its own colour and shape, so it reads clearly in print, on screen and for colour-blind readers. “Unresolved” is a legitimate result, not a gap to be quietly filled.",
+    "note": "Evidence labels describe how well a *historical claim* is supported. They are separate from status labels such as “research prototype”, which describe how mature a piece of HCFM's *software* is. One never implies the other."
+  },
+  "adds": {
+    "eyebrow": "Why not just hire a historian?",
+    "title": "What HCFM adds",
+    "items": [
+      {
+        "title": "Evidence provenance",
+        "body": "Where did a claim actually come from?"
+      },
+      {
+        "title": "Source independence",
+        "body": "Are five references really five sources, or five descendants of the same drawing?"
+      },
+      {
+        "title": "Design vs as-built discipline",
+        "body": "Was something proposed, specified, constructed, repaired or merely repeated by later authors?"
+      },
+      {
+        "title": "Construction worlds",
+        "body": "Where more than one physical history remains compatible with the evidence, HCFM keeps those possibilities open instead of inventing certainty."
+      },
+      {
+        "title": "Governed unknowns",
+        "body": "“Unknown” is an analytical result when the evidence does not justify an answer."
+      },
+      {
+        "title": "Decision materiality",
+        "body": "An uncertainty matters only if resolving it could change what you do."
+      },
+      {
+        "title": "Auditability",
+        "body": "Calculations, assumptions, contradictions and source dependencies remain visible rather than disappearing inside a narrative."
+      }
+    ]
+  },
+  "commission": {
+    "eyebrow": "Working with us",
+    "status": "Available now",
+    "title": "How a commission works"
+  },
+  "pipeline": {
+    "eyebrow": "The instrument",
+    "status": "Research in development",
+    "title": "From evidence to construction scenarios",
+    "lede": "HCFM's longer-term aim is to show not just what the records say, but how a building could physically have been put together. The computational stages below are research prototypes, shown openly with their limits. They are not yet part of the commercial services.",
+    "stage": "Stage {n}",
+    "items": [
+      {
+        "title": "Measure",
+        "body": "Bring together survey, scan and documentary dimensions, each recorded with its method and uncertainty."
+      },
+      {
+        "title": "Decompose",
+        "body": "Break the structure into identifiable components: walls, openings, arches, supports and their materials."
+      },
+      {
+        "title": "Reconstruct",
+        "body": "Develop testable construction scenarios, with every assumption stated, rather than one confident story."
+      },
+      {
+        "title": "Evaluate",
+        "body": "Compare scenarios against the evidence and record what is supported, what is not, and what remains open."
+      }
+    ],
+    "researchLink": "See the research in development →",
+    "walkthrough": "Request a walkthrough →"
+  },
+  "ask": {
+    "title": "Want to know how this would apply to your building?",
+    "body": "Describe the building and the question you're facing. We'll explain how HCFM would approach it, and whether it's the right tool."
+  }
+}

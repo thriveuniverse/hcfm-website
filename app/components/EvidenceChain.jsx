@@ -1,35 +1,31 @@
-const nodes = [
-  { label: "Design Intent", dim: false },
-  { label: "Original As-Built", dim: false },
-  { label: "Alterations", dim: true },
-  { label: "Surviving Fabric", dim: true },
-  { label: "Present Condition", dim: true },
-];
+import { getContent } from "../lib/i18n/content";
 
-export default function EvidenceChain() {
+// The first two stages are emphasised; later stages are dimmed.
+const DIM_FROM = 2;
+
+export default function EvidenceChain({ locale = "en" }) {
+  const t = getContent(locale, "common").chain;
   return (
     <div>
       <div className="flex flex-col sm:flex-row items-stretch">
-        {nodes.map((node, i) => (
-          <div key={node.label} className="flex items-center flex-1">
+        {t.nodes.map((label, i) => (
+          <div key={i} className="flex items-center flex-1">
             <div
               className={`flex-1 text-center px-3.5 py-4 border border-hline bg-ink2 font-mono text-[0.68rem] uppercase tracking-[0.05em] ${
-                node.dim ? "text-paperdim" : "text-paper"
+                i >= DIM_FROM ? "text-paperdim" : "text-paper"
               }`}
             >
-              {node.label}
+              {label}
             </div>
-            {i < nodes.length - 1 && (
-              <span className="flex-none w-8 text-center text-bronzedim rotate-90 sm:rotate-0 my-2 sm:my-0">
+            {i < t.nodes.length - 1 && (
+              <span className="flex-none w-8 text-center text-bronzedim rotate-90 sm:rotate-0 my-2 sm:my-0" aria-hidden="true">
                 →
               </span>
             )}
           </div>
         ))}
       </div>
-      <p className="font-mono text-sm text-bronze tracking-[0.02em] mt-5">
-        HCFM keeps those evidence objects separate.
-      </p>
+      <p className="font-mono text-sm text-bronze tracking-[0.02em] mt-5">{t.caption}</p>
     </div>
   );
 }

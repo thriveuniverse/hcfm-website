@@ -5,3 +5,8 @@ node_modules
 .env*.local
 .DS_Store
 npm-debug.log*
+
+# Internal planning documents and translation working files: kept off the public repo
+/v2 design/
+/translations/*
+!/translations/README.md

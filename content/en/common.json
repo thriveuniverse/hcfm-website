@@ -1,0 +1,204 @@
+{
+  "site": {
+    "defaultTitle": "HCFM | Historical Feasibility",
+    "titleTemplate": "%s | HCFM",
+    "description": "Historical Construction Feasibility Model — construction due diligence for historic and heavily altered buildings. Know what the evidence establishes, what remains uncertain, and what to verify before the next project decision.",
+    "brandTop": "Historical Feasibility",
+    "brandName": "HCFM",
+    "homeAria": "HCFM home"
+  },
+  "header": {
+    "skip": "Skip to content",
+    "ask": "Ask a question",
+    "askShort": "Ask",
+    "openMenu": "Open main menu",
+    "mainNav": "Main",
+    "mobileNav": "Mobile",
+    "home": "Home",
+    "contact": "Contact →",
+    "languageLabel": "Language",
+    "switchTo": "Français",
+    "switchToShort": "FR"
+  },
+  "nav": {
+    "how-it-works": "How it works",
+    "evidence-assessment": "Evidence assessment",
+    "services": "Services",
+    "case-studies": "Case studies",
+    "demonstrations": "Research",
+    "about": "About"
+  },
+  "footer": {
+    "tagline": "Know what the historical evidence really establishes before you build on it.",
+    "writeDirect": "Write to us directly",
+    "languages": "Enquiries welcome in English or French.",
+    "boundary": "HCFM complements engineers and conservation professionals — it does not replace them. Where safety, design or compliance is involved, the appropriately qualified professional retains authority.",
+    "copyright": "HCFM · Historical Construction Feasibility Model",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "groups": {
+      "services": {
+        "title": "Services",
+        "evidenceAssessment": "Evidence assessment",
+        "overview": "Overview & which to choose",
+        "claimCheck": "Construction Claim Check",
+        "dueDiligence": "Construction Due Diligence"
+      },
+      "understand": {
+        "title": "Understand HCFM",
+        "howItWorks": "How it works",
+        "caseStudies": "Case studies",
+        "palmHouse": "Palm House, Kew",
+        "faq": "Questions & answers"
+      },
+      "research": {
+        "title": "Research",
+        "research": "Research in development",
+        "collaboration": "Heritage collaboration",
+        "about": "About HCFM"
+      },
+      "talk": {
+        "title": "Talk to us",
+        "ask": "Ask a question",
+        "assessment": "Request an evidence assessment",
+        "caseStudy": "Request the case study",
+        "walkthrough": "Request a walkthrough",
+        "contact": "Contact"
+      }
+    }
+  },
+  "askBand": {
+    "title": "Have a question about your building?",
+    "body": "You don't need a fully formed brief. Tell us what you're trying to decide and we'll tell you honestly whether HCFM can help — there's no obligation and nothing to buy online.",
+    "primary": "Ask a question",
+    "faqLink": "Or browse common questions →"
+  },
+  "boundary": {
+    "label": "Professional boundary",
+    "p1": "HCFM complements engineers and conservation professionals. It does not replace them. HCFM analyses historical construction evidence, uncertainty and decision relevance.",
+    "p2": "It does not provide structural design, structural safety certification, statutory approval, engineering sample-size determination, legal advice or professional engineering sign-off. Where safety, design or compliance is involved, the appropriately qualified professional retains authority."
+  },
+  "evidence": {
+    "documented": {
+      "label": "Documented",
+      "plain": "A traceable source says so.",
+      "detail": "Stated in an identifiable source. That does not automatically mean it was built that way."
+    },
+    "measured": {
+      "label": "Measured",
+      "plain": "Someone observed or surveyed it.",
+      "detail": "Derived from an identified observation or survey, with its method and uncertainty recorded."
+    },
+    "calculated": {
+      "label": "Calculated / inferred",
+      "plain": "Worked out from named inputs.",
+      "detail": "Derived by a stated method from named inputs, so anyone can follow and check the working."
+    },
+    "assumption": {
+      "label": "Assumption-dependent",
+      "plain": "True only if a stated assumption holds.",
+      "detail": "Depends on a scenario input or assumption that is named, not on a historical observation."
+    },
+    "unresolved": {
+      "label": "Unresolved / contradiction",
+      "plain": "The evidence is missing or disagrees.",
+      "detail": "Evidence is insufficient or conflicting. Recorded as unknown, never quietly filled in."
+    }
+  },
+  "chain": {
+    "nodes": [
+      "Design Intent",
+      "Original As-Built",
+      "Alterations",
+      "Surviving Fabric",
+      "Present Condition"
+    ],
+    "caption": "HCFM keeps those evidence objects separate."
+  },
+  "blueprint": {
+    "fabric1": "SOUTH WALL FABRIC",
+    "fabric2": "— DOCUMENTED",
+    "ridge1": "RIDGE PROFILE",
+    "ridge2": "— ASSUMPTION",
+    "apex1": "APEX HEIGHT — SOURCES",
+    "apex2": "CONFLICT",
+    "legendEstablished": "Established",
+    "legendUncertain": "Uncertain",
+    "legendContradiction": "Contradiction",
+    "drawing": "DWG",
+    "revision": "REV C",
+    "status": "STATUS: EVIDENCE REVIEW"
+  },
+  "assessment": {
+    "eyebrow": "How to start",
+    "heading": "Start with an evidence assessment",
+    "body": "We review your available records, identify what they can establish, and recommend the next investigation. You receive a written assessment and a clearly scoped proposal before committing to further work.",
+    "forLabel": "For",
+    "forLine": "Municipalities, architects, engineers and builders, from heritage landmarks to buildings recovering after a fire.",
+    "coversTitle": "What the assessment covers",
+    "covers": [
+      "Documents reviewed and significant gaps",
+      "Construction phases identifiable from the records",
+      "What can be established, and with what confidence",
+      "Further evidence or specialist input needed",
+      "A proposed next scope and fixed quotation, or a recommendation to stop"
+    ],
+    "boundary": "Each assessment covers one building or defined element, within an agreed document and research boundary.",
+    "separate": "Insurance, legal or expert-witness work is scoped separately.",
+    "cta": "Request an evidence assessment",
+    "more": "More about the assessment →"
+  },
+  "palmFindings": [
+    "29-bay module reconstructed from period evidence.",
+    "Two-tier structural arrangement recovered from the primary source.",
+    "An internal contradiction in the principal 1848 source exposed and resolved through later project evidence.",
+    "Targeted diagnostic investigation distinguished from the systematic documentation later required for tender."
+  ],
+  "commissionSteps": [
+    {
+      "title": "Define the decision",
+      "body": "Not “research the building.” What actual decision is being made?"
+    },
+    {
+      "title": "Freeze the assumptions",
+      "body": "What is the project currently assuming about the building?"
+    },
+    {
+      "title": "Reconstruct the evidence",
+      "body": "Drawings, specifications, archives, technical literature, later works and survey records are kept in their correct evidence layers."
+    },
+    {
+      "title": "Identify live uncertainties",
+      "body": "HCFM distinguishes established facts, calculations, assumptions, contradictions and unknowns."
+    },
+    {
+      "title": "Test decision relevance",
+      "body": "Would resolving the uncertainty actually change the next action?"
+    },
+    {
+      "title": "Issue the report",
+      "body": "Clear recommendation, evidence trail, unknown register, and professional boundaries."
+    }
+  ],
+  "services": {
+    "claimCheck": {
+      "name": "Construction Claim Check",
+      "short": "Claim Check",
+      "tagline": "One claim. One bounded answer.",
+      "ask": "Ask about a Claim Check"
+    },
+    "dueDiligence": {
+      "name": "Construction Due Diligence",
+      "short": "Due Diligence",
+      "tagline": "When the decision is bigger than one claim.",
+      "ask": "Discuss Due Diligence"
+    }
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page could not be found.",
+    "body": "The address may have changed, or the page may not be published yet. Start from the home page, or ask us directly and we will point you to the right place.",
+    "home": "Go to the home page",
+    "ask": "Ask a question"
+  }
+}

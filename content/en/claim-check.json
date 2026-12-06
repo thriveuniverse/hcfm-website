@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "Construction Claim Check",
+    "description": "One historical-construction claim, tested against the evidence, with a written finding: documented, calculated, assumption-dependent, or unresolved."
+  },
+  "intro": {
+    "eyebrow": "Construction Claim Check",
+    "title": "One claim. One bounded answer.",
+    "lede": "A project may be relying on a single historical-construction statement without ever having tested it against the evidence. A Claim Check tests it."
+  },
+  "claims": {
+    "title": "A project may be relying on a statement such as",
+    "items": [
+      "“These walls are original.”",
+      "“This drawing represents the building as constructed.”",
+      "“The structural system is uniform throughout.”",
+      "“This feature dates from the 1840s.”"
+    ],
+    "body": "HCFM tests the claim against the available evidence, identifies contradictions and dependencies, and tells you whether the claim is documented, calculated, assumption-dependent or unresolved.",
+    "exampleLink": "See what a finding looks like →"
+  },
+  "verdicts": {
+    "title": "The finding you receive",
+    "items": {
+      "documented": {
+        "label": "Documented",
+        "body": "Established directly by primary evidence."
+      },
+      "calculated": {
+        "label": "Calculated",
+        "body": "Derived from evidence via a stated method, not asserted outright."
+      },
+      "assumption": {
+        "label": "Assumption-dependent",
+        "body": "Only true if a specific, named assumption holds."
+      },
+      "unresolved": {
+        "label": "Unresolved",
+        "body": "The evidence does not currently justify an answer either way."
+      }
+    }
+  },
+  "send": {
+    "eyebrow": "To get started",
+    "title": "What to tell us",
+    "items": [
+      "The claim, in a sentence, as your project currently states it.",
+      "Where it comes from, if you know: a report, a drawing, a consultant, local knowledge.",
+      "What decision depends on it.",
+      "Any records you know exist. You don't need to send them yet."
+    ]
+  },
+  "receive": {
+    "eyebrow": "What you get back",
+    "title": "Your written finding",
+    "items": [
+      "A concise written finding: which of the four outcomes applies, and why.",
+      "The evidence trail: each source used and what it can and cannot show.",
+      "Contradictions and dependencies made explicit.",
+      "Where the answer is unresolved, what would resolve it."
+    ]
+  },
+  "scope": {
+    "title": "One claim, clearly scoped.",
+    "body": "One claim, one evidence trail, one written finding. Every engagement starts with an [evidence assessment](/evidence-assessment) of the records you have. You receive a scoped proposal and fixed quotation before committing to further work. Nothing is paid online.",
+    "primary": "Request an evidence assessment",
+    "secondary": "Ask about a Claim Check"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Good to know",
+    "lede": "Several related claims, or a bigger decision? [Due Diligence](/due-diligence) may suit better. [Compare the two](/services#finder)."
+  },
+  "ask": {
+    "title": "Not sure your claim is “one claim”?",
+    "body": "Send it anyway. We'll tell you whether it fits a Claim Check, needs splitting, or is better handled another way.",
+    "primary": "Ask about a Claim Check"
+  }
+}

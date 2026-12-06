@@ -1,0 +1,58 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "Privacy Policy",
+      "description": "How HCFM handles the information you send through this website."
+    },
+    "eyebrow": "Legal",
+    "title": "Privacy Policy",
+    "draftLabel": "Draft — pending legal review",
+    "draftBody": "This is placeholder text to hold the page's structure. It should be reviewed by a solicitor before the site goes live, alongside the engagement terms for paid commissions.",
+    "sections": [
+      {
+        "title": "Who we are",
+        "body": "HCFM (Historical Construction Feasibility Model) [legal entity name and registered address to be added] provides historical construction evidence analysis for professional clients."
+      },
+      {
+        "title": "What we collect",
+        "body": "When you use the contact form, we collect the name, email address, organisation, the person or department you're writing on behalf of (if given), enquiry topic, preferred way of replying, phone number (only if you choose to give one), message, any files you choose to attach and any links to documents you share, in order to respond to your enquiry. Enquiries and attachments are delivered by email. We do not use cookies or tracking scripts on this site beyond what is strictly necessary for it to function."
+      },
+      {
+        "title": "How we use it",
+        "body": "Enquiry details are used only to respond to you and, where a commission proceeds, to deliver that engagement. We do not sell or share your details with third parties for marketing purposes."
+      },
+      {
+        "title": "Your rights",
+        "body": "You can ask us what personal data we hold about you, ask us to correct or delete it, or object to how it is used, by contacting us at [privacy contact email to be added]."
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Terms",
+      "description": "Terms of use and engagement for HCFM."
+    },
+    "eyebrow": "Legal",
+    "title": "Terms",
+    "draftLabel": "Draft — pending legal review",
+    "draftBody": "This page is a structural placeholder only. Full engagement terms for Construction Claim Check and Construction Due Diligence commissions — including scope, liability and professional-indemnity cover — need lawyer review before any commission is accepted on these terms.",
+    "sections": [
+      {
+        "title": "Scope of service",
+        "body": "HCFM analyses historical construction evidence to determine what is established, what remains uncertain, and what warrants further physical verification. Each commission's specific scope is confirmed in writing before work begins."
+      },
+      {
+        "title": "Professional boundary",
+        "body": "HCFM does not provide structural design, structural safety certification, statutory approval, engineering sample-size determination, legal advice or professional engineering sign-off. Findings are intended to inform, not replace, the judgement of appropriately qualified professionals."
+      },
+      {
+        "title": "Liability",
+        "body": "[Liability and limitation-of-liability terms to be added following legal review.]"
+      },
+      {
+        "title": "Governing law",
+        "body": "These terms are governed by the law of England and Wales."
+      }
+    ]
+  }
+}
